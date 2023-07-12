@@ -1,7 +1,7 @@
 ## Basic Information 
-IRC channel
+IRC channel: [irc.w3.org](https://irc.w3.org/) channel: #wcag3-(subgroup)
 
-Lead - contact AG Chairs for contact info for the Lead
+Lead [name] Contact the Accessibility Guidelines Working Group Planning [group-ag-plan@w3.org](mailto:group-ag-plan@w3.org) for contact info
 
 Prior Lead(s)
 

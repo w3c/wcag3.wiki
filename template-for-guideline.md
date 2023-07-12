@@ -1,23 +1,27 @@
 ## Basic Information 
 IRC channel: [irc.w3.org](https://irc.w3.org/) channel: #wcag3-(subgroup)
 
-Lead [name] Contact the Accessibility Guidelines Working Group Planning [group-ag-plan@w3.org](mailto:group-ag-plan@w3.org) for contact info
+Lead: [Name] Contact the Accessibility Guidelines Working Group Planning [group-ag-plan@w3.org](mailto:group-ag-plan@w3.org) for contact info
 
-Prior Lead(s)
+Prior Lead(s): [Name] 
 
 ## Working Documents
 ### Current Work
-Provide links to current documents. 
+* [Links to current documents]
 ### Archive
+* [Links to earlier documents including prior iterations of the subgroup]
 
 ## Minutes
-Minutes or notes from all subgroup meetings with most recent minutes on top. 
+* [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 
 
 ## Referenced Research
-Every subgroup should have links to key research that supports their work.
+* [Links to key research that supports the work]
 
-## Key Decisions Agreed on with Data
+## Key Decisions Agreed on with Date
+* [YY-MM-DD] - [decision brief description]
 
 ## Participants
 ### Current Participants
+[Name] please use format Last, First (Surname, Given) to facilitate including participants in the Working Draft Acknowledgements
 ### Former Participants
+[Name]

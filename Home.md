@@ -1,5 +1,3 @@
-#WCAG3 Current Work
-
 ## Documents
 * [WCAG3 Timeline](https://www.w3.org/WAI/GL/wiki/WCAG_3_Timeline ) 
 * [WCAG3 Maturity Labeling Process](https://www.w3.org/WAI/GL/wiki/Maturity_Labeling_Process) 

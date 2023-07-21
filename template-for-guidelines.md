@@ -8,6 +8,7 @@ Prior Lead(s): [Name]
 ## Working Documents
 ### Current Work
 * [Links to current documents]
+* [Link to GitHub Issues using Label]
 ### Archive
 * [Links to earlier documents including prior iterations of the subgroup]
 

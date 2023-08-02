@@ -3,12 +3,11 @@
 This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work. 
 
 == Key Documents ==
-* [https://www.w3.org/WAI/GL/wiki/WCAG_3_Timeline WCAG 3 Timeline]
-* [https://www.w3.org/WAI/GL/wiki/Maturity_Labeling_Process WCAG 3.0 Maturity Labelling Process]
-* [https://w3c.github.io/wcag3/guidelines/ WCAG 3 Editors Draft]
-* [https://www.w3.org/TR/wcag-3.0/ WCAG3 Latest Working Draft]
-* Github repository
-
+* <a href="https://www.w3.org/TR/wcag-3.0/"> WCAG3 Latest Working Draft</a>
+* <a href="https://w3c.github.io/wcag3/guidelines/"> WCAG 3 Editors Draft</a>
+* <a href="https://www.w3.org/WAI/GL/wiki/WCAG_3_Timeline"> WCAG 3 Timeline</a>
+* <a href="https://www.w3.org/WAI/GL/wiki/Maturity_Labeling_Process"> WCAG 3.0 Maturity Labeling Process</a>
+* <a href="https://github.com/w3c/wcag3">Github repository</a>
 
 == Useful Links for Participants ==
 * [https://www.w3.org/WAI/GL/wiki/Onboarding_for_working_in_Github Training]

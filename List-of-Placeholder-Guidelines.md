@@ -1,8 +1,8 @@
-## References
+## References from the WCAG2 Migration Analysis work in 2022 and 2023
 * <a href="https://docs.google.com/spreadsheets/d/1xxzDux2aG4BNVXMVDnxKiNIgtfwIlAwy4XcEFPKnfuI/">spreadsheet of guidelines, outcomes, and tests</a> for evaluating proposals.  
 * <a href="https://docs.google.com/document/d/1EsNS1z_WBt3Ey30m-At8V87jYeM65KoWSR7L3SRR3T4/">Proposal 2 - Organizing Guidelines by Use</a> - a proposal to organize guidelines by topics so we can recruit expertise in the topic. 2023 March
 * <a href="https://docs.google.com/spreadsheets/d/1_ST_9DwFsqjHIWtABcL0LmtAUiFMP1xDy-agjehqk9k/">Spreadsheet of guidelines with short names</a> 2023 March
-## Proposed Guidelines
+## Proposed Placeholder Guidelines
 Short name | Guideline text
 -- | --
 Aid navigation | The site or app aids navigation

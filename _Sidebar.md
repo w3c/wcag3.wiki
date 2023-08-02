@@ -9,5 +9,5 @@
 * <a href="https://github.com/w3c/wcag3/wiki/Guidance-for-policy-makers-Subgroup">Guidance for Policy Makers Subgroup</a>
 ### Equity
 * <a href="https://github.com/w3c/silver/wiki/Equity">Equity Archive</a>
-* <a href="https://github.com/w3c/silver/wiki/Equity-Framework Equity Framework">Equity Framework working document</a>
+* <a href="https://github.com/w3c/silver/wiki/Equity-Framework">Equity Framework working document</a>
 * <a href="https://docs.google.com/presentation/d/1H1UQshlV6MJqPiOYDlus1J-NuoRCP3JFTc74c12NBnI/">TPAC 2022 Equity Update presentation</a>

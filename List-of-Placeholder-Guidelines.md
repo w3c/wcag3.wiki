@@ -7,7 +7,7 @@ Short name | Guideline text
 -- | --
 Aid navigation | The site or app aids navigation
 Control semantics | Controls have correct semantic markup
-Harm from motion | On-screen motion does not cause harm
+<a href="Harm-from-motion-guideline-subgroup">Harm from motion</a> | On-screen motion does not cause harm
 Content order | Contents are programmatically and visually ordered
 Timing and interruptions | The site or app minimizes the impact of timing and interruptions
 Color and contrast | Contents use sufficient contrast and do not rely on color alone

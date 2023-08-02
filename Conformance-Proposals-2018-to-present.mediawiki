@@ -1,0 +1,70 @@
+== 2020 ==
+=== 2020 Conformance Support documents ===
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Conformance_Issues_and_Decisions Conformance Issues and Decisions] - a summary of open questions and decision breaking down all the issues and discussions in one place. 
+* [https://docs.google.com/drawings/d/16OF5F72Sv3B6GvEiAOWPRqwI7WN8nCE-_mNXrJXbYJA/ Diagram of Functional User Needs in the Silver Architecture]
+* [https://docs.google.com/drawings/d/1hYzmiqrvNo_ymuXbtV5P5oKiyKIJRpevkHQ-KDD8l4o/ Diagram of Silver Architecture] showing some proposals for Conformance
+* [https://lists.w3.org/Archives/Public/public-silver/2020Apr/0035.html Walkthrough of task-based testing (email from ShawnL)]
+* [https://docs.google.com/document/d/1LfzTd_8WgTi0IUOOjUCRfRQ7e7__FRcnZow4w7zLlkY/ Scoring Example February 2020] - outdated, but has useful components that could be adapted to testing evolved proposal.
+
+=== 2020 Conformance Proposals ===
+* [https://docs.google.com/document/d/1LfzTd_8WgTi0IUOOjUCRfRQ7e7__FRcnZow4w7zLlkY/ Scoring Example] draft of content requested by AGWG.
+** older [http://docs.google.com/spreadsheets/d/1G0KLv1Nfvy5QWN7t9jPxyE6UEcTHE5A8tKYiDOhuZRY Sample Scoring example] spreadsheet for clear language.  Includes tab with [http://docs.google.com/spreadsheets/d/1G0KLv1Nfvy5QWN7t9jPxyE6UEcTHE5A8tKYiDOhuZRY/edit#gid=1833982643 Draft Adjectival Ratings].  
+* [https://docs.google.com/document/d/1QF5Olq8880_OmP0Eyr7CmFti5O1VIFUXPhguA6DFzlE/ Normative Informative Pros and Cons] - this document explores what sections of WCAG3 could and should be normative or informative.
+* [https://docs.google.com/document/d/1D18qg5pvne94jNvUwvj_Of36E8re6AB4tubdLpmhWOw/edit# Rachael's proposal building adjectival ratings proposal]
+* [https://john.foliot.ca/demos/HeadingsTest1.html Partial scoring of Headings guideline from John Foliot]
+* [https://docs.google.com/document/d/18saMLdtaVlwuVodpZX2-AcIQ8fCvDRxYdZw4VpB2qKo/edit# Proposal to Combine Adjective and Task Completion Scoring]
+* [https://docs.google.com/document/d/15i3eW2USEctoZtWkhTzpzJEm1zRSckgHPM8J4Wo0Wzc/ Edge Cases for Conformance]
+
+=== Q2 2020 Proposals ===
+* [https://docs.google.com/presentation/d/1yZLF29X3SoDyn1ph8KSTn5nYCC_P4E6fw1zbrUo35uA/ Merged Conformance Proposal] - from the discussion of the Silver Deep Dive meeting of 11 August 2020
+* [https://docs.google.com/presentation/d/1zUqVZnSKEmQuRpd7aTLvVeI_A-IV0ly3qt3glqqpNBc/ Conformance Proposal - Alternative Approach] (29 July 2020)
+* [https://drive.google.com/file/d/1w5Pz-T5vvSpe-RZKF6f0uOuql6XHkSJh/view WCAG 3 Scoring Proposal] - proposal from John Foliot (7 August 2020)
+* [https://docs.google.com/presentation/d/1dV1moNnq-56sS1o84UCKkc_g-gE10X6Y/ Suggestions for a WCAG3] - proposal from Detlev (11 August 2020)
+=== References from the May Virtual Face to Face ===
+This is so we don't lose them. 
+* [https://www.userfocus.co.uk/articles/prioritise.html How to Prioritize Usability Problems]
+* [https://docs.google.com/spreadsheets/d/1jNdmR2rBtRBOcexEHXKLwXiz62MhgAI95ktw8sFUcYM/ Scoring Examples] - spreadsheet with different scoring examples
+* [https://docs.google.com/document/d/199O_OtKPWqjNX9lfUwztn7MohHcgMDtNJiCsOfe-iaM/ Example of Defining a Task Based Scope]
+* [https://www.w3.org/TR/act-rules-format/#expectations-atomic ACT Rules atomic vs composite rules]
+* [https://www.nngroup.com/articles/benchmarking-ux/ Benchmarking UX: Tracking Metrics]
+* [https://www.nngroup.com/videos/qualitative-vs-quantitative-research/ Qualitative vs Quantitative Usability Testing]
+* [https://www.nngroup.com/articles/ux-research-cheat-sheet/ UX Research Cheat Sheet]
+* [https://www.iso.org/obp/ui/#iso:std:iso-iec:30071:-1:ed-1:v1:en ISO Development of user interface accessibility — Part 1: Code of practice for creating accessible ICT products and services]
+* [https://www.law.cornell.edu/cfr/text/47/14.21 CVAA Performance Objectives]
+=== WCAG3 Architecture (Jake's) Proposal ===
+* [https://docs.google.com/drawings/d/1EGYo6USlDwB1LAMT2aEIv9vtfJr-kkE1_6ITMwQLe-s/ Overview Flow Chart] - graphic that accompanies the revised Content Migration Process document.  It is currently not described, although we have plans to do that. 
+* [https://docs.google.com/drawings/d/1BvgdjJGvv9mgscTKX4JJrbBCsl4SClKnILfNtd3EHoo/ Conformance in WCAG3 Architecture]
+== Inaccessible Pages for Testing Purposes ==
+* [https://raw.githack.com/w3c/silver/TestingPages-May20-js/prototypes/TestingDummyExamples/login.html Login]
+* [https://raw.githack.com/w3c/silver/TestingPages-May20-js/prototypes/TestingDummyExamples/RegistrationForm.html Registration Form]
+== 2019 ==
+* [https://docs.google.com/document/d/1II0MP6l_Xn8GaRhxGSJPIbCto7xTLww3zpSjr6k57g4/ Silver Conformance Issues and Exceptions]
+* [https://docs.google.com/document/d/1PsMDJ4MLmTv8WeIhtFsGj-nJDwJhuzI8ATMAS2UuWa4/edit?ts=5db83f59#heading=h.ywxwuch4lj7t User Scenarios or Use Cases for Silver Conformance] - [working document]
+* [https://docs.google.com/document/d/1y_HOyuMKltOQoZr0Gk7hMQXi3Jd8Mc5fyr-XkH7kZQY/ Sampling for Large Projects] - a proposal summarizing relevant research
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/How_to_evaluate_Conformance_Proposals How to evaluate Conformance Proposals] - List of tests for conformance model prototype based on the Silver Requirements from (last updated September 2019)
+* [https://docs.google.com/document/d/13A8mGMnQujfEVqcw_LmAUYT8DDq_qW0TNcHxmCHd0io/edit#heading=h.4c2v4xktzeh How to evaluate Conformance Proposals (working doc)] - The process to use to evaluate the different Conformance proposals.  It includes the goals for Silver Conformance. 
+* [https://docs.google.com/document/d/1IK83Gfxz01zFWgNtaCWCL0LeBqhu9DudyWp_IwovWc0/edit#heading=h.gbpelxi718we Conformance Example for Images Need Alternative Text] - a snippet of prototype showing how a heuristic walkthrough could be used to evaluate alternative text. 
+* [https://docs.google.com/document/d/1wklZRJAIPzdp2RmRKZcVsyRdXpgFbqFF6i7gzCRqldc/ Silver Conformance Design (May 2019)] gives an overview of the current status of the Conformance Prototype and a list of issues to be resolved. 
+* [https://docs.google.com/document/d/17ByXEqqXuqWtDzxq2J6Vch27n4RWMZig7P426aPiIto/ Challenges with Conformance for Large, Complex, and/or Dynamic Websites] - [deprecated and will not be updated]. See [https://w3c.github.io/wcag/conformance-challenges/  Challenges with Conformance for Large, Complex, and/or Dynamic Websites] on Github. 
+* An [https://docs.google.com/document/d/1wTJme7ZhhtzyWBxI8oMXzl7i4QHW7aDHRYTKXKELPcY/edit#heading=h.xzxmbeyrlvz7 draft of Silver Conformance] that pulls together the disparate discussions and work in smaller groups.  It is still very much under development, but it gives the most comprehensive overview. 
+* [https://docs.google.com/document/d/1lEkht-bhkaPMzOojWpDjZhbnGeckiYLh-J4-ze7cGS0/edit# Heuristics for Silver Conformance] is a proposal for including usability testing in Silver Conformance. 
+* Conformance Proposals of July 2019 and analysis
+** [https://drive.google.com/drive/folders/1vdycpX3bbrknNB1mLvoyjjF0JsaE4Ctd Folder of Pros, Cons, Risks, and Holes evaluation documents]
+** [https://docs.google.com/document/d/1wklZRJAIPzdp2RmRKZcVsyRdXpgFbqFF6i7gzCRqldc/edit#heading=h.sevi88jq0fiq Current Conformance Draft (June 2019)] This is the proposal developed by the Silver Group mostly in 2018.  It includes how conformance fits into the Silver Information Architecture.  
+** [https://docs.google.com/document/d/1SVDWemejSSBPPqJl4t_KBGeXWsFNWjHv0JW1y6RWgdg/ Conformance model of JIS X 8341-3:2016] This is a summary of the adaptation of WCAG conformance adopted in Japan.
+** [https://docs.google.com/document/d/1ccKlaPMaVvazbSqMPgttvMesy9D0KAjGY01pAQES2K0/edit?usp=sharing Proposal to Define Scoring Parameters] - a discussion of what measuring factors should be used for Silver, and a [https://docs.google.com/spreadsheets/d/1gW1PPI5pQ-yUNxR16XbLiPxTJzrBjqB3EroLfmLfe0s/edit#gid=1455183688 Scoring System Proposal] measuring the factors. 
+** [https://docs.google.com/spreadsheets/d/1EXw5W6SuMXk7mrFN33hHVQuCn0DhKysXmUCKNML3SKg/edit#gid=108726882 Scoring and Reporting Proposal] - a spreadsheet of a point system scoring proposal.
+** [https://docs.google.com/document/d/1JXR20WYEYd3mZVRDTpQCMsU2cHwlFPxTbsxQIVVxEwc/edit Alternate Scoring Proposal] - Nov 2018 proposal for weighting points for partial conformance
+** [https://lists.w3.org/Archives/Public/public-silver/2019Jul/0016.html Thinking About Points] 
+** [http://lists.w3.org/Archives/Public/public-silver/2019Jun/0045.html Multiple scoring "currencies"] - email to list
+** [https://team-usability.de/en/teamu-blog-post/simplified-monitoring.html What could "Simplified Monitoring" of Web Accessibility Directive mean]
+
+== 2018 == 
+* [https://docs.google.com/document/d/18JyGF-AK8Qgq7DPyVlDYmxoj6814rORxuCf0l0oSb7U/edit#heading=h.6aa9aegss0ly Methods Prototype] for Language of the Page.  This is a prototype of how a guideline can be designed starting from the user need -> tests -> methods -> guideline.  It uses tests developed by the [https://www.w3.org/community/auto-wcag/ W3C Auto-WCAG Community Group] using test rule standards developed by the [https://www.w3.org/WAI/GL/task-forces/conformance-testing/ Accessibility Conformance Testing Task Force].  
+* [https://w3c.github.io/silver/prototypes/ConformancePrototype/index.html Conformance Proposal] (last updated 10 August)
+* [https://docs.google.com/document/d/1aBoQ1HDindVnFk_7Ljp-whpK3zAiqAdgJxsgpqsNpgU/edit Conformance: Examples of how Silver Conformance can work] - brainstorming document with a lot of rough edges
+* [https://drive.google.com/open?id=1NlgycSkw_fpdDPHpzhovni6eeMHDCHpCSZCeXt3sm_g Conformance: How to determine the points in the point system] A document experimenting with how Silver could develop the point system in a transparent manner. It takes existing WCAG 2.1 SCs and plays around with different formulas and criteria for weighting the scoring.  It is NOT intended for users to score their product.
+* [https://www.w3.org/2019/01/08-ag-minutes.html#item02 Minutes from AGWG meeting  of 8 January 2019 discussing Silver Conformance]
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Measurement_Resources Measurement Resources]
+* [https://drive.google.com/drive/folders/1iUs9gvsOkVVZZNMUYx_yOIb_50oRVN6J Google Drive folder of Conformance-related documents]
+

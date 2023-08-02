@@ -1,0 +1,29 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/8 Foundation: Define Conformance]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Goals ==
+
+The goal of this group is to explore the [https://docs.google.com/document/d/1bvZofimn35x_Jk3u3htpvQjTPbS7-KI_nQTQm8pZ9G0/edit#heading=h.hdmhdpe64w4v conformances approaches] worked on by AGWG recently and work the most promising approaches into one or more proposals.
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->

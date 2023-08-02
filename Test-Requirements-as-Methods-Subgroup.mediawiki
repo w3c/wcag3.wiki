@@ -1,0 +1,31 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/16 Foundation: Test types and terminology]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* Jaunita George (facilitator)
+* ...
+
+
+== Goals ==
+
+This group building on work of the [[Test Types & Terminology subgroup]]. They will further explore test types and test requirements. The goal is to create draft example methods for each test requirement, which will include different test types.
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+
+[https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-test-method Minutes index for Test Requirements as Methods Subgroup].
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->

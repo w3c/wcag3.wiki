@@ -1,0 +1,77 @@
+== Overview ==
+
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/67 Foundation: Policy Uptake]
+|-
+! Start Date || Monday 15 May 2023
+|-
+! End Date || 8 (+3, holidays) Weeks after start (24 July 2023)
+|-
+! Meeting Time || [https://www.timeanddate.com/worldclock/fixedtime.html?iso=20230515T120000&p1=43 Mondays at 12pm US/ET]
+|-
+! IRC info || https://irc.w3.org/?channels=#wcag3-policy
+|-
+! Zoom info || https://www.w3.org/2017/08/telecon-info_silver-fri
+|}
+
+== Goals ==
+
+Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to extract potential considerations for designing the conformance section, and for further informative guidance for policy makers wanting to adopt WCAG. 
+
+== Working Documents ==
+
+* [https://docs.google.com/document/d/14J2ok2hJutcsVfkqn6eoN0nyC9TKVj5vnMjeWzXizl4/edit# Draft proposal (group outcome)]
+* [https://docs.google.com/document/d/1B-qfTrPxnhIa0AxhPEF6SIDTLAGnneoauBRHGzS5q7U/edit# Scratchpad document]
+* AGWG presentations:
+** [https://docs.google.com/presentation/d/1aKV1IvHoqlUkJekki2STa6CrS9jiTJfy0bHukbMMXYc/edit# 25 July 2023 Final report]
+** [https://docs.google.com/presentation/d/1y_uNtKFOrvVmtVgDmqWTHe_vsLwTfXYBJQ39un6UKNE/edit# 20 June 2023 Interim report]
+
+== Meeting Minutes ==
+
+* [https://www.w3.org/2023/07/24-wcag3-policy-minutes.html 24 July 2023]
+* [https://www.w3.org/2023/07/17-wcag3-policy-minutes.html 17 July 2023]
+* [https://www.w3.org/2023/07/10-wcag3-policy-minutes.html 10 July 2023]
+* [https://www.w3.org/2023/07/03-wcag3-policy-minutes.html 3 July 2023]
+* [https://www.w3.org/2023/06/26-wcag3-policy-minutes.html 26 June 2023]
+* [https://www.w3.org/2023/06/19-wcag3-policy-minutes.html 19 June 2023 (US holiday)]
+* [https://www.w3.org/2023/06/12-wcag3-policy-minutes.html 12 June 2023]
+* (5 June 2023, no meeting)
+* [https://www.w3.org/2023/05/29-wcag3-policy-minutes.html 29 May 2023 (US & EU holiday)]
+* [https://www.w3.org/2023/05/22-wcag3-policy-minutes.html 22 May 2023 (CA holiday)]
+* [https://www.w3.org/2023/05/15-wcag3-policy-minutes.html 15 May 2023]
+
+[https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-policy Minutes index for Guidance for policy makers Subgroup].
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->
+
+== Scribe List ==
+
+* John Kirkwood
+* Mike Gifford
+* Cybele Sack
+* Luis Garcia, 22 May 2023
+* Azlan Cuttilan, 29 May 2023
+* Bruce Bailey, 12 June 2023
+* Wendy Reid, 26 June 2023
+* Jaunita George, 3 July 2023
+* Laura L Carlson, 10 July 2024
+* Jason Khurdan, 19 June 2023, 17 July 2023
+* Susi Pallero, 24 July 2023
+* (Wilco Fiers, 15 May 2023)
+
+== Members ==
+
+* Shadi Abou-Zahra (facilitator)
+* Bruce Bailey
+* Laura L Carlson
+* John Kirkwood
+* Mike Gifford
+* Wendy Reid
+* Cybele Sack
+* Luis Garcia
+* Jason Khurdan
+* Susi Pallero
+* Azlan Cuttilan
+* Jaunita George

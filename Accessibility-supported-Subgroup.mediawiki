@@ -1,0 +1,58 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/wiki/Accessibility-Supported Accessibility Supported Main Page]
+|-
+! Issues || [https://github.com/w3c/silver/milestone/15 Foundation: Accessibility Supported]
+|-
+! Start Date || July 18, 2022
+|-
+! End Date || September 5, 2022
+|-
+! Meeting Time || Tuesday, 8 ET
+|}
+
+
+Members:
+* Makoto Ueki (facilitator)
+* Laura Miller
+* Bruce Bailey
+* Andrew Kirkpatrick
+* Poornima Badhan Subramanian
+
+== Core Questions ==
+
+* How did the concept of "Accessibility Supported" work in different countries/regions and/or organizations?
+* Should we keep/modify the concept in WCAG 3?
+* How comprehensive (across language, OS, browser, etc) does support need to be before guidance is not needed? 
+* How do we write the standards so that as coverage increases or when coverage is universal within a closed ecosystem, the user agent and AT support can be claimed as conforming even if the author did nothing?
+
+
+== Goals ==
+
+* Document use cases of the "Accessibility Supported".
+* Present pros and cons on both 1) Keep "Accessibility Supported" and 2) NOT keeping "Accessibility Supported" for WCAG 3.
+
+== Documents ==
+
+* [https://docs.google.com/document/d/1XxzwsgWZSDh2EDqTag-nYfrqAT3b6Glpu8DGbVpTd9M/ early DRAFT: Accessibility Supported in WCAG 2]
+
+== Meeting Minutes ==
+
+* [https://www.w3.org/2022/07/19-wcag3-supported-minutes.html Minutes for 19th July 2022]. Scribe; Bruce Bailey
+* [https://www.w3.org/2022/07/26-wcag3-supported-minutes.html Minutes for 26th July 2022]. Scribe; Makoto Ueki
+* [https://www.w3.org/2022/08/02-wcag3-supported-minutes.html Minutes for 2nd August 2022].  Scribe; Bruce Bailey
+* [https://www.w3.org/2022/08/09-wcag3-supported-minutes.html Minutes for 9th August 2022].  Scribe; Bruce Bailey
+* [https://www.w3.org/2022/08/16-wcag3-supported-minutes.html Minutes for 16th August 2022].  Scribe; Bruce Bailey
+* [https://www.w3.org/2022/08/23-wcag3-supported-minutes.html Minutes for 23rd August 2022].  Scribe; Bruce Bailey
+* [https://www.w3.org/2022/08/30-wcag3-supported-minutes.html Minutes for 30th August 2022].  Scribe; Bruce Bailey
+* [https://www.w3.org/2022/09/06-wcag3-supported-minutes.html Minutes for 6th September 2022].  Scribe; Bruce Bailey
+
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->
+
+== Deliverables ==
+Please see "[https://docs.google.com/document/d/1XxzwsgWZSDh2EDqTag-nYfrqAT3b6Glpu8DGbVpTd9M/edit#heading=h.e4mhedjt87bl 10-2. Pull Request]" in our document.
+
+== Presentation at TPAC 2022 ==
+[https://docs.google.com/presentation/d/1Oo7A6B44guvYaBkaFSBVaeSW1qCAglReaYqxSSsksNw/edit?usp=sharing Accessibility Supported Subgroup Presentation (Google Slides)]

@@ -1,0 +1,25 @@
+= Topic Name =
+
+== Basic Information ==
+
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-testing
+
+Current Subgroup: [https://github.com/w3c/silver/wiki/Test-Types-%26-Terminology-Subgroup July 18 - September 5, 2022]
+
+Previous Subgroups: [[Protocols]]
+== Current Work ==
+
+
+== Minutes == 
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-test Minutes for Test types and temrinology]
+* Historic [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-protocols Minutes for protocols subgroup]
+
+== Issues and Comments ==
+[https://github.com/w3c/silver/milestone/15 Test types and terminology issues]
+
+
+== Referenced Research ==
+
+== Key Decisions Agreed On with Date == 
+
+== Working Document History ==

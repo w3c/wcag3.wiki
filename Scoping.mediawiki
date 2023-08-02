@@ -1,0 +1,38 @@
+= Scoping =
+== Basic Information ==
+Primary Point of Contact: Michael Gower [mailto:rmichael.gower@ca.ibm.com] and Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
+
+Assigned to: Informal group (see participant list below)
+
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-scoping
+
+Every other Wednesday at 12 Eastern (email Rachael for invitation [mailto:rmontgomery@loc.gov])
+
+----
+== Current Work ==
+* [https://docs.google.com/document/d/1B6mCxY0tQ-TfYoOeLVpoI23Xf9EYV5xkKG5KwTcyXaE/edit Initial Conversation about Scoping]
+
+== Minutes == 
+
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-scoping Minutes for Scoping sub-group]
+* [https://www.w3.org/2022/01/25-ag-minutes.html#item01 Minutes from 25 January]
+
+== Issues and Comments ==
+[https://github.com/w3c/silver/milestone/12 Scoping Milestone]
+
+== Referenced Research ==
+
+== Key Decisions Agreed On with Date ==
+* [https://www.w3.org/2022/03/01-ag-minutes#r01 Group agrees to explore this direction, working on the next steps from the presentation] 
+
+== Working Document History ==
+* [https://docs.google.com/document/d/1u36GPGOojvUOLrt8F0b4imgcVIB-lUgdLabZrbiJckM/edit# Working Notes Document]
+* [https://docs.google.com/presentation/d/1xi6yp4eXSlhIONFVeCqiq7jVbif8yP1w/edit#slide=id.p3 Scoping Conformance Presentation]
+* [https://docs.google.com/spreadsheets/d/1vLuxeNwdgkSS0wenjAcm9eQlYMSGtwCHP125QYbSOKI/edit#gid=0 Objective versus Subjective]
+
+
+== Participants ==
+* Mike Gower
+* Shawn Lauriat
+* Rachael Bradley Montgomery
+* Shadi Abou-Zahra

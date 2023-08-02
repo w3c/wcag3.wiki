@@ -1,0 +1,38 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/25 Scoring: Aggregate]
+|-
+! Start Date || 12th October 2022
+|-
+! End Date || 30th November 2022
+|-
+! Meeting Time || 8am US Eastern / 5am US Pacific / 1pm UK
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+
+* Alastair Campbell
+* Azlan Cuttilan
+* Sarah Horton
+* Francis Storr (facilitator)
+* Shawn Thompson
+
+== Goals ==
+
+This group building on work of the [[Issue Severity subgroup]]. The goal is to further explore the ideas of issue severity in context, and of defining issue severity at a test level.
+
+== Meeting Minutes ==
+
+# [https://www.w3.org/2022/10/12-wcag3-scoring-minutes.html Minutes for 12th October 2022]. Scribes: Sarah, Francis
+# [https://www.w3.org/2022/10/19-wcag3-scoring-minutes.html Minutes for 19th October 2022]. Scribe: Francis
+# [https://www.w3.org/2022/10/26-wcag3-scoring-minutes.html Minutes for 26th October 2022].
+# [https://www.w3.org/2022/11/02-wcag3-scoring-minutes.html Minutes for 2nd November 2022]. Scribe: Francis
+# [https://www.w3.org/2022/11/09-wcag3-scoring-minutes.html Minutes for 9th November 2022]. Scribe: Francis
+# [https://www.w3.org/2022/11/16-wcag3-scoring-minutes.html Minutes for 16th November 2022]. Scribe: Francis
+# [https://www.w3.org/2022/11/30-wcag3-scoring-minutes.html Minutes for 30th November 2022].
+
+
+

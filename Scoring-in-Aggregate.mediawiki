@@ -1,0 +1,28 @@
+= Topic Name =
+
+== Basic Information ==
+
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-scoring
+
+Current Subgroup: [https://github.com/w3c/silver/wiki/Accessibility-supported-Subgroup Issue Severity]
+
+Previous Subgroups: None
+----
+== Current Work ==
+
+
+== Minutes == 
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-scoring Minutes for Scoring Subgroups]
+
+
+== Issues and Comments ==
+[https://github.com/w3c/silver/milestone/16 Scoring Issues]
+
+
+
+== Referenced Research ==
+[[Conformance Proposals 2019-2021]]
+
+== Key Decisions Agreed On with Date == 
+
+== Working Document History ==

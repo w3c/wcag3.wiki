@@ -1,0 +1,38 @@
+{|
+|-
+! Start Date || July 24, 2023
+|-
+! End Date || September 15, 2023
+|-
+! IRC Channel || [https://irc.w3.org/?channels=#wcag3-motion wcag3-motion]
+|-
+! Meeting Time || Monday, 9am ET
+|}
+
+
+Members:
+* Rain Michaels (facilitator)
+* Alastair Campbell
+* Andy Somers
+* Eric Hind
+* Jeanne Spellman
+* Jedi Lin
+* Makoto Ueki
+* Murray Moss
+* Sheri Bryne-Haber
+
+== Goals ==
+
+Write an exploratory version of the guideline and outcomes for '''Harm from motion''' guideline. This work does not include writing How-to pages or methods.
+
+== Documents ==
+
+* [https://docs.google.com/document/d/1jCOE4cO68V-QUiZEhJNkrQydNmW71ljaCGGu2Zmnlok/ Google Docs scratchpad]
+
+== Meeting minute ==
+
+
+* [https://www.w3.org/2023/07/24-wcag3-motion-minutes.html Minutes for 2023-07-24. Scribe; Wilco]
+
+
+

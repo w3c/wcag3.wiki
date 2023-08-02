@@ -1,0 +1,33 @@
+{|
+|-
+! Start Date || July 24, 2023
+|-
+! End Date || September 15, 2023
+|-
+! IRC Channel || [https://irc.w3.org/?channels=#wcag3-timing wcag3-timing]
+|-
+! Meeting Time || Monday, 12pm ET
+|}
+
+Members:
+* Francis Storr (facilitator)
+* Andy Somers
+* Jeanne Spellman
+* Rachael Bradley Montgomery
+* Shawn Lauriat
+* Todd Libby
+
+== Goals ==
+
+Write an exploratory version of the guideline and outcomes for '''timing and interruptions''' guideline. This work does not include writing How-to pages or methods.
+
+== Documents ==
+
+* [https://docs.google.com/document/d/15ORny9RyJl70T1pUU5Qb5PBvh6yDOkmGCerrUgmY1gc/ Google Docs scratchpad]
+
+== Meeting minute ==
+
+Coming after the first meeting.
+
+# [https://www.w3.org/2023/07/24-wcag3-timing-minutes.html Minutes for 24th July 2023]. Scribe: Rachael
+

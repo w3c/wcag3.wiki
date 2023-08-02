@@ -1,0 +1,30 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/15 Foundation: Accessibility Supported]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Goals ==
+
+This group building on work of the [[Accessibility-supported subgroup]]. They will take the use cases and options proposed by the prior subgroup and work on a concrete proposal for inclusion into WCAG 3.0's editors draft.
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->

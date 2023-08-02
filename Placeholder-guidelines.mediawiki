@@ -1,0 +1,50 @@
+= Placeholder Guidelines =
+== Basic Information ==
+Primary Point of Contact: Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
+
+Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders#Schedule Placeholder] 
+
+
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-placeholder
+
+Call Day and Time - Ad Hoc 
+
+----
+== Current Work ==
+* <a href="https://docs.google.com/spreadsheets/d/1xxzDux2aG4BNVXMVDnxKiNIgtfwIlAwy4XcEFPKnfuI/">spreadsheet of guidelines, outcomes, and tests</a> for evaluating proposals.  
+* <a href="https://docs.google.com/document/d/1EsNS1z_WBt3Ey30m-At8V87jYeM65KoWSR7L3SRR3T4/">Proposal 2 - Organizing Guidelines by Use</a> - a proposal to organize guidelines by topics so we can recruit expertise in the topic. 2023 March
+* <a href="https://docs.google.com/spreadsheets/d/1_ST_9DwFsqjHIWtABcL0LmtAUiFMP1xDy-agjehqk9k/">Spreadsheet of guidelines with short names</a> 2023 March
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders#Schedule Wiki Page] - March 2022
+
+== Minutes == 
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-protocols Protocols Minutes]
+
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders info on the 14 March 2022 all-day meeting] - includes links to resources and output 
+
+
+== Issues and Comments ==
+[https://github.com/w3c/silver/milestone/(topic number) Issues relating to (Topic)]
+
+== Referenced Research ==
+
+== Key Decisions Agreed On with Date == 
+
+== Working Document History ==
+* [https://www.notion.so/nomensa/WCAG-3-categorisation-613ef7d7b6fb4c4788e1522fd9d8403c Notions database] for working & categorization (limited keyboard accessibility)
+
+== Resource Documents ==
+* [https://docs.google.com/document/d/1aCRXrtmnSSTso-6S_IO9GQ3AKTB4FYt9k92eT_1PWX4/ WCAG to Silver Outline map]  - document originally created by Silver in 2018 at joint Silver - AG Face to face meeting and updated in 2021-2022
+* [https://raw.githack.com/w3c/silver/600a2fda8a624489f2d63840abdddbd6af0f7b05/guidelines/index.html#toc Functional and User Needs] list from Functional Needs subgroup
+* [https://raw.githack.com/w3c/silver/600a2fda8a624489f2d63840abdddbd6af0f7b05/guidelines/index.html#toc Guideline Placeholder list] (pull request for Editor's Draft - temporary link. If broken, see the Editor's draft)
+
+
+
+== Participants ==
+* Alastair Campbell (chair)
+* Rachael Bradley Montgomery (chair)
+* Michael Cooper (staff contact)
+* Jake Abma
+* Detlev Fischer
+* Shawn Lauriat
+* Joshue O'Connor
+* Jeanne Spellman

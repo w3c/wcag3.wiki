@@ -1,0 +1,29 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/ ]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Goals ==
+
+This group will explore an idea discussed during TPAC, to phrase outcomes in terms of user needs, potentially aligning WCAG 3 outcomes with the [https://w3c.github.io/apa/fast/ Framework for Accessible Specification of Technologies (FAST)].
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->

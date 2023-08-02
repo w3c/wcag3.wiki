@@ -17,7 +17,7 @@ This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work.
 * [https://github.com/w3c/wcag3/wiki/Template-for-subgroup-wiki-pages Subgroup Wiki Page Template]
 * [https://docs.google.com/document/d/1GitKyTmNFiEmrN3Yogs81ZFzPMEERO2-7dTI9LKdwus/edit Guidelines Subgroup Meeting Template (Exploratory)]
 * [https://github.com/w3c/wcag3/wiki/Chairing-Approach-to-Foundational-Topics Chairing Approach to Discussion Topics (Chairs need to revise)]
-* [https://github.com/w3c/wcag3/wiki/Conformance-Proposals-2018-to-present Conformance Proposals 2018 to present (Needs Updating)]
+
 
 
 

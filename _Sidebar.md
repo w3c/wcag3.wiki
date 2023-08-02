@@ -1,6 +1,6 @@
 ## <a href="https://github.com/w3c/wcag3/wiki">WCAG3 Home</a>
 ## Guidelines
-* [List of Placeholder Guidelines]
+* [[List of Placeholder Guidelines]]
 * Clear Language (Exploratory)
 * Error Notifications (Exploratory)
 * <a href="https://github.com/w3c/wcag3/wiki/Harm-from-motion-guideline-subgroup">Harm from Motion</a>  (Exploratory) 

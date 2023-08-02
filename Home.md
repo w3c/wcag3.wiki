@@ -50,7 +50,7 @@ All documentation is organized the same way:
 Project](https://github.com/w3c/silver/projects/7)** - Information pages
 for each of the following milestones:
 
--   [Accessibility Supported](Accessibility_Supported)
+-   [Accessibility Supported]()
 -   Alternate Versions
 -   [ATAG](ATAG) (How and when to include this)
 -   Continued Improvement
@@ -58,14 +58,14 @@ for each of the following milestones:
 -   Evaluating proposed solutions (QA)
 -   Policy Uptake
 -   Reporting
--   [Representative Sampling](Representative_Sampling)
--   [Requirements](Requirements)
--   [Scoping](Scoping) Paths/Tasks/Workflows/Components/Views
+-   [Representative Sampling][]
+-   [Requirements][]
+-   [Scoping][] Paths/Tasks/Workflows/Components/Views
 -   Structure and terminology
--   [Test types and terminology](Test_types_and_terminology)
--   [Third Party Content](Third_Party_Content)
+-   [Test types and terminology][]
+-   [Third Party Content][]
 -   Transition Plan
--   [UAAG](UAAG) (How and when to include this)
+-   [UAAG][] (How and when to include this)
 
 ## Scoring
 

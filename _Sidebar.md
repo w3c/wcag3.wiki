@@ -1,4 +1,4 @@
-## <a href="https://github.com/w3c/wcag3/wiki">Home</a>
+## <a href="https://github.com/w3c/wcag3/wiki">WCAG3 Home</a>
 ## Guidelines
 * Clear Language
 * Error Notifications

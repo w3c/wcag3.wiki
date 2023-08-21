@@ -31,10 +31,8 @@ Write an exploratory version of the guideline and outcomes for '''Harm from moti
 * <a href="https://docs.google.com/presentation/d/1fIJz7D312pOFImzKVCM9eTvQP8w0drJlf0td-xw6eOs/">Presentation to AGWG for 22 August 2023</a>
 
 == Meeting minute ==
-
+* [https://www.w3.org/2023/08/21-wcag3-motion-minutes.html Minutes for 2023-08-21. Scribe: Jeanne]
+* [https://www.w3.org/2023/08/14-wcag3-motion-minutes.html Minutes for 2023-08-14. Scribe: Eric]
+* [https://www.w3.org/2023/08/07-wcag3-motion-minutes.html Minutes for 2023-08-07. Scribe: Eric]
 * [https://www.w3.org/2023/07/31-wcag3-motion-minutes.html Minutes for 2023-07-21. Scribe: Eric]
 * [https://www.w3.org/2023/07/24-wcag3-motion-minutes.html Minutes for 2023-07-24. Scribe: Wilco]
-
-
-
-

@@ -4,9 +4,9 @@
 ** Required Methods
 ** Optimized Methods
 * [https://docs.google.com/document/d/16ooY_O3YWHG11OF7yFmdVnHYbUDTp4Csij4-6kKg4ZQ/edit#heading=h.wtu74iam0zm7 Option 2 from CSUN] includes:
-* Quantifiable and Qualitative Outcomes
-* Organizational practice
-* Stacked outcomes
+** Quantifiable and Qualitative Outcomes
+** Organizational practice
+** Stacked outcomes
 
 == 2022 ==
 * [https://docs.google.com/presentation/d/18W8M21acEeb5Z1ARdafTQc01_mzOvvjsS184_Qoma0c/edit#slide=id.g1544c217c09_0_74 TPAC discussion of models]

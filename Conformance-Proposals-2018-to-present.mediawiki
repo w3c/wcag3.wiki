@@ -1,3 +1,16 @@
+== 2023 ==
+* [https://docs.google.com/document/d/1toDNN_WE-CfzIyT_sKsYB7qvDqeliHsch9KPpfsGzcU/edit#heading=h.1ac06nofs3n5 Option 1 from CSUN] includes: 
+** Prerequisites and Sectors
+** Required Methods
+** Optimized Methods
+* [https://docs.google.com/document/d/16ooY_O3YWHG11OF7yFmdVnHYbUDTp4Csij4-6kKg4ZQ/edit#heading=h.wtu74iam0zm7 Option 2 from CSUN] includes:
+* Quantifiable and Qualitative Outcomes
+* Organizational practice
+* Stacked outcomes
+
+== 2022 ==
+* [https://docs.google.com/presentation/d/18W8M21acEeb5Z1ARdafTQc01_mzOvvjsS184_Qoma0c/edit#slide=id.g1544c217c09_0_74 TPAC discussion of models]
+
 == 2020 ==
 === 2020 Conformance Support documents ===
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Conformance_Issues_and_Decisions Conformance Issues and Decisions] - a summary of open questions and decision breaking down all the issues and discussions in one place. 

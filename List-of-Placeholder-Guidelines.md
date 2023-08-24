@@ -27,7 +27,7 @@
 <a href="Control-and-focus-appearance-guideline-subgroup">Control and focus appearance</a> | Appearance of controls and focus support keyboard and pointer use
 <a href="provide-help-guideline-subgroup">Provide help</a> | The site or app provides help
 <a href="flexible-views-guideline-subgroup">Flexible views</a> | Views are flexible
-<a href="text-appearance-guideline-subgroup">Text appearance and semantics</a> | Text uses appropriate fonts, layout and semantics
+<a href="Text-appearance-and-semantics-guideline-subgroup">Text appearance and semantics</a> | Text uses appropriate fonts, layout and semantics
 <a href="clear-language-guideline-subgroup">Clear language</a> | Content uses clear language
 <a href="pointer-support-guideline-subgroup">Mobile and pointer support</a> | The site or app supports mobile (touch) and pointer inputs
 <a href="error-notifications-guideline-subgroup">Error notification</a> | Controls notify users when making mistakes

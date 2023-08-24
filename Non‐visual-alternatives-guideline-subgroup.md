@@ -1,7 +1,7 @@
 ## Basic Information 
-IRC channel: [irc.w3.org](https://irc.w3.org/) channel: #wcag3-non-visual-alternatives
+IRC channel: [irc.w3.org](https://irc.w3.org/) channel: #wcag3-non-visual
 
-Lead: TBD, Contact the Accessibility Guidelines Working Group Planning [group-ag-plan@w3.org](mailto:group-ag-plan@w3.org) for contact info
+Lead: TBD Contact the Accessibility Guidelines Working Group Planning [group-ag-plan@w3.org](mailto:group-ag-plan@w3.org) for contact info
 
 Prior Lead(s): None
 
@@ -23,7 +23,7 @@ Prior Lead(s): None
 
 ## Participants
 ### Current Participants
-* TBD
+[Name] please use format Last, First (Surname, Given) to facilitate including participants in the Working Draft Acknowledgements
 
 ### Former Participants
 None

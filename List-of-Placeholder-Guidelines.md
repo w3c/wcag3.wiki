@@ -31,6 +31,6 @@
 <a href="clear-language-guideline-subgroup">Clear language</a> | Content uses clear language
 <a href="Mobile-(touch)-and-pointer-support-guideline-subgroup">Mobile and pointer support</a> | The site or app supports mobile (touch) and pointer inputs
 <a href="error-notifications-guideline-subgroup">Error notification</a> | Controls notify users when making mistakes
-<a href="non-visual-alternatives-guideline-subgroup">Non-visual alternatives</a> | Images and graphics have non-visual alternatives
+<a href="Non%E2%80%90visual-alternatives-guideline-subgroup">Non-visual alternatives</a> | Images and graphics have non-visual alternatives
 
 <!--EndFragment-->

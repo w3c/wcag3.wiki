@@ -24,7 +24,7 @@
 <a href="consistent-design-guideline-subgroup">Consistent design</a> | The site or app has a consistent design
 <a href="structured-content-guideline-subgroup">Structured content</a> | Views have structure that helps user orient and navigate
 <a href="process-cognitive-guideline-subgroup">Process cognitive load</a> | User processes do not increase cognitive load
-<a href="control-and-focus-guideline-subgroup">Control and focus appearance</a> | Appearance of controls and focus support keyboard and pointer use
+<a href="Control-and-focus-appearance-guideline-subgroup">Control and focus appearance</a> | Appearance of controls and focus support keyboard and pointer use
 <a href="provide-help-guideline-subgroup">Provide help</a> | The site or app provides help
 <a href="flexible-views-guideline-subgroup">Flexible views</a> | Views are flexible
 <a href="text-appearance-guideline-subgroup">Text appearance and semantics</a> | Text uses appropriate fonts, layout and semantics

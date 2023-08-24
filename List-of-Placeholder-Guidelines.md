@@ -18,7 +18,7 @@
 <a href="user-control-guideline-subgroup">User control</a> | Users have ability to control audio, movement, and auto updating
 <a href="clear-purpose-guideline-subgroup">Clear purpose</a> | Controls have clear purpose
 <a href="Audio-and-video-alternatives-guideline-subgroup">Audio and video alternatives</a> | Video and audio have alternatives
-<a href="keyboard-guideline-subgroup">Keyboard support</a> | The site or app supports the keyboard
+<a href="Keyboard-support-guideline-subgroup">Keyboard support</a> | The site or app supports the keyboard
 <a href="prevent-harm-guideline-subgroup">Prevent harm</a> | The site or app does not cause harm
 <a href="error-prevention-guideline-subgroup">Error prevention</a> | User processes prevent users from making mistakes
 <a href="consistent-design-guideline-subgroup">Consistent design</a> | The site or app has a consistent design

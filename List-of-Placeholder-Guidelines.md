@@ -29,7 +29,7 @@
 <a href="flexible-views-guideline-subgroup">Flexible views</a> | Views are flexible
 <a href="text-appearance-guideline-subgroup">Text appearance and semantics</a> | Text uses appropriate fonts, layout and semantics
 <a href="clear-language-guideline-subgroup">Clear language</a> | Content uses clear language
-<a href="pointer-support-guideline-subgroup">Mobile and pointer support</a> | The site or app supports mobile and pointer inputs
+<a href="pointer-support-guideline-subgroup">Mobile and pointer support</a> | The site or app supports mobile (touch) and pointer inputs
 <a href="error-notifications-guideline-subgroup">Error notification</a> | Controls notify users when making mistakes
 <a href="non-visual-alternatives-guideline-subgroup">Non-visual alternatives</a> | Images and graphics have non-visual alternatives
 

@@ -1,7 +1,7 @@
 ## <a href="https://github.com/w3c/wcag3/wiki">WCAG3 Home</a>
 ## Guidelines
 * [[List of Placeholder Guidelines]]
-* <a href="https://www.w3.org/WAI/GL/task-forces/silver/wiki/Clear_Language_Subgroup">Clear Language</a> (Exploratory)
+* <a href="https://github.com/w3c/wcag3/wiki/Clear-Language-Subgroup">Clear Language</a> (Exploratory)
 * <a href="https://docs.google.com/document/d/1jtZaUzLi-jgmGdAypRUeJPzVz_ZUpMO0wdOrORiuO7w/">Error Notifications</a> (Exploratory)
 * <a href="https://github.com/w3c/wcag3/wiki/Harm-from-motion-guideline-subgroup">Harm from Motion</a>  (Exploratory) 
 * <a href="https://github.com/w3c/wcag3/wiki/Timing-and-interruptions-guideline-subgroup">Timing and Interruptions</a>  (Exploratory) 

@@ -10,7 +10,6 @@ Prior Lead(s): Rain MIcheals, Rachael Bradley Montgomery, Jan McSorley
 * <a href="https://docs.google.com/document/d/1JKJ32DK_A82ahsQ_k0RVPc-ZYpX5uuKtuGOLdo2OqyY/">Clear Language Draft 2023</a>
 * [Link to GitHub Issues using Label]
 ### Archive
-* <a href="">
 2022: 
 * <a href="https://docs.google.com/document/d/1CJ5QgJ1VA_k1xliois5pl5LGJ1GMYidUynt-6xpCKb4/">Clear language: COGA Silver Structure draft</a> (multiple outcomes & methods)
 * <a href="https://docs.google.com/document/d/1yOUZtzLlFwWQqM_OPpELK5fvFYqhuIV_hWTVBaSCK5M/">Clear language examples</a>

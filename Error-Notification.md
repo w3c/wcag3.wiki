@@ -28,6 +28,7 @@ Most of the work on Error Notification was done by a Silver Task Force subgroup 
 Research links are embedded in the documents developed by the Error Handling Silver Subgroup in 2021-2022.  The next group to work on this topic, please copy the links to this area.  
 
 ## Key Decisions Agreed on with Date
+Key Decisions were not previously captured.  Going forward, please capture these decisions. 
 * [YY-MM-DD] - [decision brief description]
 
 ## Participants

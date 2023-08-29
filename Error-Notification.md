@@ -32,6 +32,20 @@ Most of the work on Error Notification was done by a Silver Task Force subgroup 
 
 ## Participants
 ### Current Participants
-[Name] please use format Last, First (Surname, Given) to facilitate including participants in the Working Draft Acknowledgements
+[Silver Task Force Participants](https://www.w3.org/groups/tf/silver-tf/)
 ### Former Participants
-[Name]
+-   Abma, Jake
+-   Boland, Tim
+-   Byrne Haber, Sheri 
+-   Chadha, Sukriti
+-   Hall, Charles
+-   Hamack, Dean    
+-   Horton, Sarah
+-   Ku, JaEun Jemma 
+-   Libby, Todd
+-   Lumley, Stacey 
+-   Pasi, Aparna
+-   Perera, Christian
+-   Taylor, Suzanne 
+-   Urban, Shannon 
+-   Winters, Glenna 

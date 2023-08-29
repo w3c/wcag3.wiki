@@ -20,7 +20,9 @@ Prior Lead(s): Sarah Horton, Todd Libby
 -   [Error Flows Inventory (Google Doc)](https://docs.google.com/document/d/1Fix0uwC0vODgiKl09lMF77FMdd52u64KG9_-N86r4UE/edit?usp=sharing): Working document to inventory error flows as the starting point for identifying user needs and building out WCAG 3 Guidelines. To provide feedback, email <public-silver@w3.org> with [Errors] in subject line or comment in the Google document. Corresponding examples provided in [Examples of Error Flows (Google Doc)](https://docs.google.com/document/d/15dn4RqBZCicDqxLX4JzEv2SI_bUz-PfV-On5uZfG8BI/edit).
 
 ## Minutes
-* [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 
+Most of the work on Error Notification was done by a Silver Task Force subgroup led by Sarah Horton and Todd Libby in 2021 and 2022.  The Silver task Force took their work and updated it for a new writing process from March-June 2023. 
+* [Mailing List of Silver Task Force](https://lists.w3.org/Archives/Public/public-silver/)
+* [Minutes of 2021-2022 meetings](https://www.w3.org/WAI/GL/task-forces/silver/wiki/Error_Handling#Meeting_Notes)
 
 ## Referenced Research
 * [Links to key research that supports the work]

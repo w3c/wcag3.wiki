@@ -25,7 +25,7 @@ Most of the work on Error Notification was done by a Silver Task Force subgroup 
 * [Minutes of 2021-2022 meetings](https://www.w3.org/WAI/GL/task-forces/silver/wiki/Error_Handling#Meeting_Notes)
 
 ## Referenced Research
-* [Links to key research that supports the work]
+Research links are embedded in the documents developed by the Error Handling Silver Subgroup in 2021-2022.  The next group to work on this topic, please copy the links to this area.  
 
 ## Key Decisions Agreed on with Date
 * [YY-MM-DD] - [decision brief description]

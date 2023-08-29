@@ -20,31 +20,59 @@ Prior Lead(s): Rain MIcheals, Rachael Bradley Montgomery, Jan McSorley
 
 2020: 
 * <a href="https://docs.google.com/document/d/1WMVPseXQvACEebTS-krfAQ4dLM_4rhunN155Bq0JOVM">Clear Words How-to</a>
-** <a href="https://docs.google.com/document/d/1SpacxKYyvYjV2pE6ixe2HiaAN-bkO7HCKuRt7g68ixs/">Method: Simple Tense</a>
-** [https://docs.google.com/document/d/13XD0YA1vj-HeteH284ecA2zguEGKCnrXRII9hYwcXx4/ Method: Help Users Understand]
-** [https://docs.google.com/document/d/1p-FayvZYonpDIlojblFSofi_KzjNdY5SrBOKauvV0u8/ Method: Clear Words]
-* [https://docs.google.com/document/d/1PiU58yc0mLEwRL-bos_03h5Zql7PNCpi9o43bNUa6gE/ Use Clear and Understandable Language]
-* [https://docs.google.com/document/d/18h8LU8h42GJ-c63JV2URFYtCO1ewhrlz0E2QW0IWMRk/ Clear Language Functional Outcomes] - May & June 2020
-* [https://w3c.github.io/silver/guidelines/#clear-language Guideline] - March 2020
-* [https://w3c.github.io/silver/guidelines/explainers/ClearWords.html How-to]  - March 2020
-* [https://w3c.github.io/silver/guidelines/methods/Method-plain-language-principles.html Method]  - March 2020
-* [https://docs.google.com/document/d/1pqh2BYGS_7banTivDvuagU9F6-xfd2QaJc0Q3g1TkxE/ Silver Draft of Clear Language] - draft in the Editor's Draft of Feb - April 2020.
-* [https://docs.google.com/document/d/1BU8RIOZwVfxtPXef-Nt2t1JCLQumNQ-dyBxAgXSFmRg/ Clear Words Scope Exploration]
-* [https://docs.google.com/document/d/1TOFmSmTuPz6LbNV4nFf-0g_Wwx1k8TwfxzcKzNL8i_Y/ Clear Words Tests & Methods]
-* [https://docs.google.com/document/d/1XdI8vuEunDOcIJ0kY2eKGpCKxndEvflEDp737Q148IQ/ Clear Words - Original proposal from COGA]
+   - <a href="https://docs.google.com/document/d/1SpacxKYyvYjV2pE6ixe2HiaAN-bkO7HCKuRt7g68ixs/">Method: Simple Tense</a>
+   - <a href="https://docs.google.com/document/d/13XD0YA1vj-HeteH284ecA2zguEGKCnrXRII9hYwcXx4/">Method: Help Users Understand</a>
+   - <a href="https://docs.google.com/document/d/1p-FayvZYonpDIlojblFSofi_KzjNdY5SrBOKauvV0u8/">Method: Clear Words</a>
+* <a href="https://docs.google.com/document/d/1PiU58yc0mLEwRL-bos_03h5Zql7PNCpi9o43bNUa6gE/">Use Clear and Understandable Language</a>
+* <a href="https://docs.google.com/document/d/18h8LU8h42GJ-c63JV2URFYtCO1ewhrlz0E2QW0IWMRk/">Clear Language Functional Outcomes</a> - May & June 2020
+* <a href="https://w3c.github.io/silver/guidelines/#clear-language">Guideline - March 2020</a>
+* <a href="https://w3c.github.io/silver/guidelines/explainers/ClearWords.html">How-to  - March 2020</a>
+* <a href="https://w3c.github.io/silver/guidelines/methods/Method-plain-language-principles.html"> Method  - March 2020</a>
+* <a href="https://docs.google.com/document/d/1pqh2BYGS_7banTivDvuagU9F6-xfd2QaJc0Q3g1TkxE/">Silver Draft of Clear Language</a> - draft in the Editor's Draft of Feb - April 2020.
+* <a href="https://docs.google.com/document/d/1BU8RIOZwVfxtPXef-Nt2t1JCLQumNQ-dyBxAgXSFmRg/">Clear Words Scope Exploration</a>
+* <a href="https://docs.google.com/document/d/1TOFmSmTuPz6LbNV4nFf-0g_Wwx1k8TwfxzcKzNL8i_Y/">Clear Words Tests & Methods</a>
+* <a href="https://docs.google.com/document/d/1XdI8vuEunDOcIJ0kY2eKGpCKxndEvflEDp737Q148IQ/">Clear Words - Original proposal from COGA</a>
 
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 
 
 ## Referenced Research
-* [Links to key research that supports the work]
+-   [Objective 3: Use Clear and Understandable Content](https://www.w3.org/TR/coga-usable/#objective-3-use-clear-and-understandable-content-0) in *Making Content Usable for People with Cognitive and Learning Disabilities*
+-   [John Rochford's W3C Clear Words Resources](https://docs.google.com/document/d/1peor-iD8agLV5qhneD8Ux50Mj1WNrJ6aGaF63-EjVzM/) (with many helpful links to other docs)
+-   [Clear Language: Proposed tests for WCAG 3](https://docs.google.com/presentation/d/1Tve0g7pRufB5iShWwstwrfGdDtbn8YdsHEyN7Coj1vU/edit#slide=id.p) - TPAC 2022 slide deck
+-   [Design for Reading](https://www.plainlanguage.gov/guidelines/design/) - plainlanguage.gov
+-   **Coming soon**: [ISO Plain Language standard](https://standardsdevelopment.bsigroup.com/projects/2019-03497#/section), to be published June 21st, 2023
+
+### Older Resources
+
+-   [Making content usable for people with cognitive and learning disabilities](https://w3c.github.io/coga/content-usable/) - W3C Editor's Draft 16 July 2020
+-   [W3C Clear Words Resources](https://docs.google.com/document/d/1peor-iD8agLV5qhneD8Ux50Mj1WNrJ6aGaF63-EjVzM/edit#heading=h.gfmww7jcsbsm) - from John Rochford
+-   [Plain language around the world](https://plainlanguagenetwork.org/plain-language/plain-language-around-the-world/)
+-   [Plain Language Guidelines for Simplifying App Content](https://docs.google.com/document/d/1WhBoICKzCI2tL2U5_BBo-l3n2YXcetfsTshV4x7IyyU/) - from John Rochford
+-   [Template for Content Creation Process for Migrating WCAG SC (component-based)](https://docs.google.com/document/d/1Smly4XDxfzfXHa7AoUxoLXLy_3PdOXMkh0ZwtgksSPk/) - This is the template we are following
+-   [COGA User Research](https://w3c.github.io/coga/user-research/#research-on-cognitive-function)
+-   [COGA Issues Paper](https://w3c.github.io/coga/issue-papers/#web-security-and-privacy-technologies)
+-   [Cognitive Functions from COGA TF and ETSI](https://docs.google.com/document/d/1QsiD0Y0lLCXvbmOOC4-EPf-2lFEPoEMaqNomQtPzBQI/) - this doc belongs to the COGA TF where they are working on how the breadth of disabilities grouped under COGA can be more granular
+-   [Personalization Overview](https://www.w3.org/WAI/personalization/)
+-   [Personalization Semantics Content Module 1.0](https://www.w3.org/TR/personalization-semantics-content-1.0/)
+-   [NYC Education Department - Making Accessible and Inclusive Content](https://infohub.nyced.org/in-our-schools/operations/accessibility-and-websites/making-accessible-and-inclusive-content)
+-   [How to Write User-Friendly Content - Usability.gov](https://www.usability.gov/how-to-and-tools/methods/writing-for-the-web.html)
 
 ## Key Decisions Agreed on with Date
 * [YY-MM-DD] - [decision brief description]
 
 ## Participants
 ### Current Participants
-[Name] please use format Last, First (Surname, Given) to facilitate including participants in the Working Draft Acknowledgements
+-   Brickley, Katy  Researcher on the Feeling at Home NIHR (SSCR) funded study, King's College London
+-   Draffan, E.A. Speech and Language Therapist/Assistive Technologist, University of Southampton and Global Symbols
+-   Kirkwood, John  Internet Pioneer and Digital Accessibility and Inclusion Subject Matter Expert
+-   McSorley, Jan  Accessibility Specialist
+-   Monteleone, Rebecca  Assistant Professor of Disability and Technology, Disability Studies, The University of Toledo
+-   Rawe, Julie  (leader) Associate Director of Editorial Strategy, Understood.org
+-   Rochford, John  (leader), Program Director and Faculty, Eunice Kennedy Shriver Center, UMass Chan Medical School
+-   Spellman, Jeanne Co-Lead for W3C Accessibility Guidelines (WCAG) 3.0 Silver Task Force
 ### Former Participants
-[Name]
+-   Rachael Montgomery Bradley, Disability Accessibility Architect, Library of Congress, and Co-Chair of the W3C's Accessibility Guidelines Working Group
+-   Angela Hooker, Senior Accessibility Program Manager and Co-Founder and Co-Lead of Disability in Marketing, Microsoft
+-   Rain Breaw Michaels, Staff UX Design Manager, Google

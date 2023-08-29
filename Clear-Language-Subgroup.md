@@ -3,13 +3,15 @@ IRC channel: [irc.w3.org](https://irc.w3.org/) channel: #coga
 
 Lead: Julie Rawe Contact the Accessibility Guidelines Working Group Planning [group-ag-plan@w3.org](mailto:group-ag-plan@w3.org) for contact info
 
-Prior Lead(s): Rain MIcheals, Rachael Bradley Montgomery, Jan McSorley 
+Prior Lead(s): Rain Micheals, Rachael Bradley Montgomery, Jan McSorley 
 
 ## Working Documents
 ### Current Work
 * <a href="https://docs.google.com/document/d/1JKJ32DK_A82ahsQ_k0RVPc-ZYpX5uuKtuGOLdo2OqyY/">Clear Language Draft 2023</a>
-* [Link to GitHub Issues using Label]
+* <a href="https://github.com/w3c/wcag3/pull/9">Pull Request for Clear Language Outcomes</a> - includes summary and issues
 ### Archive
+**<a href="https://www.w3.org/WAI/GL/task-forces/silver/wiki/Clear_Language_Subgroup">Archive Silver W3C wiki page for Clear Language Subgroup</a>**
+
 2022: 
 * <a href="https://docs.google.com/document/d/1CJ5QgJ1VA_k1xliois5pl5LGJ1GMYidUynt-6xpCKb4/">Clear language: COGA Silver Structure draft</a> (multiple outcomes & methods)
 * <a href="https://docs.google.com/document/d/1yOUZtzLlFwWQqM_OPpELK5fvFYqhuIV_hWTVBaSCK5M/">Clear language examples</a>

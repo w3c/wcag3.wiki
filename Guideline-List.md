@@ -6,7 +6,7 @@
 * <a href="https://drive.google.com/drive/folders/1t9H47G5gIUUSONx-Aly3UGCfQ7G0NI_V">Joint SC Breakdown Exercise</a> - Google Drive folder of individual success criterion analysis
 
 ## Guideline List
-| Short Name | Guideline |
+| Short Name (links to detail wiki page) | Guideline |
 --- | --
 | [Aid navigation](https://github.com/w3c/wcag3/wiki/aid-navigation-guideline-subgroup) | The site or app aids navigation  |
 | [Audio and video alternatives](https://github.com/w3c/wcag3/wiki/Audio-and-video-alternatives-guideline-subgroup) | Video and audio have alternatives  |

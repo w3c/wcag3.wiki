@@ -1,0 +1,33 @@
+## References from the WCAG2 Migration Analysis work in 2022 and 2023
+
+* <a href="https://docs.google.com/spreadsheets/d/1xxzDux2aG4BNVXMVDnxKiNIgtfwIlAwy4XcEFPKnfuI/">spreadsheet of guidelines, outcomes, and tests</a> for evaluating proposals.  
+* <a href="https://docs.google.com/document/d/1EsNS1z_WBt3Ey30m-At8V87jYeM65KoWSR7L3SRR3T4/">Proposal 2 - Organizing Guidelines by Use</a> - a proposal to organize guidelines by topics so we can recruit expertise in the topic. 2023 March
+* <a href="https://docs.google.com/spreadsheets/d/1_ST_9DwFsqjHIWtABcL0LmtAUiFMP1xDy-agjehqk9k/">Spreadsheet of guidelines with short names</a> 2023 March
+* <a href="https://drive.google.com/drive/folders/1t9H47G5gIUUSONx-Aly3UGCfQ7G0NI_V">Joint SC Breakdown Exercise</a> - Google Drive folder of individual success criterion analysis
+
+## Guideline List
+| Short Name | Guideline |
+--- | --
+| [Aid navigation](https://github.com/w3c/wcag3/wiki/aid-navigation-guideline-subgroup) | The site or app aids navigation  |
+| [Audio and video alternatives](https://github.com/w3c/wcag3/wiki/Audio-and-video-alternatives-guideline-subgroup) | Video and audio have alternatives  |
+| [Clear language](https://github.com/w3c/wcag3/wiki/clear-language-guideline-subgroup) | Content uses clear language  |
+| [Clear purpose](https://github.com/w3c/wcag3/wiki/clear-purpose-guideline-subgroup) | Controls have clear purpose |
+| [Color and contrast](https://github.com/w3c/wcag3/wiki/color-contrast-guideline-subgroup) | Contents use sufficient contrast and do not rely on color alone |
+| [Consistent design](https://github.com/w3c/wcag3/wiki/consistent-design-guideline-subgroup) | The site or app has a consistent design |
+| [Content order](https://github.com/w3c/wcag3/wiki/content-order-guideline-subgroup) | Contents are programmatically and visually ordered |
+| [Control and focus appearance](https://github.com/w3c/wcag3/wiki/Control-and-focus-appearance-guideline-subgroup) | Appearance of controls and focus support keyboard and pointer use |
+| [Control semantics](https://github.com/w3c/wcag3/wiki/control-semantics-guideline-subgroup) | Controls have correct semantic markup |
+| [Error notification](https://github.com/w3c/wcag3/wiki/error-notifications-guideline-subgroup) | Controls notify users when making mistakes |
+| [Error prevention](https://github.com/w3c/wcag3/wiki/error-prevention-guideline-subgroup) | User processes prevent users from making mistakes |
+| [Flexible views](https://github.com/w3c/wcag3/wiki/flexible-views-guideline-subgroup) | Views are flexible |
+| [Harm from motion](https://github.com/w3c/wcag3/wiki/Harm-from-motion-guideline-subgroup) | On-screen motion does not cause harm |
+| [Keyboard support](https://github.com/w3c/wcag3/wiki/Keyboard-support-guideline-subgroup) | The site or app supports the keyboard |
+| [Mobile and pointer support](https://github.com/w3c/wcag3/wiki/Mobile-(touch)-and-pointer-support-guideline-subgroup) | The site or app supports mobile (touch) and pointer inputs |
+| [Non-visual alternatives](https://github.com/w3c/wcag3/wiki/Non%E2%80%90visual-alternatives-guideline-subgroup) | Images and graphics have non-visual alternatives |
+| [Prevent harm](https://github.com/w3c/wcag3/wiki/prevent-harm-guideline-subgroup) | The site or app does not cause harm |
+| [Process cognitive load](https://github.com/w3c/wcag3/wiki/process-cognitive-guideline-subgroup) | User processes do not increase cognitive load |
+| [Provide help](https://github.com/w3c/wcag3/wiki/provide-help-guideline-subgroup) | The site or app provides help |
+| [Structured content](https://github.com/w3c/wcag3/wiki/structured-content-guideline-subgroup) | Views have structure that helps user orient and navigate |
+| [Text appearance and semantics](https://github.com/w3c/wcag3/wiki/Text-appearance-and-semantics-guideline-subgroup) | Text uses appropriate fonts, layout and semantics |
+| [Timing and interruptions](https://github.com/w3c/wcag3/wiki/Timing-and-interruptions-guideline-subgroup) | The site or app minimizes the impact of timing and interruptions |
+| [User control](https://github.com/w3c/wcag3/wiki/user-control-guideline-subgroup) | Users have ability to control audio, movement, and auto updating |

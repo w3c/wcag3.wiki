@@ -14,9 +14,30 @@ Prior Lead(s): None
 Results of 2022 Analysis of WCAG2 that could apply to this guideline
 | WCAG2 Analysis Doc | SC Name | 
 --- | -- 
-| [2.4.5](https://docs.google.com/document/d/1ngJI9bh7ZhED362uAFq1S9CWtSZqbk4aZgqfsIfhfj8/) | Multiple Ways 
-| [2.4.8](https://docs.google.com/document/d/1daa8TZZPs0WcuyrKyf2onbl7FzxHSEwRAGLDr8XAUhU/edit?usp=drive_link) | Location 
-| 1.3.2a | Has a meaningful order of visible elements 
+| 1.2.1 | Audio-only and Video-only (Prerecorded) |
+| 1.2.1a | - Has audio alternative |
+| 1.2.1b | - Has video alternative |
+| 1.2.1c | - Has text video alternative |
+| 1.2.1d | - Audio alternative is equivalent |
+| 1.2.1e | - Video alternative is equivalent |
+| 1.2.1f | - Audio alternative includes implicit content |
+| 1.2.1g | - Video alternative includes implicit content |
+| 1.2.1h | - Video alternative uses plain language |
+| [1.2.2](https://docs.google.com/document/d/1ctUml7-Lk1-WpLrvhnRrExYmR0daXCOTAhWM9Cjt0Tw/) <br> [1.2.2 (alternate)](https://docs.google.com/document/d/1MGGgqgeL779aJu7iNuXQMHgJygV7l6GouM7--5ABJ5U/) | Captions (Prerecorded) |
+| 1.2.2a | Has Captions |
+| 1.2.2b | Quality of Captions |
+| 1.2.2c | Consistent style of captions |
+| 1.2.2d | Captions are synchronous |
+| 1.2.2e | Captions are complete |
+| 1.2.2f | Captions are properly placed |
+| [1.2.3](https://docs.google.com/document/d/1bRl-xR3FRmlcNcBMsmJxCdpgy6gtHaucsTikNY_2fNg/) | Audio Description or Media Alternative (Prerecorded) |
+| [1.2.4](https://docs.google.com/document/d/1c2lGnIWWk6C3cNOppWdAvnbqwQ2q2Jge5Z0zjWQyx0I/) | Captions (Live) |
+| 1.2.4a | Has Captions |
+| 1.2.4b | Quality of Captions (Captions are Accurate) |
+| 1.2.4c | Captions are synchronous |
+| 1.2.4d | Captions are complete |
+| 1.2.4e | Captions are properly placed |
+| [1.2.5](https://docs.google.com/document/d/1KH0Td6bKFCCIemI_PdXfFyxAtCJLTB-ViyLlRWlLXaA/) | Audio Description (Prerecorded) |
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 

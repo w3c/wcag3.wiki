@@ -31,7 +31,7 @@ Results of 2022 Analysis of WCAG2 that could apply to this guideline
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 
 
 ## Referenced Research
-* [Links to key research that supports the work]
+* [COGA info for WCAG 3 sprint teams](https://docs.google.com/document/d/1m-vnccylky4-jWxWGuw3_JZCSajWK-5WQu1CKdeGdG4/edit#heading=h.20hhp9iqqp5t)
 
 ## Key Decisions Agreed on with Date
 * [YY-MM-DD] - [decision brief description]

@@ -7,10 +7,18 @@ Prior Lead(s): None
 
 ## Working Documents
 ### Current Work
-* [Links to current documents]
-* [Link to GitHub Issues using Label]
+* [Prevent harm scratchpad](https://docs.google.com/document/d/1S9K4i0CAiTHCWXD0_LnpS90E2l9VC_Xs18UmOXhGzaw/)
 ### Archive
-* [Links to earlier documents including prior iterations of the subgroup]
+* No prior WCAG3 subgroup work
+### Prior work that may apply
+Results of 2022 Analysis of WCAG2 that could apply to this guideline
+| WCAG2 Analysis Doc | SC Name | 
+--- | -- 
+|  | Content triggers |
+|  | Warning about financial or privacy risks |
+|  | Motion |
+
+This work may be combined with Harm from Motion.  These potential outcome topics came from the analysis without specific WCAG2 success criteria attached.  
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 

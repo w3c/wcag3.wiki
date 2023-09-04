@@ -7,10 +7,15 @@ Prior Lead(s): None
 
 ## Working Documents
 ### Current Work
-* [Links to current documents]
-* [Link to GitHub Issues using Label]
+* [Process cognitive load scratchpad](https://docs.google.com/document/d/1n_uyYuISqULc2-o8_hVCa4KFb3JjXwwxN-Vijx1OhFo/edit?usp=drive_link)
 ### Archive
-* [Links to earlier documents including prior iterations of the subgroup]
+* No prior WCAG3 subgroup work
+### Prior work that may apply
+Results of 2022 Analysis of WCAG2 that could apply to this guideline
+| WCAG2 Analysis Doc | SC Name | 
+--- | -- 
+| [3.3.7](https://docs.google.com/document/d/1d9xNCg4osI3g7jnrL3ylb30VJgAbQMLjd19OmZwVAPA/) | Redundant entry |
+| [3.3.8](https://docs.google.com/document/d/1FbbqXy0C3HfjYPoQ_mpQCK85HcypZOQkDneEwHCiILQ/) | Accessible Authentication |
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 

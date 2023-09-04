@@ -37,3 +37,6 @@ Write an exploratory version of the guideline and outcomes for '''Harm from moti
 * [https://www.w3.org/2023/08/07-wcag3-motion-minutes.html Minutes for 2023-08-07. Scribe: Eric]
 * [https://www.w3.org/2023/07/31-wcag3-motion-minutes.html Minutes for 2023-07-31. Scribe: Eric]
 * [https://www.w3.org/2023/07/24-wcag3-motion-minutes.html Minutes for 2023-07-24. Scribe: Wilco]
+
+== Research 
+* [COGA info for WCAG 3 sprint teams](https://docs.google.com/document/d/1m-vnccylky4-jWxWGuw3_JZCSajWK-5WQu1CKdeGdG4/edit#heading=h.6z8zc7gh3rd4)

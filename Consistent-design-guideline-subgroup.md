@@ -7,10 +7,18 @@ Prior Lead(s): None
 
 ## Working Documents
 ### Current Work
-* [Links to current documents]
-* [Link to GitHub Issues using Label]
+* [Aid navigation scratchpad](https://docs.google.com/document/d/1kK4hpc442KHSneOFwrHDWwKZM_XcIcqLzKied-VNLIg/)
 ### Archive
-* [Links to earlier documents including prior iterations of the subgroup]
+* No prior WCAG3 subgroup work
+### Prior work that may apply
+Results of 2022 Analysis of WCAG2 that could apply to this guideline
+| WCAG2 Analysis Doc | SC Name | 
+--- | -- 
+| 3.3.1c*  | Consistently describes errors |
+| 3.2.3 | Consistent Navigation |
+| [3.2.4](https://docs.google.com/document/d/1pixL2TUGuskgH0ZfT8zmJpM1-Q2qEr-y9H7RpNslxSc/) | Consistent Identification |
+
+   ⃰ This should be covered by the [Error Notification guideline](https://github.com/w3c/wcag3/wiki/error-notifications-guideline-subgroup)
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 

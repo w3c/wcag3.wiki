@@ -7,11 +7,18 @@ Prior Lead(s): None
 
 ## Working Documents
 ### Current Work
-* [Links to current documents]
-* [Link to GitHub Issues using Label]
+* [Content order scratchpad](https://docs.google.com/document/d/1UhV-ryL0oXMnL_oQvRXS70FtG-X_gVwfwGx_czSo85g/)
 ### Archive
-* [Links to earlier documents including prior iterations of the subgroup]
+* No prior WCAG3 subgroup work
+### Prior work that may apply
+Results of 2022 Analysis of WCAG2 that could apply to this guideline
+| WCAG2 Analysis Doc | SC Name | 
+--- | -- 
+| 1.3.2 | Meaningful Sequence |
+| 2.4.3a | Focus management |
+| 2.4.3 | Focus Order |
 
+See [Placeholder Guidelines, Outcomes, Tests spreadsheet](https://docs.google.com/spreadsheets/d/1xxzDux2aG4BNVXMVDnxKiNIgtfwIlAwy4XcEFPKnfuI/) Rows 126-128 for a summary of the analysis. There are no individual pages of the analysis. 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 
 

@@ -3,14 +3,27 @@ IRC channel: [irc.w3.org](https://irc.w3.org/) channel: #wcag3-non-visual
 
 Lead: TBD Contact the Accessibility Guidelines Working Group Planning [group-ag-plan@w3.org](mailto:group-ag-plan@w3.org) for contact info
 
-Prior Lead(s): None
+Prior Lead(s): Makoto Ueki
 
 ## Working Documents
 ### Current Work
-* [Links to current documents]
-* [Link to GitHub Issues using Label]
+* [Non‐visual alternatives scratchpad](https://docs.google.com/document/d/1znxw1MZQrWV1pM9G7aQTRRzNkuM3APVdGcdv78WPiso/)
 ### Archive
-* [Links to earlier documents including prior iterations of the subgroup]
+The [Text Alternatives Subgroup](https://www.w3.org/WAI/GL/task-forces/silver/wiki/Alt_Text_Subgroup) of the Silver Task Force wrote a guideline and [Methods](https://www.w3.org/WAI/GL/WCAG3/2020/outcomes/text-alternative-available) for the [First Public Working Draft of WCAG3](https://www.w3.org/TR/2021/WD-wcag-3.0-20210121/#text-alternatives) to demonstrate a guideline that is substantially similar to WCAG2.  
+### Prior work that may apply
+Results of 2022 Analysis of WCAG2 that could apply to this guideline
+| WCAG2 Analysis Doc | SC Name | 
+--- | -- 
+| 1.1.1 | Non-text Content |
+| 1.1.1a | - Has text alternative |
+| 1.1.1b | - Conveys appropriate meaning| |
+| 1.1.1b.2 | Has text equivalent alternative |
+| 1.1.1c | - Complex (non-text) material |
+| [1.3.1f](https://docs.google.com/document/d/1CbGLLQcOo8jiY3JxLqkxEInoEbeVBTylwYgQidXKaf8/) | - Custom elements (e.g. role="img" for font icons) |
+| [1.4.5](https://docs.google.com/document/d/1hA9EVAysObCZCVQnAvbsL5cy9F3zpMrZPfS-ckuZhtU/) | Images of Text |
+| [1.4.9](https://docs.google.com/document/d/1eD1LLF2LaOVWw06MPkM7cLZHMhyRzJqkzwYAWqXZbVg/) | Images of Text (No Exception) |
+| 1.4.9a | Using text |
+| 1.4.9b | Customizable |
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 
@@ -23,7 +36,11 @@ Prior Lead(s): None
 
 ## Participants
 ### Current Participants
-[Name] please use format Last, First (Surname, Given) to facilitate including participants in the Working Draft Acknowledgements
 
 ### Former Participants
-None
+-   Makoto Ueki (lead)
+-   Todd Marquis Boutin
+-   Maya Sellon
+-   Caroline Desrosiers
+-   Cybele Sack
+-   Jennifer Chadwick

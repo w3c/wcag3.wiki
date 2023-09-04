@@ -7,7 +7,7 @@ Prior Lead(s): None
 
 ## Working Documents
 ### Current Work
-* [Aid navigation scratchpad](https://docs.google.com/document/d/1kK4hpc442KHSneOFwrHDWwKZM_XcIcqLzKied-VNLIg/)
+* [Clear purpose scratchpad](https://docs.google.com/document/d/1KhzQdfr3yGHEIWLva-SLahFNk6K6YlrUqJNkANOv0FA/)
 ### Archive
 * No prior WCAG3 subgroup work
 ### Prior work that may apply

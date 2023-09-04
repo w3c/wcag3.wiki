@@ -18,7 +18,7 @@ Results of 2022 Analysis of WCAG2 that could apply to this guideline
 |  | Warning about financial or privacy risks |
 |  | Motion |
 
-This work may be combined with Harm from Motion.  These potential outcome topics came from the analysis without specific WCAG2 success criteria attached.  
+This work may be combined with [Harm from Motion](https://github.com/w3c/wcag3/wiki/Harm-from-motion-guideline-subgroup).  These potential outcome topics came from the analysis without specific WCAG2 success criteria attached.  
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 

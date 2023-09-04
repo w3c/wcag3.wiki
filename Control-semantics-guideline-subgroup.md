@@ -26,8 +26,6 @@ Results of 2022 Analysis of WCAG2 that could apply to this guideline
 | 4.1.3a | Programmatic status messages |
 | 4.1.3b | Status interrupt level |
 | 4.1.3c | Appropriate areas identified as messages |
-### Archive
-* No prior WCAG3 subgroup work
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 

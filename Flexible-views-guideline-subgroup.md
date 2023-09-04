@@ -7,10 +7,19 @@ Prior Lead(s): None
 
 ## Working Documents
 ### Current Work
-* [Links to current documents]
-* [Link to GitHub Issues using Label]
+* [Flexible views scratchpad](https://docs.google.com/document/d/1d0RpZh4dqcSWOGsbxQ6Xdo_Lp6OMh3_8J-Z9Ttbm1Co/)
 ### Archive
-* [Links to earlier documents including prior iterations of the subgroup]
+* No prior WCAG3 subgroup work
+### Prior work that may apply
+Results of 2022 Analysis of WCAG2 that could apply to this guideline
+| WCAG2 Analysis Doc | SC Name | 
+--- | -- 
+| 1.4.10 | Reflow |
+| 1.4.10a | Reading text blocks |
+| [1.4.12](https://docs.google.com/document/d/1h2EGb6zd5stEjcPgh5m6g39t3Fn-U2tvS_sPBa7MAB4/) | Text Spacing |
+| 1.4.4 | Resize text |
+| 1.3.4 | Orientation |
+| 1.4.10b | Navigation without horizontal scrolling |
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 

@@ -7,10 +7,22 @@ Prior Lead(s): None
 
 ## Working Documents
 ### Current Work
-* [Links to current documents]
-* [Link to GitHub Issues using Label]
+* [Keyboard support scratchpad](https://docs.google.com/document/d/1BbIHra88rxtHbeBE9cqenCMYcv26ODiOonPLRdt7OHU/)
 ### Archive
-* [Links to earlier documents including prior iterations of the subgroup]
+* No prior WCAG3 subgroup work
+### Prior work that may apply
+Results of 2022 Analysis of WCAG2 that could apply to this guideline
+| WCAG2 Analysis Doc | SC Name | 
+--- | -- 
+| 2.1.1 | Keyboard |
+| 2.1.2 | No Keyboard Trap |
+| [2.1.4](https://docs.google.com/document/d/1pv0HehhUOZzjsaZKnsKWceWCQaEE2RFqVlr4R6LD5mM/) | Character Key Shortcuts |
+| 2.4.1 | Bypass Blocks |
+| 2.1.2a | Inform user of keyboard trap escape mechanism |
+| 2.1.1a | Keyboard controls |
+| 2.1.3 | Keyboard (No Exception) |
+| 2.1.3a | Operable with keyboard only |
+| 2.1.3b | Does not rely on timings of keystrokes |
 
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 

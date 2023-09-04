@@ -31,7 +31,7 @@
 | [Provide help](https://github.com/w3c/wcag3/wiki/provide-help-guideline-subgroup) | The site or app provides help | Placeholder |
 | [Structured content](https://github.com/w3c/wcag3/wiki/structured-content-guideline-subgroup) | Views have structure that helps user orient and navigate | Placeholder |
 | [Text appearance and semantics](https://github.com/w3c/wcag3/wiki/Text-appearance-and-semantics-guideline-subgroup) | Text uses appropriate fonts, layout and semantics | Placeholder |
-| [Timing and interruptions](https://github.com/w3c/wcag3/wiki/Timing-and-interruptions-guideline-subgroup) | The site or app minimizes the impact of timing and interruptions | Placeholder |
+| [Timing and interruptions](https://github.com/w3c/wcag3/wiki/Timing-and-interruptions-guideline-subgroup) | The site or app minimizes the impact of timing and interruptions | Active|
 | [User control](https://github.com/w3c/wcag3/wiki/user-control-guideline-subgroup) | Users have ability to control audio, movement, and auto updating | Placeholder |
 
 ## References from the WCAG2 Migration Analysis work in 2022 and 2023

@@ -8,7 +8,7 @@ Prior Lead(s): None
 ## Working Documents
 ### Current Work
 * [Aid navigation scratchpad](https://docs.google.com/document/d/1kK4hpc442KHSneOFwrHDWwKZM_XcIcqLzKied-VNLIg/)
-* [Github Issues on Captions](https://github.com/w3c/silver/issues?q=is%3Aopen+label%3A%22action%3A+assign+to+subgroup%22+label%3A%22Guideline%3A+XR+-+Captions%22+)
+
 ### Archive
 The XR Subgroup of the Silver Task Force drafted a Captions guideline for the First Public Working Draft of WCAG3 to demonstrate that WCAG3 could be used with emerging technology.  They produced a lot of useful information on user needs and several Methods and tests to support Captions guideline.  
 -   [XR Strategy White Paper Draft](https://docs.google.com/document/d/1om7h7HE-9sIPeBRmJrBSESQWsMGH8PysiWCpAUWXBUQ/)

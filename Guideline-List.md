@@ -1,7 +1,7 @@
 ## Links for Writing Guidelines
 
 * [Guideline Writing Process by Maturity Level Presentation](https://docs.google.com/presentation/d/1RxbC8hOB6wvX1EisJzbYezvJXe0rGgDPvgUiBGCUw6Q/) - updated in September 2023 for use at TPAC for guideline subgroups
-** [Process for Writing Guidelines using Maturity Levels](https://docs.google.com/document/d/1zW-UubALQOCokCoLnIuQrnGNKLm2uHi36S8yhAojrIE/) - details of each step of the guideline writing process to date
+* [Process for Writing Guidelines using Maturity Levels](https://docs.google.com/document/d/1zW-UubALQOCokCoLnIuQrnGNKLm2uHi36S8yhAojrIE/) - additional details of each step of the guideline writing process to date
 * [COGA info for WCAG3 sprint teams](https://docs.google.com/document/d/1m-vnccylky4-jWxWGuw3_JZCSajWK-5WQu1CKdeGdG4/) - helpful information from the Cognitive Accessibility Task Force for developing new WCAG3 guidelines 
 * [The WCAG 3 Subgroup Handbook](https://docs.google.com/document/d/12O-1BKwlx4iR43GvFzmScejq2xU9V-rehrlxN42st5M/) - logistics of running a subgroup
 * [Folder of Google documents for Drafts of Guidelines](https://drive.google.com/drive/folders/1NSWwowQHzolbxAoepoRFisPEkdQO-Xh2) - the folder where all the "scratchpad" documents and other collaborative drafts are stored

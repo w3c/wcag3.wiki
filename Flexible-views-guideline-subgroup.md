@@ -32,7 +32,12 @@ Results of 2022 Analysis of WCAG2 that could apply to this guideline
 
 ## Participants
 ### Current Participants
-* TBD
+* Chuck (facilitator)
+* Jon A
+* Scott O
+* Francis S
+* Shawn L
+* Mary Jo
 
 ### Former Participants
 None

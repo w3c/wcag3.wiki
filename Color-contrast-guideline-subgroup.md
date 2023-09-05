@@ -9,7 +9,7 @@ Prior Lead(s): Chris Loiselle
 ### Current Work
 * [Color and Contrast scratchpad](https://docs.google.com/document/d/1GOUnCDQIckGq-Pn35KGa-qa51NWUeecWxy_9f1qZI1E/)
 ### Archive
-The [Visual Contrast of Text](https://www.w3.org/WAI/GL/task-forces/silver/wiki/Visual_Contrast_of_Text_Subgroup) subgroup of the Silver Task Force wrote a guideline for the [First Public Working Draft of WCAG3](https://www.w3.org/TR/2021/WD-wcag-3.0-20210121/#visual-contrast-of-text) to demonstrate a guideline with a significant change from WCAG2.  Much of the research came from one subgroup member and did not have extensive peer review. This work needs consensus from other researchers in color contrast. There is a lot of useful and insightful material on and linked from this subgroup page.   
+The [Visual Contrast of Text](https://www.w3.org/WAI/GL/task-forces/silver/wiki/Visual_Contrast_of_Text_Subgroup) subgroup of the Silver Task Force wrote a guideline for the [First Public Working Draft of WCAG3](https://www.w3.org/TR/2021/WD-wcag-3.0-20210121/#visual-contrast-of-text) to demonstrate a guideline with a significant change from WCAG2.  The research and resulting algoritm requires extensive peer review from other researchers in color contrast before adoption. There is a lot of useful and insightful material on and linked from this subgroup page.   
 
 ### Prior work that may apply
 Results of 2022 Analysis of WCAG2 that could apply to this guideline

@@ -8,6 +8,7 @@ Prior Lead(s): Mike Crabb
 ## Working Documents
 ### Current Work
 * [Audio and Video Alternatives scratchpad](https://docs.google.com/document/d/1Hjp8lzf54h7dCsFQP5xqj0pZgWBSQJuOIK_FV36zIb0/edit#heading=h.s93f3iv21wtr)
+* [Summary issue of public feedback](https://github.com/w3c/wcag3/issues/23)
 
 ### Archive
 The XR Subgroup of the Silver Task Force drafted a Captions guideline for the First Public Working Draft of WCAG3 to demonstrate that WCAG3 could be used with emerging technology.  They produced a lot of useful information on user needs and several Methods and tests to support Captions guideline.  

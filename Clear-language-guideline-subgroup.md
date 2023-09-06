@@ -21,6 +21,7 @@ Prior Lead(s): None
 ### Current Work
 
 * [Clear Language working draft (2023)](https://docs.google.com/document/d/1JKJ32DK_A82ahsQ_k0RVPc-ZYpX5uuKtuGOLdo2OqyY/)
+* [Summary issue of public feedback](https://github.com/w3c/wcag3/issues/21)
 
 ### Comments on WCAG3 FPWD
 

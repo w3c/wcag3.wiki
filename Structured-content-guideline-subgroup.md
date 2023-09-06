@@ -9,6 +9,7 @@ Prior Lead(s): Jennifer Strickland and Shrirang Sahasrabudhe
 ## Working Documents
 ### Current Work
 * [Structured content scratchpad](https://docs.google.com/document/d/1EAQZ1Bt8FAzWU90ZDM1rP9nxiQj_fxuX4pV4rBx65nw/)
+* [Summary issue of public feedback](https://github.com/w3c/wcag3/issues/19)
 ### Archive
 The [Headings subgroup](https://www.w3.org/WAI/GL/task-forces/silver/wiki/Headings_Subgroup) of the Silver Task Force wrote a guideline for the [First Public Working Draft of WCAG3](https://www.w3.org/TR/2021/WD-wcag-3.0-20210121/#structured-content).  This guideline was the prototype for writing guidelines for WCAG3 in 2019 and 2020. 
 ### Prior work that may apply

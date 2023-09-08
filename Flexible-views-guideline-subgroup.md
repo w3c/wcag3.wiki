@@ -26,6 +26,7 @@ Results of 2022 Analysis of WCAG2 that could apply to this guideline
 
 ## Referenced Research
 * [Links to key research that supports the work]
+* For Reflow: [Operational Overhead Caused by Horizontal Scrolling Text](http://web.archive.org/web/20220121073555/http://nosetothepage.org/Fitz/2dScroll.html) by Wayne Dick, 2017. The study shows the impact of horizontal scrolling on reading effort
 
 ## Key Decisions Agreed on with Date
 * [YY-MM-DD] - [decision brief description]

@@ -7,7 +7,7 @@ Prior Lead(s): Kim Patch, Mobile Accessibility Task Force
 
 ## Working Documents
 ### Current Work
-* [Mobile and Pointer support scratchpad](https://docs.google.com/document/d/1BbIHra88rxtHbeBE9cqenCMYcv26ODiOonPLRdt7OHU/)
+* [Mobile and Pointer support scratchpad](https://docs.google.com/document/d/1Y9ihiYAgLfR83Cu6phRuPTcBr3N9Kr_uFD9cGuxpsgc/)
 ### Archive
 The [Mobile Accessibility Task Force](https://www.w3.org/WAI/GL/mobile-a11y-tf/) did some analysis of potential guidelines for WCAG3.  Links to their work follow:
 -   [Google Drive folder of MATF work on WCAG3](https://drive.google.com/drive/u/0/folders/1Q9md2AvmeTgvsT9GB62BsGvCaalDGtE6)

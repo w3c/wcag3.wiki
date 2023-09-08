@@ -29,11 +29,11 @@ Results of 2022 Analysis of WCAG2 that could apply to this guideline
 * [Adapting text research](https://www.w3.org/WAI/GL/low-vision-a11y-tf/wiki/Adapting_Text#Research)
 * 1.4.10 Reflow: 
     * [Operational Overhead Caused by Horizontal Scrolling Text](http://web.archive.org/web/20220121073555/http://nosetothepage.org/Fitz/2dScroll.html) by Wayne Dick, 2017. The study shows the impact of horizontal scrolling on reading effort
-    * [Low vision needs sections on tracking](https://www.w3.org/TR/low-vision-needs/#tracking)
+    * [Low Vision Neds sections on tracking](https://www.w3.org/TR/low-vision-needs/#tracking)
 * 1.4.4 Resize Text: 
-    * [Low vision needs sections on Perceiving](https://www.w3.org/TR/low-vision-needs/#perceiving)
+    * [Low Vision Needs sections on Perceiving](https://www.w3.org/TR/low-vision-needs/#perceiving)
 * 1.4.12 Text Spacing:
-    * [Low vision needs sections on Spacing for Reading](https://www.w3.org/TR/low-vision-needs/#spacing)
+    * [Low Vision Needs sections on Spacing for Reading](https://www.w3.org/TR/low-vision-needs/#spacing)
 
 ## Key Decisions Agreed on with Date
 * [YY-MM-DD] - [decision brief description]

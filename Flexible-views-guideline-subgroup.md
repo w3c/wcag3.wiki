@@ -26,6 +26,8 @@ Results of 2022 Analysis of WCAG2 that could apply to this guideline
 
 ## Referenced Research
 * [Links to key research that supports the work]
+
+The following list contains links to lists of research documents and links to information based on the Low Vision Task Force work on the existing SC in WCAG.
 * [Adapting text research](https://www.w3.org/WAI/GL/low-vision-a11y-tf/wiki/Adapting_Text#Research)
 * 1.4.10 Reflow: 
     * [Operational Overhead Caused by Horizontal Scrolling Text](http://web.archive.org/web/20220121073555/http://nosetothepage.org/Fitz/2dScroll.html) by Wayne Dick, 2017. The study shows the impact of horizontal scrolling on reading effort

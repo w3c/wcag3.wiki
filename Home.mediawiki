@@ -18,6 +18,7 @@ This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work.
 * <a href="https://github.com/w3c/wcag3/wiki/Template-for-subgroup-wiki-pages"> Subgroup Wiki Page Template</a>
 * <a href="https://docs.google.com/document/d/1GitKyTmNFiEmrN3Yogs81ZFzPMEERO2-7dTI9LKdwus/"> Guidelines Subgroup Meeting Template (Exploratory)</a>
 * <a href="https://github.com/w3c/wcag3/wiki/Chairing-Approach-to-Foundational-Topics"> Chairing Approach to Discussion Topics (Chairs need to revise)</a>
+<a href="https://docs.google.com/document/d/18ujMw0gr07py9OLzuPxF0iOECQUcqETf1fUzJBvcpOc/">Creating a PR for Exploratory Guidelines</a> - manual for updating guidelines in Github. 
 
 
 

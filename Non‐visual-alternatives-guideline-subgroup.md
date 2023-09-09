@@ -8,6 +8,7 @@ Prior Lead(s): Makoto Ueki
 ## Working Documents
 ### Current Work
 * [Non‐visual alternatives scratchpad](https://docs.google.com/document/d/1znxw1MZQrWV1pM9G7aQTRRzNkuM3APVdGcdv78WPiso/)
+* [Summary issue of public feedback](https://github.com/w3c/wcag3/issues/20)
 ### Archive
 The [Text Alternatives Subgroup](https://www.w3.org/WAI/GL/task-forces/silver/wiki/Alt_Text_Subgroup) of the Silver Task Force wrote a guideline and [Methods](https://www.w3.org/WAI/GL/WCAG3/2020/outcomes/text-alternative-available) for the [First Public Working Draft of WCAG3](https://www.w3.org/TR/2021/WD-wcag-3.0-20210121/#text-alternatives) to demonstrate a guideline that is substantially similar to WCAG2.  
 Method documents:

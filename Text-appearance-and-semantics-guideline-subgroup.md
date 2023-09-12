@@ -8,7 +8,8 @@ Prior Lead(s): None
 ## Working Documents
 ### Current Work
 * [Text appearance and semantics scratchpad](https://docs.google.com/document/d/1lQcEsBTyEskhCVergFDHDHLdhSGeMrzpp1W8PErFOjA/)
-* [Summary issue of public feedback](https://github.com/w3c/wcag3/issues/20)
+* [Text appearance Github branch]
+* [Text appearance Outcome list](https://raw.githack.com/w3c/wcag3/text-appearance-and-semantics/guidelines/index.html#text-appearance-and-semantics)  - view of draft Outcomes in Github branch
 ### Archive
 * No prior WCAG3 subgroup work
 ### Prior work that may apply

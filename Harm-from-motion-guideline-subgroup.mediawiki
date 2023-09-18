@@ -30,6 +30,7 @@ Write an exploratory version of the guideline and outcomes for '''Harm from moti
 * [https://docs.google.com/document/d/1jCOE4cO68V-QUiZEhJNkrQydNmW71ljaCGGu2Zmnlok/ Google Docs scratchpad]
 * <a href="https://docs.google.com/presentation/d/1fIJz7D312pOFImzKVCM9eTvQP8w0drJlf0td-xw6eOs/">Presentation to AGWG for 22 August 2023</a>
 * <a href="https://docs.google.com/presentation/d/1fIJz7D312pOFImzKVCM9eTvQP8w0drJlf0td-xw6eOs/">Presentation to AGWG for 29 August 2023</a> (same presentation file, updated
+* <a herf="https://raw.githack.com/w3c/wcag3/harm-from-motion/guidelines/">Preview of Pull Request for Harm from Motion Outcomes"</a>
 
 == Meeting minute ==
 * [https://www.w3.org/2023/08/21-wcag3-motion-minutes.html Minutes for 2023-08-21. Scribe: Jeanne]

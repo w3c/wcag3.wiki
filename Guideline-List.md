@@ -42,3 +42,6 @@
 * <a href="https://docs.google.com/document/d/1EsNS1z_WBt3Ey30m-At8V87jYeM65KoWSR7L3SRR3T4/">Proposal 2 - Organizing Guidelines by Use</a> - a proposal to organize guidelines by topics so we can recruit expertise in the topic. 2023 March
 * <a href="https://docs.google.com/spreadsheets/d/1_ST_9DwFsqjHIWtABcL0LmtAUiFMP1xDy-agjehqk9k/">Spreadsheet of guidelines with short names</a> 2023 March
 * <a href="https://drive.google.com/drive/folders/1t9H47G5gIUUSONx-Aly3UGCfQ7G0NI_V">Joint SC Breakdown Exercise</a> - Google Drive folder of individual success criterion analysis
+
+## TPAC 2023 Group Work
+* <a href="https://www.w3.org/WAI/GL/wiki/TPAC_2023_Schedule">TPAC 2023 Schedule</a> - scheduling, leaders, and participants in the initial exploratory subgroups during TPAC 2023.

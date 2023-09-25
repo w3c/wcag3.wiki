@@ -5,7 +5,6 @@
 * [COGA info for WCAG3 sprint teams](https://docs.google.com/document/d/1m-vnccylky4-jWxWGuw3_JZCSajWK-5WQu1CKdeGdG4/) - helpful information from the Cognitive Accessibility Task Force for developing new WCAG3 guidelines 
 * [The WCAG 3 Subgroup Handbook](https://docs.google.com/document/d/12O-1BKwlx4iR43GvFzmScejq2xU9V-rehrlxN42st5M/) - logistics of running a subgroup
 * [Folder of Google documents for Drafts of Guidelines](https://drive.google.com/drive/folders/1NSWwowQHzolbxAoepoRFisPEkdQO-Xh2) - the folder where all the "scratchpad" documents and other collaborative drafts are stored
-* <a href="https://drive.google.com/drive/folders/1t9H47G5gIUUSONx-Aly3UGCfQ7G0NI_V">Joint SC Breakdown Exercise (2022)</a> - Google Drive folder of individual success criterion analysis
 * <a href="https://w3c.github.io/fast/">The Framework for Accessible Specification of Technologies (FAST)</a> - a list of functional needs and user needs for accessibility.  This is under development, but robust enough to use.  
 
 ## Guideline List

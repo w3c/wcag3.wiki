@@ -10,6 +10,7 @@
 
 == 2022 ==
 * [https://docs.google.com/presentation/d/18W8M21acEeb5Z1ARdafTQc01_mzOvvjsS184_Qoma0c/edit#slide=id.g1544c217c09_0_74 TPAC discussion of models]
+* <a href="https://docs.google.com/document/d/1dingDd116FVx0QuxCemgHbReJfNxMZRSF1q3dJ9Uj5U/">Metrics and Plan for Evaluating Conformance</a> - update of the 2020 plan
 
 == 2020 ==
 === 2020 Conformance Support documents ===

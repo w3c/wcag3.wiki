@@ -24,6 +24,7 @@ Write an exploratory version of the guideline and outcomes for '''timing and int
 == Documents ==
 
 * [https://docs.google.com/document/d/15ORny9RyJl70T1pUU5Qb5PBvh6yDOkmGCerrUgmY1gc/ Google Docs scratchpad]
+* <a href="https://docs.google.com/presentation/d/1YFJaO3ARxGuZyq47keGXuD2E06Ryw9tWx9v-G3CYKT0/edit#slide=id.p">Presentation for Exploratory work</a>
 
 == Meeting minute ==
 

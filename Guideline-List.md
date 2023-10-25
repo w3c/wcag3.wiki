@@ -1,5 +1,6 @@
 ## Links for Writing Guidelines
 
+* <a href="https://docs.google.com/spreadsheets/d/1oy5Guap5wnMFhp4OPhgGn1ihuHYmksstPqMHMrc_Krg/edit#gid=0">Status of Outcomes</a> 
 * [Guideline Writing Process by Maturity Level Presentation](https://docs.google.com/presentation/d/1RxbC8hOB6wvX1EisJzbYezvJXe0rGgDPvgUiBGCUw6Q/) - updated in September 2023 for use at TPAC for guideline subgroups
 * [Process for Writing Guidelines using Maturity Levels](https://docs.google.com/document/d/1zW-UubALQOCokCoLnIuQrnGNKLm2uHi36S8yhAojrIE/) - additional details of each step of the guideline writing process to date
 * [COGA info for WCAG3 sprint teams](https://docs.google.com/document/d/1m-vnccylky4-jWxWGuw3_JZCSajWK-5WQu1CKdeGdG4/) - helpful information from the Cognitive Accessibility Task Force for developing new WCAG3 guidelines 

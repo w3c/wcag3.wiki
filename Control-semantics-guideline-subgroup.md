@@ -8,6 +8,7 @@ Prior Lead(s): None
 ## Working Documents
 ### Current Work
 * [Control Semantics scratchpad](https://docs.google.com/document/d/1CMr0zJeikB_9Cka5wkvGvXE7Eis9gSaPAADVilUtS4k/)
+* [Midpoint Presentation to AGWG](https://docs.google.com/presentation/d/1v4Lpt8k52RwngDhUuJo7n3HOTPk0SvZ11DxcSmqsPLE/)
 ### Archive
 * No prior WCAG3 subgroup work
 ### Prior work that may apply

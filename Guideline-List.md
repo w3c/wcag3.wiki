@@ -7,6 +7,7 @@
 * [The WCAG 3 Subgroup Handbook](https://docs.google.com/document/d/12O-1BKwlx4iR43GvFzmScejq2xU9V-rehrlxN42st5M/) - logistics of running a subgroup
 * [Folder of Google documents for Drafts of Guidelines](https://drive.google.com/drive/folders/1NSWwowQHzolbxAoepoRFisPEkdQO-Xh2) - the folder where all the "scratchpad" documents and other collaborative drafts are stored
 * <a href="https://w3c.github.io/fast/">The Framework for Accessible Specification of Technologies (FAST)</a> - a list of functional needs and user needs for accessibility.  This is under development, but robust enough to use.  
+* <a href="https://docs.google.com/spreadsheets/d/1fw0-q4_iZPZ44_PmvUbJBH8CtQtxwXEXlJ3jac1T5JY/">Outcome Template Prototype</a> - this Google Sheet takes the guideline, outcome, test, and user need information and organizes it in a database format for loading into a card sort program.
 
 ## Guideline List
 <a href="https://docs.google.com/spreadsheets/d/1oy5Guap5wnMFhp4OPhgGn1ihuHYmksstPqMHMrc_Krg/edit#gid=0">Status of Exploratory Guidelines</a> - follow up document from TPAC showing the "completeness" of each subgroup's work

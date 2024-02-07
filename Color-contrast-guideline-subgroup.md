@@ -40,6 +40,9 @@ Results of 2022 Analysis of WCAG2 that could apply to this guideline
 | 1.4.8e | Sufficient margins and padding around text |
 | [1.4.5](https://docs.google.com/document/d/1hA9EVAysObCZCVQnAvbsL5cy9F3zpMrZPfS-ckuZhtU/) | Images of Text, where the text is part of content meets contrast minimums. |
 | 1.4.5a | SVG containing text, rich-text formatted alt-text. |
+
+Also noting a [possible requirement for light/dark mode switching](https://github.com/WICG/proposals/issues/125).
+
 ## Minutes
 * [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 
 

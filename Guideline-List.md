@@ -37,8 +37,8 @@
 | [Timing and interruptions](https://github.com/w3c/wcag3/wiki/Timing-and-interruptions-guideline-subgroup) | The site or app minimizes the impact of timing and interruptions | Active|
 | [User control](https://github.com/w3c/wcag3/wiki/user-control-guideline-subgroup) | Users have ability to control audio, movement, and auto updating | Placeholder |
 
-## References from the WCAG2 Migration Analysis work in 2022 and 2023
-
+## References from the WCAG2 Migration Analysis work in 2022 to 2024
+* <a href="https://docs.google.com/spreadsheets/d/1KzolvG5iYGVqlhksRy9NmCh1aMgyCjTX3LbjhEqMbtE/">spreadsheet of the list of outcomes</a> for rewriting and adding research and target audience info. 
 * <a href="https://docs.google.com/spreadsheets/d/1xxzDux2aG4BNVXMVDnxKiNIgtfwIlAwy4XcEFPKnfuI/">spreadsheet of guidelines, outcomes, and tests</a> for evaluating proposals.  
 * <a href="https://docs.google.com/document/d/1EsNS1z_WBt3Ey30m-At8V87jYeM65KoWSR7L3SRR3T4/">Proposal 2 - Organizing Guidelines by Use</a> - a proposal to organize guidelines by topics so we can recruit expertise in the topic. 2023 March
 * <a href="https://docs.google.com/spreadsheets/d/1_ST_9DwFsqjHIWtABcL0LmtAUiFMP1xDy-agjehqk9k/">Spreadsheet of guidelines with short names</a> 2023 March

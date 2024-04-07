@@ -1,10 +1,9 @@
 ## <a href="https://github.com/w3c/wcag3/wiki">WCAG3 Home</a>
 ## Guidelines
-* [[Guideline List]]
-* <a href="https://github.com/w3c/wcag3/wiki/Clear-Language-Subgroup">Clear Language</a> (Exploratory)
-* <a href="https://github.com/w3c/wcag3/wiki/Error-Notification">Error Notifications</a> (Exploratory)
-* <a href="https://github.com/w3c/wcag3/wiki/Harm-from-motion-guideline-subgroup">Harm from Motion</a>  (Exploratory) 
-* <a href="https://github.com/w3c/wcag3/wiki/Timing-and-interruptions-guideline-subgroup">Timing and Interruptions</a>  (Exploratory) 
+* <a href="https://docs.google.com/document/d/1mxIImo7FgjyDzEu6J5jWvHIDFC_07TOR46Hn4hIAQvU/edit#heading=h.l86m24tnln43">Outcome List by Categories from 2024 Card Sort</a>
+* <a href="https://docs.google.com/document/d/1IgNr6WAd9ovk7t4sMrrZkLJzsFBDROOpw3i1oCxlCVQ/">Focus Appearance</a> (Exploratory to Developing)
+* [[Guideline List]] - Exploratory guidelines 2023
+ 
 ### Conformance 
 * <a href="https://docs.google.com/document/d/1uetP7czj1bnWEs3uVgEM_4vAGtOzKPaccqCrtq5V4FU/">Draft of Analyzing Conformance Options</a> - Feb-Apr 2024
 * <a href="https://github.com/w3c/wcag3/wiki/Conformance-Proposals-2018-to-present">Conformance Archive and Proposals from 2018 to present</a>

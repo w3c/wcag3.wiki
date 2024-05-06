@@ -8,6 +8,7 @@
 * <a href="https://docs.google.com/document/d/1uetP7czj1bnWEs3uVgEM_4vAGtOzKPaccqCrtq5V4FU/">Draft of Analyzing Conformance Options</a> - Feb-Apr 2024
 * <a href="https://github.com/w3c/wcag3/wiki/Conformance-Proposals-2018-to-present">Conformance Archive and Proposals from 2018 to present</a>
 * <a href="https://github.com/w3c/wcag3/wiki/Guidance-for-policy-makers-Subgroup">Guidance for Policy Makers Subgroup</a>
+* <a href="https://docs.google.com/document/d/1ghFMONS4Tm4vgv1Qe_FVM9eO2gBXgiDFCbukBxywNuc/edit#heading=h.px8yv8f3iipd">Early proposal for decision tree based conformance</a> - early thoughts on what a decision tree could look like in a conformance proposal. 
 ### Equity 
 These links leave WCAG3 for archived Silver github wiki. Permissions may differ. 
 * <a href="https://github.com/w3c/silver/wiki/Equity">Equity Archive</a>

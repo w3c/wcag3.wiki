@@ -5,6 +5,8 @@
 * [[Guideline List]] - Exploratory guidelines 2023
  
 ### Conformance 
+* <a href="https://docs.google.com/presentation/d/17VJvnm5UQW4WUzIoo9QNPVGfePgaZa8ifZWs-wtmv7E/">Conformance Conversations 2024</a> - a slide deck with links to the current conversations and documentations.  
+* <a href="https://docs.google.com/document/d/16B5q1DvKxTXioayJWzxFdXXxTrBClxBapBxokg8Nrjg/"> Conformance Proposal Comparison</a> -- 2024 Q2 table comparing essential parts of different proposals. 
 * <a href="https://docs.google.com/document/d/1uetP7czj1bnWEs3uVgEM_4vAGtOzKPaccqCrtq5V4FU/">Draft of Analyzing Conformance Options</a> - Feb-Apr 2024
 * <a href="https://github.com/w3c/wcag3/wiki/Conformance-Proposals-2018-to-present">Conformance Archive and Proposals from 2018 to present</a>
 * <a href="https://github.com/w3c/wcag3/wiki/Guidance-for-policy-makers-Subgroup">Guidance for Policy Makers Subgroup</a>

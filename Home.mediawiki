@@ -15,6 +15,7 @@ This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work.
 
 == Useful Links for Participants ==
 * <a href="https://www.w3.org/WAI/GL/wiki/Onboarding_for_working_in_Github"> Training for working in Github</a>
+* <a href="https://docs.google.com/document/d/1sugAtqie_x1XqHDZo1Im7ftDNllWeRV_ty4PULeoTV0/edit?usp=sharing">Writing Testable Outcomes</a>
 * <a href="https://docs.google.com/presentation/d/1RxbC8hOB6wvX1EisJzbYezvJXe0rGgDPvgUiBGCUw6Q/edit?pli=1#slide=id.g2175fb9d3cf_1_106"> Writing Guideline Exploratory</a>
 * <a href="https://docs.google.com/document/d/12O-1BKwlx4iR43GvFzmScejq2xU9V-rehrlxN42st5M/"> Subgroup Handbook</a>
 * <a href="https://github.com/w3c/wcag3/wiki/Template-for-subgroup-wiki-pages"> Subgroup Wiki Page Template</a>

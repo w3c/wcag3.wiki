@@ -5,7 +5,7 @@ This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work.
 ==Current Work==
 * <a href="https://www.w3.org/WAI/GL/wiki/Upcoming_agendas">Upcoming Agendas</a>
 * Guideline Subgroups: [[Guideline List]] 
-* <a href="https://github.com/w3c/wcag3/discussions">Asynchronous Discussions in Github<a>
+* <a href="https://github.com/w3c/wcag3/discussions">Asynchronous Discussions in Github</a>
 * Other Subgroups:
 ** [[Defining Views]]
 

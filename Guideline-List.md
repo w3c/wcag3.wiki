@@ -14,14 +14,14 @@
 
 [Pathways for WCAG 3](https://docs.google.com/spreadsheets/d/1Ecg9qFIUVCUQfAPgNSEZ8MmsCSjbAynK8hbGBU8NrzQ/edit?gid=2035961492#gid=2035961492)
 
-* [Help, Errors, Feedback and Triggers]
-* [Image and Media Alternatives & Control]
-* [Inputs]
-* [Interaction and AT Support]
-* [Organization, Structure and Cognitive Support]
-* [Plain Language, Consistency & Familiarity]
-* [Safety and Deception]
-* [Visual Appearance]
+* [Help, Errors, Feedback and Triggers](https://github.com/w3c/wcag3/wiki/help-path)
+* [Image and Media Alternatives & Control](https://github.com/w3c/wcag3/wiki/image-path)
+* [Inputs](https://github.com/w3c/wcag3/wiki/inputs-path)
+* [Interaction and AT Support](https://github.com/w3c/wcag3/wiki/interaction-path)
+* [Organization, Structure and Cognitive Support](https://github.com/w3c/wcag3/wiki/organization-path)
+* [Plain Language, Consistency & Familiarity](https://github.com/w3c/wcag3/wiki/plain-language-path)
+* [Safety and Deception](https://github.com/w3c/wcag3/wiki/safety-path)
+* [Visual Appearance](https://github.com/w3c/wcag3/wiki/appearance-path)
 
 ## Historic Guideline List - 2023 Placeholder to Exploratory
 <a href="https://docs.google.com/spreadsheets/d/1oy5Guap5wnMFhp4OPhgGn1ihuHYmksstPqMHMrc_Krg/edit#gid=0">Status of Exploratory Guidelines</a> - follow up document from TPAC showing the "completeness" of each subgroup's work

@@ -10,16 +10,18 @@
 
 ### Path List - 2025 Exploratory to Developing
 
+**Goal**: To identify guidance that needs additional research and mature all other guidance into developing status.
+
 [Pathways for WCAG 3](https://docs.google.com/spreadsheets/d/1Ecg9qFIUVCUQfAPgNSEZ8MmsCSjbAynK8hbGBU8NrzQ/edit?gid=2035961492#gid=2035961492)
 
-* [Help, Errors, Feedback and Triggers](https://github.com/w3c/wcag3/wiki/help-path)
-* [Image and Media Alternatives & Control](https://github.com/w3c/wcag3/wiki/image-path)
-* [Inputs](https://github.com/w3c/wcag3/wiki/inputs-path)
-* [Interaction and AT Support](https://github.com/w3c/wcag3/wiki/interaction-path)
-* [Organization, Structure and Cognitive Support](https://github.com/w3c/wcag3/wiki/organization-path)
-* [Plain Language, Consistency & Familiarity](https://github.com/w3c/wcag3/wiki/plain-language-path)
-* [Safety and Deception](https://github.com/w3c/wcag3/wiki/safety-path)
-* [Visual Appearance](https://github.com/w3c/wcag3/wiki/appearance-path)
+* [[Help, Errors, Feedback and Triggers]]
+* [[Image and Media Alternatives & Control]]
+* [[Inputs]]
+* [[Interaction and AT Support]]
+* [[Organization, Structure and Cognitive Support]]
+* [[Plain Language, Consistency & Familiarity]]
+* [[Safety and Deception]]
+* [[Visual Appearance]]
 
 ## 2023-2024 (Inactive)
 ### Links for Writing Guidelines

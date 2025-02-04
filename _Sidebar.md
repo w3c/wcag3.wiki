@@ -2,7 +2,7 @@
 ## Guidelines
 * <a href="https://docs.google.com/document/d/1mxIImo7FgjyDzEu6J5jWvHIDFC_07TOR46Hn4hIAQvU/edit#heading=h.l86m24tnln43">Outcome List by Categories from 2024 Card Sort</a>
 * <a href="https://docs.google.com/document/d/1IgNr6WAd9ovk7t4sMrrZkLJzsFBDROOpw3i1oCxlCVQ/">Focus Appearance Outcome Scratchpad</a> (Exploratory to Developing)
-* [[Guideline List]] - Exploratory guidelines 2023
+* [[Guideline Work]] 
  
 ### Conformance 
 

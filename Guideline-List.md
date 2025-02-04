@@ -1,16 +1,14 @@
-## Links for Writing Guidelines
+## 2025 (Active) 
 
-* <a href="https://docs.google.com/document/d/1mxIImo7FgjyDzEu6J5jWvHIDFC_07TOR46Hn4hIAQvU/">List of Outcomes by the new categories of March 2024</a>
-* <a href="https://docs.google.com/spreadsheets/d/1oy5Guap5wnMFhp4OPhgGn1ihuHYmksstPqMHMrc_Krg/edit#gid=0">Status of Outcomes</a> 
-* [Guideline Writing Process by Maturity Level Presentation](https://docs.google.com/presentation/d/1RxbC8hOB6wvX1EisJzbYezvJXe0rGgDPvgUiBGCUw6Q/) - updated in September 2023 for use at TPAC for guideline subgroups
-* [Process for Writing Guidelines using Maturity Levels](https://docs.google.com/document/d/1zW-UubALQOCokCoLnIuQrnGNKLm2uHi36S8yhAojrIE/) - additional details of each step of the guideline writing process to date
-* [COGA info for WCAG3 sprint teams](https://docs.google.com/document/d/1m-vnccylky4-jWxWGuw3_JZCSajWK-5WQu1CKdeGdG4/) - helpful information from the Cognitive Accessibility Task Force for developing new WCAG3 guidelines 
-* [The WCAG 3 Subgroup Handbook](https://docs.google.com/document/d/12O-1BKwlx4iR43GvFzmScejq2xU9V-rehrlxN42st5M/) - logistics of running a subgroup
-* [Folder of Google documents for Drafts of Guidelines](https://drive.google.com/drive/folders/1NSWwowQHzolbxAoepoRFisPEkdQO-Xh2) - the folder where all the "scratchpad" documents and other collaborative drafts are stored
-* <a href="https://w3c.github.io/fast/">The Framework for Accessible Specification of Technologies (FAST)</a> - a list of functional needs and user needs for accessibility.  This is under development, but robust enough to use.  
-* <a href="https://docs.google.com/spreadsheets/d/1fw0-q4_iZPZ44_PmvUbJBH8CtQtxwXEXlJ3jac1T5JY/">Outcome Template Prototype</a> - this Google Sheet takes the guideline, outcome, test, and user need information and organizes it in a database format for loading into a card sort program.
+### Resources
+* [2025 Subgroup Handbook](https://docs.google.com/document/d/1ByDvegN1EpA1rSWXPUAWmX_MGgXJlIgm/edit?usp=sharing&ouid=108128412827946725597&rtpof=true&sd=true)
+* [Guideline Template](https://docs.google.com/document/d/1MHJwOWJhGZS4zZYiF9ufNfxTmqFf6bf07vNHAAgfylE/edit?tab=t.0#heading=h.4fu2rk4qoiti)
+* [Decision Tree examples](https://docs.google.com/document/d/1y5r2ubojyx4kHOu01HqyC1WLkIPhJibwJigAHwLNwrI/edit?tab=t.0#heading=h.p9v2su9sl3ud)
+* [Conformance Conversations 2024](https://docs.google.com/presentation/d/17VJvnm5UQW4WUzIoo9QNPVGfePgaZa8ifZWs-wtmv7E/edit?usp=sharing)
+* [WCAG3 Explainer](https://www.w3.org/TR/wcag-3.0-explainer/#requirements-and-methods)
 
-## Active Path List - 2025 Exploratory to Developing
+
+### Path List - 2025 Exploratory to Developing
 
 [Pathways for WCAG 3](https://docs.google.com/spreadsheets/d/1Ecg9qFIUVCUQfAPgNSEZ8MmsCSjbAynK8hbGBU8NrzQ/edit?gid=2035961492#gid=2035961492)
 
@@ -23,7 +21,20 @@
 * [Safety and Deception](https://github.com/w3c/wcag3/wiki/safety-path)
 * [Visual Appearance](https://github.com/w3c/wcag3/wiki/appearance-path)
 
-## Historic Guideline List - 2023 Placeholder to Exploratory
+## 2023-2024 (Inactive)
+### Links for Writing Guidelines
+
+* <a href="https://docs.google.com/document/d/1mxIImo7FgjyDzEu6J5jWvHIDFC_07TOR46Hn4hIAQvU/">List of Outcomes by the new categories of March 2024</a>
+* <a href="https://docs.google.com/spreadsheets/d/1oy5Guap5wnMFhp4OPhgGn1ihuHYmksstPqMHMrc_Krg/edit#gid=0">Status of Outcomes</a> 
+* [Guideline Writing Process by Maturity Level Presentation](https://docs.google.com/presentation/d/1RxbC8hOB6wvX1EisJzbYezvJXe0rGgDPvgUiBGCUw6Q/) - updated in September 2023 for use at TPAC for guideline subgroups
+* [Process for Writing Guidelines using Maturity Levels](https://docs.google.com/document/d/1zW-UubALQOCokCoLnIuQrnGNKLm2uHi36S8yhAojrIE/) - additional details of each step of the guideline writing process to date
+* [COGA info for WCAG3 sprint teams](https://docs.google.com/document/d/1m-vnccylky4-jWxWGuw3_JZCSajWK-5WQu1CKdeGdG4/) - helpful information from the Cognitive Accessibility Task Force for developing new WCAG3 guidelines 
+* [The WCAG 3 Subgroup Handbook](https://docs.google.com/document/d/12O-1BKwlx4iR43GvFzmScejq2xU9V-rehrlxN42st5M/) - logistics of running a subgroup
+* [Folder of Google documents for Drafts of Guidelines](https://drive.google.com/drive/folders/1NSWwowQHzolbxAoepoRFisPEkdQO-Xh2) - the folder where all the "scratchpad" documents and other collaborative drafts are stored
+* <a href="https://w3c.github.io/fast/">The Framework for Accessible Specification of Technologies (FAST)</a> - a list of functional needs and user needs for accessibility.  This is under development, but robust enough to use.  
+* <a href="https://docs.google.com/spreadsheets/d/1fw0-q4_iZPZ44_PmvUbJBH8CtQtxwXEXlJ3jac1T5JY/">Outcome Template Prototype</a> - this Google Sheet takes the guideline, outcome, test, and user need information and organizes it in a database format for loading into a card sort program.
+
+### Guideline List - 2023 Placeholder to Exploratory
 <a href="https://docs.google.com/spreadsheets/d/1oy5Guap5wnMFhp4OPhgGn1ihuHYmksstPqMHMrc_Krg/edit#gid=0">Status of Exploratory Guidelines</a> - follow up document from TPAC showing the "completeness" of each subgroup's work
 | Short Name (links to detail wiki page) | Guideline | Status |
 --- | -- | --
@@ -51,7 +62,7 @@
 | [Timing and interruptions](https://github.com/w3c/wcag3/wiki/Timing-and-interruptions-guideline-subgroup) | The site or app minimizes the impact of timing and interruptions | Active|
 | [User control](https://github.com/w3c/wcag3/wiki/user-control-guideline-subgroup) | Users have ability to control audio, movement, and auto updating | Placeholder |
 
-## References from the WCAG2 Migration Analysis work in 2022 to 2024
+### References from the WCAG2 Migration Analysis work in 2022 to 2024
 * <a href="https://docs.google.com/spreadsheets/d/1SND7uAV2X7r-xSTuTbrTfgjMH8aY3ZbyhJRXDnVi398/edit#gid=1532086817">spreadsheet from the Categorization Exercise</a> - February 2023 work used to make the initial list of proposed guidelines from the work analyzing the WCAG 2 success criteria. 
 * <a href="https://docs.google.com/spreadsheets/d/1KzolvG5iYGVqlhksRy9NmCh1aMgyCjTX3LbjhEqMbtE/">spreadsheet of the list of outcomes</a> for rewriting and adding research and target audience info. 
 * <a href="https://docs.google.com/spreadsheets/d/1xxzDux2aG4BNVXMVDnxKiNIgtfwIlAwy4XcEFPKnfuI/">spreadsheet of guidelines, outcomes, and tests</a> for evaluating proposals.  
@@ -59,5 +70,5 @@
 * <a href="https://docs.google.com/spreadsheets/d/1_ST_9DwFsqjHIWtABcL0LmtAUiFMP1xDy-agjehqk9k/">Spreadsheet of guidelines with short names</a> 2023 March
 * <a href="https://drive.google.com/drive/folders/1t9H47G5gIUUSONx-Aly3UGCfQ7G0NI_V">Joint SC Breakdown Exercise</a> - Google Drive folder of individual success criterion analysis
 
-## TPAC 2023 Group Work
+### TPAC 2023 Group Work
 * <a href="https://www.w3.org/WAI/GL/wiki/TPAC_2023_Schedule">TPAC 2023 Schedule</a> - scheduling, leaders, and participants in the initial exploratory subgroups during TPAC 2023.

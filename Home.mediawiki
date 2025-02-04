@@ -3,7 +3,11 @@
 This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work. 
 
 ==Current Work==
-* [[Guideline List]] 
+* Guideline Subgroups: [[Guideline List]] 
+* Ongoing Discussions
+* Other Subgroups:
+** [[Defining Views]]
+
 
 == Key Documents ==
 * <a href="https://www.w3.org/TR/wcag-3.0/"> WCAG3 Latest Working Draft</a>

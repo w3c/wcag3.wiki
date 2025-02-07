@@ -1,5 +1,5 @@
 ## Meeting Times
-* 9:00am - 10:00am on Tuesdays
+* 10:00am-11:00am on Tuesdays EST
 
 ## Facilitator(s)
 * Makoto Ueki

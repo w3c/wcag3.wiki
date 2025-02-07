@@ -1,6 +1,19 @@
 ## Meeting Times
+* 9:00am - 10:00am on Tuesdays
+
 ## Facilitator(s)
+* Makoto Ueki
+* Frankie Wolf
+
 ## Participants
+* Atya Ratcliff
+* Jen Goulden
+* Laura Carlson
+* Nat Tarnoff
+
 ## Active Documents
 * [Folder on Google Drive](https://drive.google.com/drive/folders/1gKWjOmnx8ykesFeGDR7VmJdHImKf82Oq)
+* [Meeting Minutes](https://docs.google.com/document/d/1FXOmiZ7QjNhNuLlAyGgPkYTAhc6SmOhTRRFnuBEDtoc/edit)
+
+
 ## Historic Documents

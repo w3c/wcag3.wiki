@@ -1,6 +1,6 @@
 ## Meeting Times
 
-Fridays 
+Fridays 2pm UK / 3pm CET / 9am Eastern
 
 ## Facilitator(s)
 

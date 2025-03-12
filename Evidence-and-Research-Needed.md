@@ -14,4 +14,17 @@ Sometimes research may have been conducted but we haven't been able to locate it
 ## Research Needed
 
 ### Color Contrast Algorithm Support
-AG need research showing what color combinations best support reading and distinguishing between elements within the digital environment in order to evaluate possible 
+Research Questions
+- What color combinations (and at what font sizes) best support reading on modern digital displays, particularly for users with visual and cognitive disabilities?
+- What color combinations best support distinguishing between elements on modern digital displays, particularly for users with visual disabilities?
+- Based on proven color combinations, what existing or possible algorithms support people with visual and cognitive disabilities?
+
+### Line Spacing
+Research Questions
+- What line spacing best supports reading and comprehension for people with visual or cognitive disabiliites in non-Roman alphabets (particularly vertical written languages)?
+
+### Voice Input
+Research Questions
+- What support is needed for voice input users beyond existing standards?
+
+

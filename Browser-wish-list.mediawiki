@@ -1,0 +1,5 @@
+A place to put a wish-list for browser features / updates that could improve accessibility.
+
+<hr>
+
+A few notes from Alastair on his personal blog: https://alastairc.uk/2023/10/accessibility-improvements-for-user-agents/

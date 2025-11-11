@@ -1,3 +1,7 @@
+== 2024/2025 ==
+
+* [https://www.w3.org/TR/2025/DNOTE-wcag-3.0-explainer-20250904/#conformance-models WCAG 3 explainer from Sept 2025]
+
 == 2023 ==
 * [https://docs.google.com/document/d/1toDNN_WE-CfzIyT_sKsYB7qvDqeliHsch9KPpfsGzcU/edit#heading=h.1ac06nofs3n5 Option 1 from CSUN] includes: 
 ** Prerequisites and Sectors

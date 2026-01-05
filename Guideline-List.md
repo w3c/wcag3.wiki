@@ -1,7 +1,15 @@
 ## 2026 
 
 Guideline sub-groups:
+* [[Image and media alternatives]]
 * [[User-control]]
+* [[Text and wording]]
+* [[Input and focus, interactive components]]
+* [[Errors, task completion and help]]
+* [[User orientation, layout and structure]]
+* [[User control, prevent harm]]
+* [[Single sense and contrast]]
+* [[Sign language]]
 
 Other sub-groups:
 * [[Conformance]]

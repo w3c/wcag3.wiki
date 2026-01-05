@@ -1,3 +1,11 @@
+## 2026 
+
+Guideline sub-groups:
+* [User-control]
+
+Other sub-groups:
+* [Conformance]
+
 ## 2025 (Active) 
 
 ### Path List - 2025 Exploratory to Developing

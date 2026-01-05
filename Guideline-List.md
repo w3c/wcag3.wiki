@@ -14,7 +14,7 @@ Guideline sub-groups:
 Other sub-groups:
 * [[Conformance]]
 
-## 2025 (Active) 
+## 2025 (Archive) 
 
 ### Path List - 2025 Exploratory to Developing
 

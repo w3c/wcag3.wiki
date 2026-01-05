@@ -1,10 +1,10 @@
 ## 2026 
 
 Guideline sub-groups:
-* [User-control]
+* [[User-control]]
 
 Other sub-groups:
-* [Conformance]
+* [[Conformance]]
 
 ## 2025 (Active) 
 

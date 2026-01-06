@@ -4,7 +4,7 @@ Guideline sub-groups:
 * [[Image and media alternatives]]
 * [[User-control]]
 * [[Text and wording]]
-* [[Input and focus, interactive components]]
+* [[Input and focus, interactive components|Input and focus, interactive components subgroup]]
 * [[Errors, task completion and help]]
 * [[User orientation, layout and structure]]
 * [[User control, prevent harm]]

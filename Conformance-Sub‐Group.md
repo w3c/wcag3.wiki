@@ -1,0 +1,9 @@
+## General links
+
+* [Google drive Folder](https://drive.google.com/drive/folders/1n7Jso4p5wQ9ItSiS3aHPNyjN6tZy5a_R)
+* [Calendar event](https://www.w3.org/events/meetings/18417d3f-28d2-4419-9c46-bbb2142663a6/)
+* [Sub-group handbook](https://docs.google.com/document/d/14yisDDSTyfQX98F3yFKnk75SoOCOaI9bE5TmfBztbj0/edit?tab=t.addvom4xello#heading=h.hkk08au8s4r4)
+
+## Previous work:
+* [Current proposal](https://docs.google.com/presentation/d/1DlDxp8MCYXj3RWnFCCz13zsmM2fV4Wf8NbECKogdul8/edit?slide=id.g3a576931c5f_0_3#slide=id.g3a576931c5f_0_3)
+* [Previous proposals](https://github.com/w3c/wcag3/wiki/Conformance-Proposals-2018-to-present)

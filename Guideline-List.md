@@ -12,7 +12,7 @@ Guideline sub-groups:
 * [[Sign language]]
 
 Other sub-groups:
-* [[Conformance]]
+* [[Conformance-Sub‐Group]]
 
 ## 2025 (Archive) 
 

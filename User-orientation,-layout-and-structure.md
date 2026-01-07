@@ -1,6 +1,6 @@
 ## Key resources:
 
-*[Google Drive folder](https://drive.google.com/drive/folders/1n88TtLS9EHr4edDCHOhPk3QJhVtVb8Nl): currently empty, but this is where we’ll save new drafts, notes, and discussion materials.
+* [Google Drive folder](https://drive.google.com/drive/folders/1n88TtLS9EHr4edDCHOhPk3QJhVtVb8Nl): currently empty, but this is where we’ll save new drafts, notes, and discussion materials.
 * [Calendar event](https://www.w3.org/events/meetings/130ee6dd-9fbd-4fec-958a-7d146800f7d9/20260107T090000/): useful to save or export. I personally subscribe to my W3C calendar, which includes this and other AG events.
 * [Sub-group handbook](https://docs.google.com/document/d/1WkYBc_9PowZRcxp1ld13jkA2pHd-vvmeBf9sZzUDjJQ/edit?tab=t.0#heading=h.gjdgxs): outlines our overall approach to sub-group work.
 * [Guidelines we are focusing on](https://docs.google.com/spreadsheets/d/1piazz2fLXd58GHNdOoIefK01C5CuM8lN4SWkIAf84wE/edit?gid=1366753493#gid=1366753493): a spreadsheet listing the 22 guidelines currently in scope for our sub-group.

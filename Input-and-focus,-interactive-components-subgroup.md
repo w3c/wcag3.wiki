@@ -3,6 +3,7 @@ Wednesdays at 10am US Eastern / 1pm US Pacific / 5pm UK / 6pm Europe (not UK). O
 
 ## Facilitator(s)
 Francis Storr
+Gregg Vanderheiden
 
 ## Participants
 - Bruce Bailey
@@ -10,7 +11,7 @@ Francis Storr
 - Lori Oakley
 - Adam Page
 - Ryan Romaine
-- Gregg Vanderheiden
+
 
 ## Active Documents
 - [Folder on Google Drive](https://drive.google.com/drive/folders/1Zp4VftiHDkXnWnYcHRV8OzNHwHKHawL1)

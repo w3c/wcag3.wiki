@@ -6,6 +6,9 @@
 * [Guidelines we are focusing on](https://docs.google.com/spreadsheets/d/1piazz2fLXd58GHNdOoIefK01C5CuM8lN4SWkIAf84wE/edit?gid=1366753493#gid=1366753493): a spreadsheet listing the 22 guidelines currently in scope for our sub-group.
 * [Latest versions of provisions](https://docs.google.com/document/d/1Szzc87DUdZNlDUrjEEhU2HnoYLSIzfpiQbmFSghL5NI/edit?tab=t.0#heading=h.ueknp41rxu5p):  single document containing all provisions; this should be replaced by the editor’s draft shortly.
 
+## Current work
+* [January draft review](https://docs.google.com/document/d/1JiMY1pndzETXhsHlEG2vJhrbr9ko-6mWUg5VqmEXMFg/edit?usp=sharing)
+
 ## Previous scratchpads / resources:
 
 * [Recognizable layouts](https://docs.google.com/document/d/1G-t9D3dKncSIpfrPZy-pCQpWdbXyuNNMJvroM-7-wbE/edit?tab=t.0)

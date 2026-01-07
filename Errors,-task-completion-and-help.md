@@ -1,10 +1,10 @@
 ## Key resources:
 
 * [Google drive Folder](https://drive.google.com/drive/folders/1nrXoCFnPQhZpjV2drYoP8etz0TAHtG75)
-* [Calendar event](hhttps://www.w3.org/events/meetings/e023c4ec-4108-4bca-ad20-c2ac2a8ebed3/)
+* [Calendar event](https://www.w3.org/events/meetings/e023c4ec-4108-4bca-ad20-c2ac2a8ebed3/)
 * [Sub-group handbook](https://docs.google.com/document/d/14yisDDSTyfQX98F3yFKnk75SoOCOaI9bE5TmfBztbj0/edit?tab=t.addvom4xello#heading=h.hkk08au8s4r4)
 * [Guidelines we are focusing on](https://docs.google.com/spreadsheets/d/1piazz2fLXd58GHNdOoIefK01C5CuM8lN4SWkIAf84wE/edit?gid=1536203409#gid=1536203409)
-* [Latest versions of provisions](https://docs.google.com/document/d/1Szzc87DUdZNlDUrjEEhU2HnoYLSIzfpiQbmFSghL5NI/edit?tab=t.0#heading=h.ueknp41rxu5p)
+* [Latest WCAG 3 draft - Google Doc](https://docs.google.com/document/d/1Szzc87DUdZNlDUrjEEhU2HnoYLSIzfpiQbmFSghL5NI/edit?tab=t.0#heading=h.ueknp41rxu5p) / [Latest WCAG 3 spec preview](https://w3c.github.io/wcag3/guidelines/)
 
 ## Previous scratchpads / resources
 

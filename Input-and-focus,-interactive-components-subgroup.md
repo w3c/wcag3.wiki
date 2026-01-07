@@ -20,3 +20,7 @@ Wednesdays at 10am US Eastern / 1pm US Pacific / 5pm UK / 6pm Europe (not UK). O
 - [Guidelines we're working on](https://docs.google.com/spreadsheets/d/1piazz2fLXd58GHNdOoIefK01C5CuM8lN4SWkIAf84wE/edit?gid=1926974186#gid=1926974186)
 - [Latest provisions](https://docs.google.com/document/d/1Szzc87DUdZNlDUrjEEhU2HnoYLSIzfpiQbmFSghL5NI/)
 ## Historic Documents
+
+## Versions
+- [Working Draft - Public](https://www.w3.org/TR/wcag-3.0/) 
+- [Editors Draft - most up to date Version](https://w3c.github.io/wcag3/guidelines/)

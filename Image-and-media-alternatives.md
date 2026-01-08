@@ -19,7 +19,7 @@
 * [Google drive Folder](https://drive.google.com/drive/folders/1ijf5ieNdoWMuq5rS6X9CR2hq1doXlcGA)
 * [Calendar event](https://www.w3.org/events/meetings/d637ce2c-6350-4ee2-a6f0-85acda8f148d/)
 * [Sub-group handbook](https://docs.google.com/document/d/14yisDDSTyfQX98F3yFKnk75SoOCOaI9bE5TmfBztbj0/edit?tab=t.addvom4xello#heading=h.hkk08au8s4r4)
-* Guidelines we are focusing on:
+* [Guidelines we are focusing on - Spreadsheet](https://docs.google.com/spreadsheets/d/1piazz2fLXd58GHNdOoIefK01C5CuM8lN4SWkIAf84wE/edit?gid=1983435468#gid=1983435468)
   * [Guideline 2.1.1 Image alternatives](https://deploy-preview-414--wcag3.netlify.app/guidelines/#image-alternatives)
   * [Guideline 2.1.2 Media alternatives](https://deploy-preview-414--wcag3.netlify.app/guidelines/#media-alternatives)
   * [Guideline 2.1.3 Non-text alternatives](https://deploy-preview-414--wcag3.netlify.app/guidelines/#non-text-alternatives)

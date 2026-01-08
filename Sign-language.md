@@ -1,5 +1,4 @@
 ## Basic Information 
-IRC channel: [irc.w3.org](https://irc.w3.org/) channel: #wcag3-(subgroup)
 
 Lead: [Kevin White](mailto:kevin@w3.org) Contact the Accessibility Guidelines Working Group Planning [group-ag-plan@w3.org](mailto:group-ag-plan@w3.org) for contact info
 

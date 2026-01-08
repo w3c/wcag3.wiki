@@ -8,6 +8,7 @@ This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work.
 * <a href="https://github.com/w3c/wcag3/discussions">Asynchronous Discussions in Github</a>
 * Other Subgroups:
 ** [[Defining Views]]
+** [[Sign language]]
 *[[Evidence and Research Needed]]
 
 

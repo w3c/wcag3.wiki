@@ -1,3 +1,19 @@
+## Meeting
+
+* Tuesdays, 10:00 a.m. EST
+  * [Zoom meeting](https://w3c.zoom.us/j/86762768298?pwd=Z8coCiqbakIOKBgHbQxAbhrvHuaIl6.1)
+* [Minutes](https://docs.google.com/document/d/1FXOmiZ7QjNhNuLlAyGgPkYTAhc6SmOhTRRFnuBEDtoc/edit?tab=t.3wfzlzfm6s5y)
+
+## Participants
+
+* Makoto Ueki (Editor/lead)
+* Frankie Wolf (co-lead)
+* Laura Carlson
+* Eloisa Guerrero
+* Sam Hobson
+* Andrew Kirkpatrick
+* Priti Rohra
+
 ## Key resources:
 
 * [Google drive Folder](https://drive.google.com/drive/folders/1ijf5ieNdoWMuq5rS6X9CR2hq1doXlcGA)

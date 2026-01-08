@@ -26,6 +26,7 @@
   * [Guideline 2.1.4 Captions](https://deploy-preview-414--wcag3.netlify.app/guidelines/#captions)
   * [Guideline 2.1.5 Audio descriptions](https://deploy-preview-414--wcag3.netlify.app/guidelines/#audio-descriptions)
 * [Latest versions of provisions](https://docs.google.com/document/d/1Szzc87DUdZNlDUrjEEhU2HnoYLSIzfpiQbmFSghL5NI/edit?tab=t.0#heading=h.ueknp41rxu5p)
+* [GitHub issues](https://github.com/w3c/wcag3/issues?q=state%3Aopen%20label%3A%22Guideline%20Group%3A%20Image%20And%20Media%20Alternatives%22)
 
 ## Previous scratchpads / resources
 

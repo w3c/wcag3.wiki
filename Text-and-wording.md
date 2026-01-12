@@ -17,7 +17,7 @@ As of January 2026, the Text and Wording section has three subsections. Each sub
 * [Text appearance](https://docs.google.com/document/d/17BRUrfcdLmRFDFXiCjJLXTMMf4_objdf_rqSTnliN6g/edit?tab=t.0#heading=h.k9oe3pz5f0bq)
 * [Text-to-speech](https://docs.google.com/document/d/1PmzbsWnFYc1qAyc3xUuTLBDKUeVcl2xbLb1y4IBpVWE/edit?usp=sharing)
 ## Minutes
-* Meeting minutes document
+* [Meeting minutes document](https://docs.google.com/document/d/1nXQ6dOhGRsr74j8saix2FlB-DZagRsPraKZyNd-G6QU/edit?tab=t.3ilwa9w4r0sh)
 * Minutes will be emailed with the subject: [Subgroup name] Meeting Date, Week #
 * Minutes will also be sent to W3C repository
 ## Current Goals

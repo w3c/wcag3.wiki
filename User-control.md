@@ -5,6 +5,7 @@
 * [Sub-group handbook](https://docs.google.com/document/d/1WkYBc_9PowZRcxp1ld13jkA2pHd-vvmeBf9sZzUDjJQ/edit)
 * [Guidelines we are focusing on](https://docs.google.com/spreadsheets/d/1piazz2fLXd58GHNdOoIefK01C5CuM8lN4SWkIAf84wE/edit?gid=183448498#gid=183448498)
 * [Latest versions of provisions](https://docs.google.com/document/d/1Szzc87DUdZNlDUrjEEhU2HnoYLSIzfpiQbmFSghL5NI/edit?tab=t.0#heading=h.ueknp41rxu5p)
+* Issues, from the [pathway](https://github.com/w3c/wcag3/issues?q=state%3Aopen%20label%3A%22Path%3A%20User%20Control%20%26%20Prevent%20Harm%22)
 
 ## Previous scratchpads / resources
 

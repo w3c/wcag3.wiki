@@ -11,6 +11,7 @@
 * Kimberly McGee
 * Jeremy Katherman
 * John Kirkwood
+* Steven Hoober
 ## Scope of this Subgroup
 As of January 2026, the Text and Wording section has three subsections. Each subsection has a separate google doc:
 * [Clear language](https://docs.google.com/document/d/1sZ3nh2rKi1qnLzOK7AtkA_85YfYeCaFUnRLxGdHZZYc/edit?tab=t.0#heading=h.4qfbbmu7lxkm)

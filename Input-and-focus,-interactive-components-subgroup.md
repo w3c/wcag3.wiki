@@ -2,14 +2,14 @@
 Wednesdays at 10am US Eastern / 1pm US Pacific / 5pm UK / 6pm Europe (not UK). Other times can be found via [Time And Date](https://www.timeanddate.com/).
 
 ## Facilitator(s)
-- Francis Storr
-- Gregg Vanderheiden
+- Francis Storr — [@fstrr](https://github.com/fstrr)
+- Gregg Vanderheiden — [@GreggVan](https://github.com/GreggVan)
 
 ## Participants
-- Bruce Bailey
+- Bruce Bailey — [@bruce-usab](https://github.com/bruce-usab)
 - Jen Goulden
-- Lori Oakley
-- Adam Page
+- Lori Oakley — [@ljoakley](https://github.com/ljoakley)
+- Adam Page — [@adampage](https://github.com/adampage)
 - Ryan Romaine
 
 

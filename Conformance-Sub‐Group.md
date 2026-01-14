@@ -9,3 +9,4 @@
 * [Current proposal](https://docs.google.com/presentation/d/1DlDxp8MCYXj3RWnFCCz13zsmM2fV4Wf8NbECKogdul8/edit?slide=id.g3a576931c5f_0_3#slide=id.g3a576931c5f_0_3)
 * [Previous proposals](https://github.com/w3c/wcag3/wiki/Conformance-Proposals-2018-to-present)
 * [Use cases for WCAG conformance](https://w3c.github.io/silver/use-cases/)
+* [Policies related to conformance](https://docs.google.com/document/d/119Gv7cvKPP9TLjEtR1cD1yPyPvtX_lAdAeqfwv3NoOs/)

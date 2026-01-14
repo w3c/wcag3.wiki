@@ -1,5 +1,6 @@
 ## General links
 
+* [Current working document](https://docs.google.com/document/d/1BuZOGxddoZbPRmPB-CoNVfqSCiD0Cm3oaGeDQ3yJRI4/edit?tab=t.0)
 * [Google drive Folder](https://drive.google.com/drive/folders/1n7Jso4p5wQ9ItSiS3aHPNyjN6tZy5a_R)
 * [Calendar event](https://www.w3.org/events/meetings/18417d3f-28d2-4419-9c46-bbb2142663a6/)
 * [Sub-group handbook](https://docs.google.com/document/d/14yisDDSTyfQX98F3yFKnk75SoOCOaI9bE5TmfBztbj0/edit?tab=t.addvom4xello#heading=h.hkk08au8s4r4)

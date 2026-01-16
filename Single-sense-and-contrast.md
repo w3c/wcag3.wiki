@@ -8,7 +8,7 @@
 
 ## Current work
 * [Meeting Minutes](https://docs.google.com/document/d/1sl6Ah36ZQJ9r1pH87uAothwe8AdLpLwsnfAP2OpEhjs/edit?tab=t.0#heading=h.w77nqjneq654)
-* [Sing0le sense and contrast review - January 2026](https://docs.google.com/document/d/18p7b9KQ2R3esIn8Cbxsmc3Ru9Mfq5AxUp4mNfhW0VBg/edit?tab=t.0
+* [Single sense and contrast review - January 2026](https://docs.google.com/document/d/18p7b9KQ2R3esIn8Cbxsmc3Ru9Mfq5AxUp4mNfhW0VBg/edit?tab=t.0)
 
 ## Previous scratchpads / resources:
 

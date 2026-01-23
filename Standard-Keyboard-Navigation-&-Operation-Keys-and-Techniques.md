@@ -10,18 +10,18 @@ Over time additional techniques may be added if they become common and are suppo
 
 # Standard Keyboard Navigation-Operation Keys 
 The following keys (all of which that are present or typeable on most standard keyboards) are defined as the “Standard Navigation-Operation Keys”
-* TAB, 
-* ESC, 
-* RETURN, 
-* SPACEBAR, 
-* SHIFT*, 
-* CTRL*, 
-* ALT/OPTION*, 
-* COMMAND/WINDOW/SUPER*, 
-* 4 ARROW KEYS  (up, down, left, right)
-* ALPHA-NUMERIC KEYS - IF: 
-* * COMBINED WITH MODIFIER KEYS, OR
-* * IN Hint-JumpQuick ActionJump mode
+* **TAB** 
+* **ESC** 
+* **RETURN** 
+* **SPACEBAR** 
+* ***SHIFT** 
+* ***CTRL** 
+* ***ALT/OPTION** 
+* ***COMMAND/WINDOW/SUPER** 
+* **4 ARROW KEYS  (up, down, left, right)
+* **ALPHA-NUMERIC KEYS - IF:** 
+* * **COMBINED WITH MODIFIER KEYS**
+* * **OR IN Hint-JumpQuick ActionJump mode**
 
 **NOTE 1:** Modifier keys are marked with * above) or in Hint-JumpQuick ActionJump mode when there is no other use of alpha-numeric keys  
 **NOTE 2:** Hint-Jump Mode is a mode where single key presses are not accepted by any input field on the page but instead will jump to or activate an information popup or an different interactive element on the screen
@@ -29,7 +29,7 @@ The following keys (all of which that are present or typeable on most standard k
 # Standard Keyboard Navigation-Operation Techniques
 Only the following navigation techniques, which can be issued from all standard keyboards with simple single or key combinations without any timing requirements and which use only the following keys, which are present on all standard non-pointer-based keyboards (the Standard Keyboard Navigation-Operation Keys)
 
-Tab
+* ## Tab
  moves you forward to next interactive element
 If in a text field it may enter a TAB in the text or it may indent text or bullet 
  (in this case CTRL-TAB or ESC then TAB is used to move to next actionable item)

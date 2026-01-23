@@ -18,10 +18,10 @@ The following keys (all of which that are present or typeable on most standard k
 * ***CTRL** 
 * ***ALT/OPTION** 
 * ***COMMAND/WINDOW/SUPER** 
-* **4 ARROW KEYS  (up, down, left, right)
+* **4 ARROW KEYS  (up, down, left, right)**
 * **ALPHA-NUMERIC KEYS - IF:** 
-* * **COMBINED WITH MODIFIER KEYS**
-* * **OR IN Hint-JumpQuick ActionJump mode**
+   * **COMBINED WITH MODIFIER KEYS**
+   * **OR IN Hint-JumpQuick ActionJump mode**
 
 **NOTE 1:** Modifier keys are marked with * above) or in Hint-JumpQuick ActionJump mode when there is no other use of alpha-numeric keys  
 **NOTE 2:** Hint-Jump Mode is a mode where single key presses are not accepted by any input field on the page but instead will jump to or activate an information popup or an different interactive element on the screen
@@ -30,7 +30,7 @@ The following keys (all of which that are present or typeable on most standard k
 Only the following navigation techniques, which can be issued from all standard keyboards with simple single or key combinations without any timing requirements and which use only the following keys, which are present on all standard non-pointer-based keyboards (the Standard Keyboard Navigation-Operation Keys)
 
 * ## Tab
- moves you forward to next interactive element
+   * moves you forward to next interactive element
 If in a text field it may enter a TAB in the text or it may indent text or bullet 
  (in this case CTRL-TAB or ESC then TAB is used to move to next actionable item)
 ShiftTab

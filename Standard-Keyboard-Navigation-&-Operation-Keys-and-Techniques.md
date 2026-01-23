@@ -1,12 +1,13 @@
-# Purpose
-The purpose of this document is threefold:
+# Purpose of document
+The purpose of having a list of Standardized List of Keyboard Navigation & Operation Keys and Techniques is threefold:
 1. As a place for new keyboard-only users to learn about all the common keys and techniques used for navigating and operating web and other content while using only a keyboard (or alternate keyboard)
 1. For people developing web-pages and other software - to encourage them to support navigation using these standard keyboard navigation and operation keys and techniques
 1. When authors use other techniques beside these, they are required to document what those other keys or techniques are, either on the page or in a page/view that the user will see before they get to the page.  This list lets them know which keys/techniques they do not need to describe. 
 
 This list will be reviewed and updated until WCAG 3 is released.  It will then be locked with regard to requirements.
 
-Over time additional techniques may be added if they become common and are supported widely in browsers and AT. However, this is expected to be rare - and only makes it easier for authors to pass - and all older pages would pass automatically if they passed before the addition.
+Over time additional techniques may be added if they become common and are supported widely in browsers and AT. However, this is expected to be rare.  
+**NOTE:** If any techniques are added at a later time - it would only make it easier for authors to pass - since all older pages would pass automatically if they passed before the addition.
 
 # Standard Keyboard Navigation-Operation Keys 
 The following keys (all of which that are present or typeable on most standard keyboards) are defined as the “Standard Navigation-Operation Keys”
@@ -20,11 +21,12 @@ The following keys (all of which that are present or typeable on most standard k
 * ***COMMAND/WINDOW/SUPER** 
 * **4 ARROW KEYS  (up, down, left, right)**
 * **ALPHA-NUMERIC KEYS - IF:** 
-   * **COMBINED WITH MODIFIER KEYS**
-   * **OR IN Hint-JumpQuick ActionJump mode**
+   * **COMBINED WITH A STANDARD MODIFIER KEY**
+   * **OR IN "Hint-JumpQuick/ActionJump" mode**
 
-**NOTE 1:** Modifier keys are marked with * above) or in Hint-JumpQuick ActionJump mode when there is no other use of alpha-numeric keys  
-**NOTE 2:** Hint-Jump Mode is a mode where single key presses are not accepted by any input field on the page but instead will jump to or activate an information popup or an different interactive element on the screen
+**NOTE 1: STANDARD MODIFIER KEYS** are those keys marked with * above
+
+**NOTE 2: "Hint-JumpQuick/ActionJump Mode"** is a mode where single key presses are not accepted by any input field on the page but instead will jump to or activate an information popup or an different interactive element on the screen
 
 # Standard Keyboard Navigation-Operation Techniques
 Only the following navigation techniques, which can be issued from all standard keyboards with simple single or key combinations without any timing requirements and which use only the following keys, which are present on all standard non-pointer-based keyboards (the Standard Keyboard Navigation-Operation Keys)
@@ -56,8 +58,8 @@ Only the following navigation techniques, which can be issued from all standard 
 - **Using Tab to Cancel a SpaceBar Activation**
   - If you press the spacebar down on a “key-up” item and then hit tab while holding it down it will move off of that item without activating it.
 - **Enter/Return**
-  - (???) Activates item you are on
-  - (???) Activates the default button on page or dialog (e.g. submit, or OK)? 
+  - **(???)** Activates item you are on
+  - **(???)** Activates the default button on page or dialog (e.g. submit, or OK)? 
 - **CTRL-Enter/Return**
   - (anything here?) 
 - **Escape**
@@ -66,16 +68,18 @@ Only the following navigation techniques, which can be issued from all standard 
   - NOTE: a keyboard equivalent for ESCAPE is available even with keyboards that lack a dedicated escape key. (e.g.,control-[ or command-[ ) 
 - **CTRL-/** or **CMD-/** or (when not in a text input field) **QUESTIONMARK**
   - Show Keyboard Shortcuts 
-- **(???) CTRL-TAB 
+- **(???) CTRL-TAB** 
   - Moving between groups 
 
-(???) indicates question about this item 
+**(???)** indicates question about this item 
 
 > **REQUEST TO READERS** 
 > Please suggest any other keyboard navigation or operation commands that are BOTH commonly used and commonly supported by user agents, including assistive technologies.
 
 
-**NOTE 1:**  Other commands listed in ARIA can also be supported but are not “standard keyboard navigation techniques” if not listed above because they do not use keys present on all keyboards or are not commonly known.  They can be optional ways to do something but do not qualify as “standard keyboard navigation” techniques for use here) (https://www.w3.org/WAI/ARIA/apg/patterns/, https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface)
+**NOTE 1:**  Some of the commands listed in ARIA are not “**Standard Keyboard Navigation & Operation Techniques**” if not listed above because a) they do not use keys present on all keyboards or b) are not commonly known.  
+- They can be additional ways to do something **(see Note 3)** but do not qualify as **Standard Keyboard Navigation & Operation Techniques** for use here) 
+- (https://www.w3.org/WAI/ARIA/apg/patterns/, https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface)
 
 **NOTE 2:** Other common keyboard techniques for navigation-operation that would _**not**_ qualify for the list above or table below because they do not exist on all keyboards are:  **
 * Ctrl+Home 
@@ -84,8 +88,8 @@ Only the following navigation techniques, which can be issued from all standard 
 * Shift+Home 
 * Shift+End  **
 
-Providing these in addition to full navigation without them is fine and helpful to do however if they allow faster access when the user is using one of these keyboards. 
+**NOTE 3:** Providing additional shortcuts to allow faster access when the user is familiar with them and has the necessary keys on their keyboard is fine and helpful as long as all functionality is also achievable using the **Standard Keyboard Navigation & Operation Techniques**. 
 
 ## INSTITUTION SPECIFIC SHORTCUTS
-If content is only viewable within a certain institution (e.g. an intranet) then keyboard navigation techniques that are commonly known and used in that setting, and everyone in that setting has devices with the necessary keys, could be used in the content without further documentation since they would be “Standard Keyboard Navigation-Operation Techniques” for that setting - and the documentation requirements in 2.4 fundamental requirement [for input] would not be required.   
+If content is only viewable within a certain institution (e.g. an intranet) then keyboard navigation techniques that are commonly known and used in that setting, and everyone in that setting has devices with the necessary keys, could be used in the content without further documentation since they would be “Standard Keyboard Navigation-Operation Techniques” for that setting.
 * For example on an intranet at a company.

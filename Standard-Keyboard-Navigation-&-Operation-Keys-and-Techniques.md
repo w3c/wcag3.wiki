@@ -28,59 +28,64 @@ The following keys (all of which that are present or typeable on most standard k
 
 # Standard Keyboard Navigation-Operation Techniques
 Only the following navigation techniques, which can be issued from all standard keyboards with simple single or key combinations without any timing requirements and which use only the following keys, which are present on all standard non-pointer-based keyboards (the Standard Keyboard Navigation-Operation Keys)
+- **Tab**
+  - moves you forward to next interactive element
+  - If in a text field it may enter a TAB in the text or it may indent text or bullet
+    - (in this case CTRL-TAB or ESC then TAB is used to move to next actionable item) 
+- **ShiftTab**
+  - moves backwards to previous actionable element
+  - If in a text field it may reduce indent of text or bullet
+    - (in this case CTRL-TAB or ESC then TAB is used to move to next actionable item) 
+- **ArrowKeys**
+  - move you forward and backward (or up and down) within a group of selections after you have entered a group or control (e.g. dropdown list)
+    - move you up or down in a list or dropdown
+  - move you back and forth (or up and down) in a text field
+  - move you around in a table, tree, or grid
+  - move slider back and forth after having selected/entered it
+  - Open a menu with down arrow and open submenus with right-arrow
+  - In some environments (like iOS apps), move keyboard focus to interactive elements within content sections - within these sections, these may often not be reached by tabbing
+- **CTRL Tab + Shift CTRL Tab**
+  - In some environments like Android apps, often needed to move (back) to other sections - like getting back to the header
+  - In other environments like iOS apps, CTRL Tab / CTRL Shift tab may be the only way to focus interactive elements within content sections focused by tab
+- **Home, End**
+  - Home moves keyboard focus to the first keyboard focusable item, End moves keyboard focus to the last keyboard focusable item in a component.
+- **SpaceBar**
+  - Activate item which you are keyboard focused on (unless you are in a text entry field in which case it types a space).
+  - toggle “toggle controls” on and off
+  - When used in a text field, the spacebar moves the cursor forward around one character or line at a time. 
+- **Using Tab to Cancel a SpaceBar Activation**
+  - If you press the spacebar down on a “key-up” item and then hit tab while holding it down it will move off of that item without activating it.
+- **Enter/Return**
+  - (???) Activates item you are on
+  - (???) Activates the default button on page or dialog (e.g. submit, or OK)? 
+- **CTRL-Enter/Return**
+  - (anything here?) 
+- **Escape**
+  - Exit or deselect something you have entered.
+  - Close a popup, (modal) dialog tooltip
+  - NOTE: a keyboard equivalent for ESCAPE is available even with keyboards that lack a dedicated escape key. (e.g.,control-[ or command-[ ) 
+- **CTRL-/** or **CMD-/** or (when not in a text input field) **QUESTIONMARK**
+  - Show Keyboard Shortcuts 
+- **(???) CTRL-TAB 
+  - Moving between groups 
 
-* ## Tab
-   * moves you forward to next interactive element
-If in a text field it may enter a TAB in the text or it may indent text or bullet 
- (in this case CTRL-TAB or ESC then TAB is used to move to next actionable item)
-ShiftTab
-moves backwards to previous actionable element
-If in a text field it may reduce indent of text or bullet   
-(in this case CTRL-TAB or ESC then TAB is used to move to next actionable item)
-ArrowKeys
-move you forward and backward (or up and down) within a group of selections after you have entered a group or control (e.g. dropdown list)
-move you up or down in a list or dropdown 
-move you back and forth (or up and down) in a text field
-move you around in a table,tree, or grid
-move slider back and forth after having selected/entered it 
-Open a menu with down arrow and open submenus with right-arrow
-In some environments (like iOS apps) move keyboard focus to interactive elements within content sections - within these sections, these may often not be reached by tabbing
-CTRL Tab + Shift CTRL Tab
-In some environments like Android apps, often needed to move (back) to other sections - like getting back to the header
-In other environments like iOS apps, CTRL Tab / CTRL Shift tab may be the only way to focus interactive elements within content sections focused by tab
-Home, End
-Home moves keyboard focus to the first keyboard focusable item, End moves keyboard focus to the last keyboard focusable item in a component.
-SpaceBar
-Activate item which you are keyboard focused on (unless you are in a text entry field in which case it types a space).
-toggle “toggle controls” on and off
-When used in a text field, the spacebar moves the cursor forward around one character or line at a time. 
-Using Tab to Cancel a SpaceBar Activation
-If you press the spacebar down on a “key-up” item and then hit tab while holding it down it will move off of that item without activating it. 
-Enter/Return 
-Activates item item you are on 
-Activates the default button on page or dialog (e.g submit, or OK)?
-CTRL- Enter/Return
-(anything here?) 
-Escape
-Exit or deselect something you have entered.
-Close a popup, (modal) dialog tooltip
-NOTE:   a keyboard equivalent for ESCAPE is available even with keyboards that lack a dedicated escape key.  (e.g.,control-[   or   command-[  )
-CTRL-/   or  CMD-/   or  (when not in a text input field - ?)
-Show Keyboard Shortcuts
-(??? ANY  OTHER CTRL-KEY COMMANDS? Or   
- CTRL-TAB for moving between groups? )
+(???) indicates question about this item 
+
+> **REQUEST TO READERS** 
+> Please suggest any other keyboard navigation or operation commands that are BOTH commonly used and commonly supported by user agents, including assistive technologies.
 
 
-NOTE 1:  Other commands listed in ARIA can also be supported but are not “standard keyboard navigation techniques” if not listed above because they do not use keys present on all keyboards or are not commonly known.  They can be optional ways to do something but do not qualify as “standard keyboard navigation” techniques for use here) (https://www.w3.org/WAI/ARIA/apg/patterns/, https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface)
+**NOTE 1:**  Other commands listed in ARIA can also be supported but are not “standard keyboard navigation techniques” if not listed above because they do not use keys present on all keyboards or are not commonly known.  They can be optional ways to do something but do not qualify as “standard keyboard navigation” techniques for use here) (https://www.w3.org/WAI/ARIA/apg/patterns/, https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface)
 
-NOTE 2: Other common keyboard techniques for navigation-operation that would not qualify for the list above or table below because they do not exist on all keyboards are  
-Ctrl+Home, 
-Ctrl+End, 
-F6 (to navigate between frames), 
-Shift+Home, 
-Shift+End.  
-Providing these in addition to full navigation without them is good to do however if they allow faster access when the user is using one of these keyboards. 
+**NOTE 2:** Other common keyboard techniques for navigation-operation that would _**not**_ qualify for the list above or table below because they do not exist on all keyboards are:  **
+* Ctrl+Home 
+* Ctrl+End
+* F6 (to navigate between frames)
+* Shift+Home 
+* Shift+End  **
 
-NOTE 3:  INSTITUTION SPECIFIC SHORTCUTS
+Providing these in addition to full navigation without them is fine and helpful to do however if they allow faster access when the user is using one of these keyboards. 
+
+## INSTITUTION SPECIFIC SHORTCUTS
 If content is only viewable within a certain institution (e.g. an intranet) then keyboard navigation techniques that are commonly known and used in that setting, and everyone in that setting has devices with the necessary keys, could be used in the content without further documentation since they would be “Standard Keyboard Navigation-Operation Techniques” for that setting - and the documentation requirements in 2.4 fundamental requirement [for input] would not be required.   
-For example on an intranet at a company.
+* For example on an intranet at a company.

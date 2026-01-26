@@ -7,7 +7,6 @@ Guideline sub-groups:
 * [[Input and focus, interactive components|Input and focus, interactive components subgroup]]
 * [[Errors, task completion and help]]
 * [[User orientation, layout and structure]]
-* [[User control, prevent harm]]
 * [[Single sense and contrast]]
 * [[Sign language]]
 

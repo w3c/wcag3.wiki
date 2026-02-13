@@ -7,6 +7,10 @@
 * [Latest versions of provisions](https://w3c.github.io/wcag3/guidelines/)
 * Issues, from the [pathway](https://github.com/w3c/wcag3/issues?q=state%3Aopen%20label%3A%22Path%3A%20User%20Control%20%26%20Prevent%20Harm%22)
 
+## Tasks:
+* Each member of the sub-group needs to select 3-4 provisions to "shepherd".
+* We need to tag the [issues](https://github.com/w3c/wcag3/issues) with each of our issue tags. 
+
 ## Previous scratchpads / resources
 
 * [Prevent harm](https://docs.google.com/document/d/1VdHm66Fh5kB9--Lccrg2070La6hMRCguLcJpp_zZ-rs/edit?tab=t.0#heading=h.k9oe3pz5f0bq)

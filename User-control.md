@@ -3,7 +3,7 @@
 * [Google drive Folder](https://drive.google.com/drive/folders/18BoGQQNKquxNMhYR3xOOgJyzwp_4p2Ng)
 * [Calendar event](https://www.w3.org/events/meetings/845ab314-6b75-4676-929c-50d6ba75dcd0/)
 * [Sub-group handbook](https://docs.google.com/document/d/1WkYBc_9PowZRcxp1ld13jkA2pHd-vvmeBf9sZzUDjJQ/edit)
-* [Guidelines we are focusing on](https://docs.google.com/spreadsheets/d/1piazz2fLXd58GHNdOoIefK01C5CuM8lN4SWkIAf84wE/edit?gid=183448498#gid=183448498)
+* [Guidelines we are focusing on](https://docs.google.com/spreadsheets/d/1V7u1tjVsxL9NgN9ySoUtt0gmYReXSs0Y9Bc_R2RByzg/edit?gid=0#gid=0)
 * [Latest versions of provisions](https://w3c.github.io/wcag3/guidelines/)
 * Issues, from the [pathway](https://github.com/w3c/wcag3/issues?q=state%3Aopen%20label%3A%22Path%3A%20User%20Control%20%26%20Prevent%20Harm%22)
 

@@ -5,8 +5,11 @@
 * [Sub-group handbook](https://docs.google.com/document/d/14yisDDSTyfQX98F3yFKnk75SoOCOaI9bE5TmfBztbj0/edit?tab=t.addvom4xello#heading=h.hkk08au8s4r4)
 * [Guidelines we are focusing on](https://docs.google.com/spreadsheets/d/1piazz2fLXd58GHNdOoIefK01C5CuM8lN4SWkIAf84wE/edit?gid=1536203409#gid=1536203409)
 * [Latest WCAG 3 draft - Google Doc](https://docs.google.com/document/d/1Szzc87DUdZNlDUrjEEhU2HnoYLSIzfpiQbmFSghL5NI/edit?tab=t.0#heading=h.ueknp41rxu5p) / [Latest WCAG 3 spec preview](https://w3c.github.io/wcag3/guidelines/)
+* [ACT / WCAG 3 guide](https://docs.google.com/document/d/1i_O5J7D4BWMZAB7NaD4iplDRuqOjCvCGAaHdAirLUhE/edit?tab=t.bo2e33svugxv#heading=h.8k3m19m21u2) 
 
-## Previous scratchpads / resources
+## Older stuff
+
+### Previous scratchpads / resources
 
 * [Correct errors](https://docs.google.com/document/d/1GKKGDNX1rlCwq8ndvkJhw6wQeiYPM0-6hQY7rY61CsQ/edit?tab=t.x96pgoaoqjvx#heading=h.3ja8nv2vvloy)
 * [Prevent errors](https://docs.google.com/document/d/1jA1cOTNmFl1wzOwfuM4wZchlmDLE_KC6mrNYegkSMkM/edit?tab=t.x96pgoaoqjvx)

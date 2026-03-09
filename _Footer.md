@@ -4,4 +4,4 @@ WCAG3 is a project of the W3C [Accessibility Guidelines Working Group](https://w
 
 This Wiki page is edited by participants of the Accessibility Guidelines Working Group. It does not necessarily represent consensus and it may have incorrect information or information that is not supported by other Working Group participants, WAI, or W3C. It may also have some very useful information.
 
-[Privacy Policy](https://www.w3.org/WAI/GL/wiki/WCAG_WG:Privacy_policy) | [Disclaimers](https://www.w3.org/WAI/GL/wiki/WCAG_WG:General_disclaimer)
+[Privacy Policy](https://www.w3.org/policies/privacy/) | [Disclaimers](https://www.w3.org/policies/#disclaimers)

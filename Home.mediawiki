@@ -19,7 +19,7 @@ This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work.
 * <a href="https://www.w3.org/WAI/GL/wiki/Maturity_Labeling_Process"> WCAG3 Maturity Labeling Process</a>
 * <a href="https://github.com/w3c/wcag3">WCAG3 Github repository</a>
 * <a href="https://github.com/w3c/silver">Historical Silver Github repository</a>
-* <a href="https://github.com/w3c/wcag3/wiki/WCAG-3-Stlye-Guide">WCAG 3 Style guide</a>
+* [[WCAG 3 Style guide]]
 * <a href="https://www.w3.org/WAI/GL/wiki/Onboarding_for_working_in_Github">Onboarding Process</a>
 
 == Useful Links for Participants ==

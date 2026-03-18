@@ -4,6 +4,7 @@
 ### Objectives 
 * Publish WCAG 3 draft in Refining for wide review 
   * Prioritize coverage comparable to WCAG 2.2, then focus on key assertions and well defined requirements
+  * Prioritize HTML methods
   * Add key informative content to draft
     * User Needs (Guideline)
     * In Brief (Guideline)
@@ -18,10 +19,12 @@
 <tr>
    <th>Quarter</th>
    <th>Guidelines</th>
-   <th>Conformance / Other</th>
+   <th>Conformance</th>
+   <th>Policy & Reporting</th>
+   <th>Other</th>
 </tr>
 <tr>
-   <td>Q1 (Jan-Mar)</td>
+   <td>Q1 Jan-Mar</td>
    <td><ul><li>Subgroup work on requirements and assertions</li>
            <ul><li>Address GitHub issues</li>
            <li>Begin drafting ACT tests to refine requirement text and test procedure</li></ul>
@@ -29,7 +32,16 @@
    </td>
    <td>
         <ul><li>Conformance Subgroup - explore alternatives to current model</li>
-           <li>Better define scope including initial technology methods for WCAG 3</li>
+        </ul>
+   </td>
+   <td>
+        <ul>
+           <li>Begin list of policy contents within the conformance subgroup work</li>
+        </ul>
+   </td>
+   <td>
+        <ul>
+           <li>Better define scope for WCAG 3</li>
             <li>Begin addressing comments from publication</li>
             <li>Request specific reviews from related groups (e.g. WCAG2Mobile, WCAG2ICT, ACT, i18n)</li>
             <li>Begin defining technologies to focus on for first draft (e.g. mobile, VR, etc.)</li>
@@ -37,8 +49,9 @@
         </ul>
    </td>
 </tr>
+
 <tr>
-   <td>Q2 (Apr-Jun)</td>
+   <td>Q2 Apr-Jun</td>
    <td><ul><li>Continue subgroup work on requirements and assertions</li>
            <ul><li>Address GitHub issues</li> 
            <li>Complete 1+ techniques 1+ ACT tests for each requirement</li>   
@@ -46,19 +59,29 @@
        </ul>
    </td>
    <td>
-     <ul><li>Begin Policy document work</li>
+     <ul>
          <li>Finalize conformance model</li>
+         <li>Begin addressing comments from review</li>
+     </ul>     
+</td>
+   <td>
+     <ul><li>Begin Policy document work</li>
+     </ul>     
+  </td>
+   <td>
+     <ul>
          <li>Finalize and code WCAG 3 structure</li>
          <li>Continue addressing issues and comments</li>
-         <li>Finalize defining technologies to focus on for first draft (e.g. mobile, VR, etc.)</li>
+         <li>Finalize list of technologies to consider for WCAG 3.0 (e.g. mobile, VR, etc.)</li>
          <li>Work on core questions: Assertions</li>
          <li>Begin ACT review of tests</li>
          <li>Add User Needs</li>
      </ul>     
-</td>
+  </td>
+
 </tr>
 <tr>
-   <td>Q3 (Jul-Sep)</td>
+   <td>Q3 Jul-Sep</td>
    <td><ul><li>Continue subgroup work on requirements and assertions</li>
            <ul><li>Address GitHub issues</li> 
            <li>Complete 1+ techniques 1+ ACT tests for each requirement</li>   
@@ -68,7 +91,7 @@
    <td>Conformance / Other</td>
 </tr>
 <tr>
-   <td>Q4 (Oct-Dec)</td>
+   <td>Q4 Oct-Dec</td>
    <td>Guidelines</td>
    <td>Conformance / Other</td>
 </tr>

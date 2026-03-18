@@ -190,7 +190,7 @@
    <td><li>Continue addressing issues</li></td>
    <td><li>Continue work on policy document</li></td>
    <td><ul>
-         <li><strong>Possible FPWD on Assertions or Usability Testing</strong></li>
+         <li><strong>Possible FPWD Note on Assertions or Usability Testing</strong></li>
          <li>Continue addressing issues and comments</li>
          <li>Work on core questions: To Be Determined</li>
          <li>Continue ACT review of tests</li>
@@ -210,59 +210,8 @@
          <li>Continue addressing issues and comments</li>
          <li>Work on core questions: To Be Determined</li>
          <li>Continue ACT review of tests</li>
+         <li><strong>Publish CR Snapshot of WCAG 3</strong></li>
        </ul>
    </td>
 </tr>
 </table>
-
-
-
-
-
-
-
-
-
-
-
-## 2027
-| 2027 Q1 ||  
-* '''Publish Refining Draft for public comment'''
-
-||
-* Continue work on informative content
-* Continue work on Policy document
-
-|-
-| 2027 Q2 || 
-* Retrospective (AccessU)
-* Continue review and address of public comments
-
-|| 
-* Continue work on informative content
-* Continue work on Policy document
-|-
-| 2027 Q3 || 
-* Continue review and address of public comments
-|| 
-* Continue work on informative content
-* Continue work on Policy document
-|-
-| 2027 Q4 
-|| 
-* '''Publish Draft Candidate Recommendation (CR) Snapshot'''
-|| 
-* Continue work on informative content
-* Publish first working draft of Policy document
-
-|-
-|}
-
-=== 2026 (DRAFT) ===
-
-{| class="wikitable"
-|-
-! Quarter !! Guidelines !! Conformance / Other
-|-
--
-|}

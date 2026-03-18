@@ -46,6 +46,7 @@
             <li>Request specific reviews from related groups (e.g. WCAG2Mobile, WCAG2ICT, ACT, i18n)</li>
             <li>Begin defining technologies to focus on for first draft (e.g. mobile, VR, etc.)</li>
             <li>Work on core questions: Universal exceptions, Accessibility Supported</li>
+            <li>Start color algorithm research</li>
         </ul>
    </td>
 </tr>
@@ -95,9 +96,16 @@
            <li>Write in brief and intent sections</li>
        </ul>
   </td>
-   <th><li>Continue addressing issues</li></th>
-   <th><li>Continue work on policy document</li></th>
-   <th>Other</th>
+   <td><li>Continue addressing issues</li></td>
+   <td><li>Continue work on policy document</li></td>
+   <td>
+     <ul>         
+         <li><strong>Possible FPWD Note on color algorithm</strong></li>
+         <li>Continue addressing issues and comments</li>
+         <li>Work on core questions: To Be Determined</li>
+         <li>Continue ACT review of tests</li>
+     </ul>   
+</td>
 </tr>
 <tr>
    <td>Q4 Oct-Dec</td>
@@ -113,7 +121,11 @@
    <td><li>Continue addressing issues</li></td>
    <td><li>Continue work on policy document</li>
        <li>Begin considering scoping and reporting (After 2.2 WACG-EM)</li></td>
-   <td><ul><li>Retrospective</li></ul></td>
+   <td><ul><li>Retrospective</li>
+         <li>Continue addressing issues and comments</li>
+         <li>Work on core questions: To Be Determined</li>
+         <li>Continue ACT review of tests</li>
+   </ul></td>
 </tr>
 </table>
 
@@ -142,14 +154,11 @@
    </td>
    <td><li>Continue addressing issues</li></td>
    <td><li>Continue work on policy document</li></td>
-   <td>
-        <ul>
-           <li>Better define scope for WCAG 3</li>
-            <li>Begin addressing comments from publication</li>
-            <li>Request specific reviews from related groups (e.g. WCAG2Mobile, WCAG2ICT, ACT, i18n)</li>
-            <li>Begin defining technologies to focus on for first draft (e.g. mobile, VR, etc.)</li>
-            <li>Work on core questions: Universal exceptions, Accessibility Supported</li>
-        </ul>
+   <td><ul>
+         <li>Continue addressing issues and comments</li>
+         <li>Work on core questions: To Be Determined</li>
+         <li>Continue ACT review of tests</li>
+       </ul>
    </td>
 </tr>
 
@@ -162,19 +171,12 @@
    </td>
    <td><li>Continue addressing issues</li></td>
    <td><li>Continue work on policy document</li></td>
-   <td>
-     <ul>
-         <li><strong>Publish updated working draft</li>
-         <li>Finalize and code WCAG 3 structure</li>
+   <td><ul><li>Retrospective</li>
          <li>Continue addressing issues and comments</li>
-         <li>Finalize list of technologies to consider for WCAG 3.0 (e.g. mobile, VR, etc.)</li>
-         <li>Work on core questions: Assertions</li>
-         <li>Begin ACT review of tests</li>
-         <li>Add User Needs</li>
-         <li>Map provisions to functional needs (if needed)</li>
-         <li>Retrospective</li>
-     </ul>     
-  </td>
+         <li>Work on core questions: To Be Determined</li>
+         <li>Continue ACT review of tests</li>
+       </ul>
+   </td>
 
 </tr>
 <tr>
@@ -187,7 +189,13 @@
    </td>
    <td><li>Continue addressing issues</li></td>
    <td><li>Continue work on policy document</li></td>
-   <td><u><li>Possible FPWD on Usability Testing</li></td>
+   <td><ul>
+         <li><strong>Possible FPWD on Assertions or Usability Testing</strong></li>
+         <li>Continue addressing issues and comments</li>
+         <li>Work on core questions: To Be Determined</li>
+         <li>Continue ACT review of tests</li>
+       </ul>
+   </td>
 </tr>
 <tr>
    <td>Q4 Oct-Dec</td>
@@ -198,7 +206,12 @@
    </td>
    <td><li>Continue addressing issues</li></td>
    <td><li>Continue work on policy document</li>
-   <td<ul><li>Retrospective</li></ul></td>
+   <td><ul>
+         <li>Continue addressing issues and comments</li>
+         <li>Work on core questions: To Be Determined</li>
+         <li>Continue ACT review of tests</li>
+       </ul>
+   </td>
 </tr>
 </table>
 

@@ -31,8 +31,8 @@ Scoping and reporting
 **Note**: These are important but not within AGWG’s scope. Other areas of WAI would work on these.
 * Landing page and access point for broader information
 * Connect into or includes existing WAI resources
-** Tips for getting started
-** How people with disabilities use the web
+  * Tips for getting started
+  * How people with disabilities use the web
 * Role-based guidance & materials: Tips for achieving accessibility per provision.
 
 ## Notes

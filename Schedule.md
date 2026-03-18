@@ -1,4 +1,4 @@
-[20204-2025 Timeline](https://www.w3.org/WAI/GL/wiki/WCAG_3_Timeline)
+[2024-2025 Timeline](https://www.w3.org/WAI/GL/wiki/WCAG_3_Timeline)
 
 ## 2026
 ### 2026 Objectives 

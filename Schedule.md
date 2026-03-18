@@ -24,7 +24,7 @@
    <td>Q1 (Jan-Mar)</td>
    <td><ul><li>Subgroup work on requirements and assertions</li>
            <ul><li>Address GitHub issues</li>
-           <li>Draft ACT style tests to refine requirement text and test procedure</li></ul>
+           <li>Begin drafting ACT tests to refine requirement text and test procedure</li></ul>
        </ul>
    </td>
    <td>
@@ -32,18 +32,39 @@
            <li>Better define scope including initial technology methods for WCAG 3</li>
             <li>Begin addressing comments from publication</li>
             <li>Request specific reviews from related groups (e.g. WCAG2Mobile, WCAG2ICT, ACT, i18n)</li>
-            <li> Begin defining technologies to focus on for first draft(e.g. mobile, VR, etc.)</li>
+            <li>Begin defining technologies to focus on for first draft (e.g. mobile, VR, etc.)</li>
+            <li>Work on core questions: Universal exceptions, Accessibility Supported</li>
         </ul>
    </td>
 </tr>
 <tr>
    <td>Q2 (Apr-Jun)</td>
-   <td>Guidelines</td>
-   <td>Conformance / Other</td>
+   <td><ul><li>Continue subgroup work on requirements and assertions</li>
+           <ul><li>Address GitHub issues</li> 
+           <li>Complete 1+ techniques 1+ ACT tests for each requirement</li>   
+           <li>Continue refining requirement text and test procedure</li></ul>
+       </ul>
+   </td>
+   <td>
+     <ul><li>Begin Policy document work</li>
+         <li>Finalize conformance model</li>
+         <li>Finalize and code WCAG 3 structure</li>
+         <li>Continue addressing issues and comments</li>
+         <li>Finalize defining technologies to focus on for first draft (e.g. mobile, VR, etc.)</li>
+         <li>Work on core questions: Assertions</li>
+         <li>Begin ACT review of tests</li>
+         <li>Add User Needs</li>
+     </ul>     
+</td>
 </tr>
 <tr>
    <td>Q3 (Jul-Sep)</td>
-   <td>Guidelines</td>
+   <td><ul><li>Continue subgroup work on requirements and assertions</li>
+           <ul><li>Address GitHub issues</li> 
+           <li>Complete 1+ techniques 1+ ACT tests for each requirement</li>   
+           <li>Continue refining requirement text and test procedure</li></ul>
+       </ul>
+  </td>
    <td>Conformance / Other</td>
 </tr>
 <tr>
@@ -56,29 +77,6 @@
 
 
 
-
-
-||
-* ACT training on ACT format
-* Subgroup begins work on methods including tests
-* Begin Policy document
-
-|-
-| 2026 Q2 || 
-* Retrospective (AccessU)
-* Continue subgroup work on guidelines
-
-
-|| 
-* Subgroups continue work on methods and tests
-* ACT begin review of completed tests
-* Continue policy document
-* Begin assertions/usability testing content
-* Finalize conformance model
-
-|-
-| 2026 Q3 || 
-* Continue subgroup work on guidelines
 
 || 
 * ACT review of test cont.

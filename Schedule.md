@@ -1,7 +1,7 @@
 [20204-2025 Timeline](https://www.w3.org/WAI/GL/wiki/WCAG_3_Timeline)
 
 ## 2026
-### Objectives 
+### 2026 Objectives 
 * Publish WCAG 3 draft in Refining for wide review 
   * Prioritize coverage comparable to WCAG 2.2, then focus on key assertions and well defined requirements
   * Prioritize HTML methods
@@ -36,7 +36,7 @@
    </td>
    <td>
         <ul>
-           <li>Begin list of policy contents within the conformance subgroup work</li>
+           <li>Distinguish policy and conformance within conformance subgroup</li>
         </ul>
    </td>
    <td>
@@ -55,7 +55,9 @@
    <td><ul><li>Continue subgroup work on requirements and assertions</li>
            <ul><li>Address GitHub issues</li> 
            <li>Complete 1+ techniques 1+ ACT tests for each requirement</li>   
-           <li>Continue refining requirement text and test procedure</li></ul>
+           <li>Continue refining requirement text and test procedure</li>
+           <li>Write in brief and intent sections</li>
+</ul>
        </ul>
    </td>
    <td>
@@ -65,17 +67,21 @@
      </ul>     
 </td>
    <td>
-     <ul><li>Begin Policy document work</li>
+     <ul><li>Begin Policy document subgroup</li>
+         <li>Create outline of policy document</li>
      </ul>     
   </td>
    <td>
      <ul>
+         <li><strong>Publish updated working draft</li>
          <li>Finalize and code WCAG 3 structure</li>
          <li>Continue addressing issues and comments</li>
          <li>Finalize list of technologies to consider for WCAG 3.0 (e.g. mobile, VR, etc.)</li>
          <li>Work on core questions: Assertions</li>
          <li>Begin ACT review of tests</li>
          <li>Add User Needs</li>
+         <li>Map provisions to functional needs (if needed)</li>
+         <li>Retrospective</li>
      </ul>     
   </td>
 
@@ -86,14 +92,109 @@
            <ul><li>Address GitHub issues</li> 
            <li>Complete 1+ techniques 1+ ACT tests for each requirement</li>   
            <li>Continue refining requirement text and test procedure</li></ul>
+           <li>Write in brief and intent sections</li>
        </ul>
   </td>
-   <td>Conformance / Other</td>
+   <th><li>Continue addressing issues</li></th>
+   <th><li>Continue work on policy document</li></th>
+   <th>Other</th>
 </tr>
 <tr>
    <td>Q4 Oct-Dec</td>
-   <td>Guidelines</td>
-   <td>Conformance / Other</td>
+   <td>
+       <ul><li><strong>Publish updated working draft</li>
+          <li>Continue subgroup work on requirements and assertions</li>
+           <ul><li>Address GitHub issues</li> 
+           <li>Complete 1+ techniques 1+ ACT tests for each requirement</li>   
+           <li>Continue refining requirement text and test procedure</li></ul>
+           <li>Write in brief and intent sections</li>
+       </ul>
+   </td>
+   <td><li>Continue addressing issues</li></td>
+   <td><li>Continue work on policy document</li>
+       <li>Begin considering scoping and reporting (After 2.2 WACG-EM)</li></td>
+   <td><ul><li>Retrospective</li></ul></td>
+</tr>
+</table>
+
+
+## 2027
+### 2027 Objectives 
+* Move any remaining provisions to refining
+* Publish WCAG 3 as Candidate Recommendation Snapshot (CR Snapshot)
+* Publish policy document as First Publish Working Draft (FPWD)
+
+### 2027 Schedule
+<table summary="2027 WCAG 3 Schedule">
+<tr>
+   <th>Quarter</th>
+   <th>Guidelines</th>
+   <th>Conformance</th>
+   <th>Policy & Reporting</th>
+   <th>Other</th>
+</tr>
+<tr>
+   <td>Q1 Jan-Mar</td>
+   <td><ul><li>Subgroup work on requirements and assertions</li>
+           <ul><li>Address GitHub issues</li></ul>
+       </ul>
+   </td>
+   <td><li>Continue addressing issues</li></td>
+   <td><li>Continue work on policy document</li></td>
+   <td>
+        <ul>
+           <li>Better define scope for WCAG 3</li>
+            <li>Begin addressing comments from publication</li>
+            <li>Request specific reviews from related groups (e.g. WCAG2Mobile, WCAG2ICT, ACT, i18n)</li>
+            <li>Begin defining technologies to focus on for first draft (e.g. mobile, VR, etc.)</li>
+            <li>Work on core questions: Universal exceptions, Accessibility Supported</li>
+        </ul>
+   </td>
+</tr>
+
+<tr>
+   <td>Q2 Apr-Jun</td>
+   <td><ul><li>Subgroup work on requirements and assertions</li>
+           <ul><li>Address GitHub issues</li></ul>
+       </ul>
+   </td>
+   <td><li>Continue addressing issues</li></td>
+   <td><li>Continue work on policy document</li></td>
+   <td>
+     <ul>
+         <li><strong>Publish updated working draft</li>
+         <li>Finalize and code WCAG 3 structure</li>
+         <li>Continue addressing issues and comments</li>
+         <li>Finalize list of technologies to consider for WCAG 3.0 (e.g. mobile, VR, etc.)</li>
+         <li>Work on core questions: Assertions</li>
+         <li>Begin ACT review of tests</li>
+         <li>Add User Needs</li>
+         <li>Map provisions to functional needs (if needed)</li>
+         <li>Retrospective</li>
+     </ul>     
+  </td>
+
+</tr>
+<tr>
+   <td>Q3 Jul-Sep</td>
+   <td><ul><li>Subgroup work on requirements and assertions</li>
+           <ul><li>Address GitHub issues</li></ul>
+       </ul>
+   </td>
+   <td><li>Continue addressing issues</li></td>
+   <td><li>Continue work on policy document</li></td>
+   <td>Other</td>
+</tr>
+<tr>
+   <td>Q4 Oct-Dec</td>
+   <td><ul><li>Subgroup work on requirements and assertions</li>
+           <ul><li>Address GitHub issues</li></ul>
+       </ul>
+   </td>
+   <td><li>Continue addressing issues</li></td>
+   <td><li>Continue work on policy document</li>
+       <li>Begin considering scoping and reporting (After 2.2 WACG-EM)</li></td>
+   <td<ul><li>Retrospective</li></ul></td>
 </tr>
 </table>
 
@@ -101,26 +202,6 @@
 
 
 
-|| 
-* ACT review of test cont.
-* Subgroups continue work on methods and tests
-* Subgroups write In Brief and Intent sections
-* Continue work on first informative content
-* Continue work on policy and assertions/usability content
-
-|-
-| 2026 Q4 
-|| 
-* Retrospective (TPAC)
-* Review and refinement of draft
-** Subgroups address comments from review
-|| 
-
-
-* Continue work on first informative content
-* Continue work on policy and assertions/usability content
-
-|
 
 
 

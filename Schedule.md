@@ -136,7 +136,8 @@
 <tr>
    <td>Q1 Jan-Mar</td>
    <td><ul><li>Subgroup work on requirements and assertions</li>
-           <ul><li>Address GitHub issues</li></ul>
+           <ul><li>Address GitHub issues</li>
+               <li>Continue work on informative content</li></ul>
        </ul>
    </td>
    <td><li>Continue addressing issues</li></td>
@@ -154,8 +155,9 @@
 
 <tr>
    <td>Q2 Apr-Jun</td>
-   <td><ul><li>Subgroup work on requirements and assertions</li>
-           <ul><li>Address GitHub issues</li></ul>
+   <td>
+       <ul><li>Address GitHub issues</li>
+           <li>Continue work on informative content</li></ul>
        </ul>
    </td>
    <td><li>Continue addressing issues</li></td>
@@ -177,23 +179,25 @@
 </tr>
 <tr>
    <td>Q3 Jul-Sep</td>
-   <td><ul><li>Subgroup work on requirements and assertions</li>
-           <ul><li>Address GitHub issues</li></ul>
+   <td>
+       <ul><li>Address GitHub issues</li>
+           <li>Continue work on informative content</li></ul>
+       </ul>
        </ul>
    </td>
    <td><li>Continue addressing issues</li></td>
    <td><li>Continue work on policy document</li></td>
-   <td>Other</td>
+   <td><u><li>Possible FPWD on Usability Testing</li></td>
 </tr>
 <tr>
    <td>Q4 Oct-Dec</td>
-   <td><ul><li>Subgroup work on requirements and assertions</li>
-           <ul><li>Address GitHub issues</li></ul>
+   <td>
+       <ul><li>Address GitHub issues</li>
+           <li>Continue work on informative content</li></ul>
        </ul>
    </td>
    <td><li>Continue addressing issues</li></td>
    <td><li>Continue work on policy document</li>
-       <li>Begin considering scoping and reporting (After 2.2 WACG-EM)</li></td>
    <td<ul><li>Retrospective</li></ul></td>
 </tr>
 </table>

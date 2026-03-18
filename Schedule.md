@@ -2,17 +2,16 @@
 
 ## 2026
 ### Objectives 
-* WCAG 3 draft in Refining and out for wide review 
-** Prioritize coverage comparable to WCAG 2.2, then focus on key assertions and well defined requirements
-** Refine conformance approach
+* Publish WCAG 3 draft in Refining for wide review 
+  * Prioritize coverage comparable to WCAG 2.2, then focus on key assertions and well defined requirements
+  * Add key informative content to draft
+    * User Needs (Guideline)
+    * In Brief (Guideline)
+    * Test Procedure (Requirement)
+    * 1+ Techniques (Method)
+    * 1+ ACT rules (Method)
+  * Refine conformance approach
 * Begin work on Policy document
-* Document structure defined
-* Key informative content in draft
-** User Needs (Guideline)
-** In Brief (Guideline)
-** Test Procedure (Requirement)
-** 1+ Techniques (Method)
-** 1+ ACT rules (Method)
 
 ### 2026 Schedule
 <table summary="2026 WCAG 3 Schedule">

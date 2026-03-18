@@ -1,0 +1,150 @@
+[20204-2025 Timeline](https://www.w3.org/WAI/GL/wiki/WCAG_3_Timeline)
+
+## 2026
+### Objectives 
+* WCAG 3 draft in Refining and out for wide review 
+** Prioritize coverage comparable to WCAG 2.2, then focus on key assertions and well defined requirements
+** Refine conformance approach
+* Begin work on Policy document
+* Document structure defined
+* Key informative content in draft
+** User Needs (Guideline)
+** In Brief (Guideline)
+** Test Procedure (Requirement)
+** 1+ Techniques (Method)
+** 1+ ACT rules (Method)
+
+### 2026 Schedule
+<table summary="2026 WCAG 3 Schedule">
+<tr>
+   <th>Quarter</th>
+   <th>Guidelines</th>
+   <th>Conformance / Other</th>
+</tr>
+<tr>
+   <td>Q1 (Jan-Mar)</td>
+   <td><ul><li>Subgroup work on requirements and assertions</li>
+           <ul><li>Address GitHub issues</li>
+           <li>Draft ACT style tests to refine requirement text and test procedure</li></ul>
+       </ul>
+   </td>
+   <td>
+        <ul><li>Conformance Subgroup - explore alternatives to current model</li>
+           <li>Better define scope including initial technology methods for WCAG 3</li>
+            <li>Begin addressing comments from publication</li>
+            <li>Request specific reviews from related groups (e.g. WCAG2Mobile, WCAG2ICT, ACT, i18n)</li>
+            <li> Begin defining technologies to focus on for first draft(e.g. mobile, VR, etc.)</li>
+        </ul>
+   </td>
+</tr>
+<tr>
+   <td>Q2 (Apr-Jun)</td>
+   <td>Guidelines</td>
+   <td>Conformance / Other</td>
+</tr>
+<tr>
+   <td>Q3 (Jul-Sep)</td>
+   <td>Guidelines</td>
+   <td>Conformance / Other</td>
+</tr>
+<tr>
+   <td>Q4 (Oct-Dec)</td>
+   <td>Guidelines</td>
+   <td>Conformance / Other</td>
+</tr>
+</table>
+
+
+
+
+
+
+||
+* ACT training on ACT format
+* Subgroup begins work on methods including tests
+* Begin Policy document
+
+|-
+| 2026 Q2 || 
+* Retrospective (AccessU)
+* Continue subgroup work on guidelines
+
+
+|| 
+* Subgroups continue work on methods and tests
+* ACT begin review of completed tests
+* Continue policy document
+* Begin assertions/usability testing content
+* Finalize conformance model
+
+|-
+| 2026 Q3 || 
+* Continue subgroup work on guidelines
+
+|| 
+* ACT review of test cont.
+* Subgroups continue work on methods and tests
+* Subgroups write In Brief and Intent sections
+* Continue work on first informative content
+* Continue work on policy and assertions/usability content
+
+|-
+| 2026 Q4 
+|| 
+* Retrospective (TPAC)
+* Review and refinement of draft
+** Subgroups address comments from review
+|| 
+
+
+* Continue work on first informative content
+* Continue work on policy and assertions/usability content
+
+|
+
+
+
+
+
+
+## 2027
+| 2027 Q1 ||  
+* '''Publish Refining Draft for public comment'''
+
+||
+* Continue work on informative content
+* Continue work on Policy document
+
+|-
+| 2027 Q2 || 
+* Retrospective (AccessU)
+* Continue review and address of public comments
+
+|| 
+* Continue work on informative content
+* Continue work on Policy document
+|-
+| 2027 Q3 || 
+* Continue review and address of public comments
+|| 
+* Continue work on informative content
+* Continue work on Policy document
+|-
+| 2027 Q4 
+|| 
+* '''Publish Draft Candidate Recommendation (CR) Snapshot'''
+|| 
+* Continue work on informative content
+* Publish first working draft of Policy document
+
+|-
+|}
+
+=== 2026 (DRAFT) ===
+
+{| class="wikitable"
+|-
+! Quarter !! Guidelines !! Conformance / Other
+|-
+-
+|}

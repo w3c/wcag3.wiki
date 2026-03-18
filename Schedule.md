@@ -46,7 +46,7 @@
             <li>Request specific reviews from related groups (e.g. WCAG2Mobile, WCAG2ICT, ACT, i18n)</li>
             <li>Begin defining technologies to focus on for first draft (e.g. mobile, VR, etc.)</li>
             <li>Work on core questions: Universal exceptions, Accessibility Supported</li>
-            <li>Start color algorithm research</li>
+            <li>Begin color algorithm research</li>
         </ul>
    </td>
 </tr>

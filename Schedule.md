@@ -1,6 +1,6 @@
 [2024-2025 Timeline](https://www.w3.org/WAI/GL/wiki/WCAG_3_Timeline)
 
-**Note:** The overall goal for this 2 year period is to reach a snapshot candidate recommendation. Historically, it has taken an additional 2 years from that point to final publication.
+**Note:** The overall goal for this 2 year period is to reach a snapshot candidate recommendation (CR). Historically, it has taken an additional 2 years from that point to final publication.
 
 ## 2026
 ### 2026 Objectives 

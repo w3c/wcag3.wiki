@@ -74,7 +74,6 @@
   </td>
    <td>
      <ul>
-         <li><strong>Publish updated working draft</li>
          <li>Finalize and code WCAG 3 structure</li>
          <li>Continue addressing issues and comments</li>
          <li>Finalize list of technologies to consider for WCAG 3.0 (e.g. mobile, VR, etc.)</li>
@@ -83,6 +82,7 @@
          <li>Add User Needs</li>
          <li>Map provisions to functional needs (if needed)</li>
          <li>Retrospective</li>
+         <li><strong>Publish updated working draft</li>
      </ul>     
   </td>
 
@@ -175,6 +175,7 @@
          <li>Continue addressing issues and comments</li>
          <li>Work on core questions: To Be Determined</li>
          <li>Continue ACT review of tests</li>
+         <li><strong>Publish updated working draft</li>
        </ul>
    </td>
 

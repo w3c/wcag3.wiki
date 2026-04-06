@@ -46,7 +46,7 @@
            <li>Better define scope for WCAG 3</li>
             <li>Begin addressing comments from publication</li>
             <li>Request specific reviews from related groups (e.g. WCAG2Mobile, WCAG2ICT, ACT, i18n)</li>
-            <li>Begin defining technologies to focus on for first draft (e.g. mobile, VR, etc.)</li>
+            <li>Begin defining platforms to focus on for first draft (e.g. mobile, VR, etc.)</li>
             <li>Work on core questions: Universal exceptions, Accessibility Supported</li>
             <li>Begin color algorithm research</li>
         </ul>
@@ -78,7 +78,7 @@
      <ul>
          <li>Finalize and code WCAG 3 structure</li>
          <li>Continue addressing issues and comments</li>
-         <li>Finalize list of technologies to consider for WCAG 3.0 (e.g. mobile, VR, etc.)</li>
+         <li>Finalize list of platforms to consider for WCAG 3.0 (e.g. mobile, VR, etc.)</li>
          <li>Work on core questions: Assertions</li>
          <li>Begin ACT review of tests</li>
          <li>Add User Needs</li>

@@ -12,5 +12,7 @@ Please practice the following to help the co-chairs move the work forward in the
 * In main AG synchronous meetings:
    * Use a Nickname that helps chairs and scribes know who you are. Your name, if possible, helps a great deal
    * If you want to speak queue using "q+ to [say or ask what you want]"
-   * Keep comments on topic. Please wait to bring up a new topic till the current one is done
+   * If you agree with a point another speaker makes, please use +1 to [person] or [topic]. If you are on queue to say the same thing, remove yourself.
+   * If you disagree with a point, please use -1 to [topic].
+   * Keep comments on the current discussion topic. Please wait to bring up a new discussion topic till the current one is done
    * Keep to one main points at a time

@@ -20,7 +20,7 @@ The Accessibility Guidelines Working Group relies on its participants to create 
 ## Asynchronous Work
 * Participate in GitHub discussions on topics that matter to you. These discussions feed the meeting agendas.
    * Please comment when you vote -1
-* Actively participate in a subgroup
+* Actively participate in a subgroup and/or taskforce
 
 
 

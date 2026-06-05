@@ -1,4 +1,15 @@
-## Key resources:
+## Participants
+
+* Hidde de Vries (editor/lead)
+* Poornima Badhan Subramanian 
+* Steve Faulkner 
+* Chris Grimley 
+* Rashmi Katakwar 
+* Steve Kerr 
+* Venkata Vemuri 
+* Illai Zeevi
+
+## Key resources
 
 * [Google drive Folder](https://drive.google.com/drive/folders/1nrXoCFnPQhZpjV2drYoP8etz0TAHtG75)
 * [Calendar event](https://www.w3.org/events/meetings/e023c4ec-4108-4bca-ad20-c2ac2a8ebed3/)

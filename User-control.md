@@ -1,4 +1,18 @@
-## Key resources:
+## Participants
+
+* Alastair Campbell (editor/lead)
+* Helen Burge
+* Tiffany Burtin
+* Jory Cunningham
+* Azlan Cuttilan
+* Atya Ratcliff
+* Graham Richie
+* Lisa Seeman-Horwitz
+* Gregg Vanderheiden
+* Frankie Wolf
+* Filippo Zorzi
+
+## Key resources
 
 * [Google drive Folder](https://drive.google.com/drive/folders/18BoGQQNKquxNMhYR3xOOgJyzwp_4p2Ng)
 * [Calendar event](https://www.w3.org/events/meetings/845ab314-6b75-4676-929c-50d6ba75dcd0/)
@@ -7,7 +21,7 @@
 * [Latest versions of provisions](https://w3c.github.io/wcag3/guidelines/)
 * Issues, from the [pathway](https://github.com/w3c/wcag3/issues?q=state%3Aopen%20label%3A%22Path%3A%20User%20Control%20%26%20Prevent%20Harm%22)
 
-## Tasks:
+## Tasks
 * Each member of the sub-group needs to select 3-4 provisions to "shepherd".
 * We need to tag the [issues](https://github.com/w3c/wcag3/issues) with each of our issue tags. 
 

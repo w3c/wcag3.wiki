@@ -14,7 +14,7 @@
 * Andrew Kirkpatrick
 * Priti Rohra
 
-## Key resources:
+## Key resources
 
 * [Google drive Folder](https://drive.google.com/drive/folders/1ijf5ieNdoWMuq5rS6X9CR2hq1doXlcGA)
 * [Calendar event](https://www.w3.org/events/meetings/d637ce2c-6350-4ee2-a6f0-85acda8f148d/)

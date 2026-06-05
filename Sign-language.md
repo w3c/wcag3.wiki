@@ -1,12 +1,13 @@
-## Basic Information 
 
-Lead: [Kevin White](mailto:kevin@w3.org) Contact the Accessibility Guidelines Working Group Planning [group-ag-plan@w3.org](mailto:group-ag-plan@w3.org) for contact info
+## Participants
 
-Participants:
+* Kevin White (editor/lead)
+* Erin Evans
+* Ashlee Fisher
+* Abraham Glasser
+* Katherine Lees
 
-* [Bryan Trogdon](https://www.w3.org/users/138956/)
-
-### Meeting time
+## Meeting time
 
 [Wednesdays 2pm UK / 3pm CET / 9am Eastern](https://www.w3.org/events/meetings/1800df4c-5bdc-4367-81d8-2278fb81c599/)
 

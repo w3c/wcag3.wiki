@@ -14,6 +14,7 @@ The Accessibility Guidelines Working Group relies on its participants to create 
 * If you agree with a point another speaker makes, please use +1 to [person] or [topic]. 
    * If you are on queue to say the same thing as someone who has spoken previously, remove yourself from queue after +1 
 * If you disagree with a point, please use -1 to [topic].
+* Each person has no more than 2 minutes to make their point.
 * Keep your comments to one main point at a time. If you have additional points, add yourself back to the queue
 * Keep comments to the current discussion topic. When possible, please wait to bring up a new discussion topic till the current topic is complete.
 

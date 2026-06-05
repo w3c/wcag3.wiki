@@ -1,4 +1,15 @@
-## Key resources:
+## Participants
+
+* Giacomo Petri (editor/lead)
+* Heather Bellis 
+* Sazzad Mahamud 
+* Laura Miller 
+* Mary Jo Mueller 
+* Glenda Sims 
+* Shawn Thompson 
+* Ben Tillyer 
+
+## Key resources
 
 * [Google Drive folder](https://drive.google.com/drive/folders/1cE_aQ5fFgX9HxulZSCVt7AXEBm3yrNl9): currently empty, but this is where we’ll save new drafts, notes, and discussion materials.
 * [Calendar event](https://www.w3.org/events/meetings/130ee6dd-9fbd-4fec-958a-7d146800f7d9/20260107T090000/): useful to save or export. I personally subscribe to my W3C calendar, which includes this and other AG events.

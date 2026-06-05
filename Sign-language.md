@@ -18,18 +18,3 @@
 
 ### Archive
 * [Some background in 2.1.5 Audio description](https://docs.google.com/document/d/1X-ua6Ec4lT-lcbWHmuZ0hYaiEJ8F6NFFEHow0NHqUOg/edit?tab=t.0#heading=h.x6ysj74o2gk7)
-
-## Minutes
-* [List of links to minutes or note from all subgroup meetings with most recent minutes on top] 
-
-## Referenced Research
-* [Links to key research that supports the work]
-
-## Key Decisions Agreed on with Date
-* [YY-MM-DD] - [decision brief description]
-
-## Participants
-### Current Participants
-[Name] please use format Last, First (Surname, Given) to facilitate including participants in the Working Draft Acknowledgements
-### Former Participants
-[Name]

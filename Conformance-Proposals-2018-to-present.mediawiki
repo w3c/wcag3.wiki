@@ -1,4 +1,4 @@
-=== 2026 ==
+== 2026 ==
 
 * [https://docs.google.com/presentation/d/17t8pDzWZzRZS4B2hU3TLUXT6nBS5ILy1hLtMK4kk4sY/edit?slide=id.p#slide=id.p Conformance sub-group summary]
 * [https://docs.google.com/document/d/1BuZOGxddoZbPRmPB-CoNVfqSCiD0Cm3oaGeDQ3yJRI4/edit?tab=t.gytni4nzgdho Conformance sub-group detailed document and proposals]

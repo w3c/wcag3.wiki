@@ -24,16 +24,16 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 | Internationalization Topic | History | Status |  |
 | :---- | :---- | :---- | :---- |
-| How can we write WCAG 3 or supplemental documentation to better support larger / fast changing web sites and applications? | **GitHub Discussion** TBD **Surveys** TBD  **Minutes** TBD |  |  |
-| How can we write WCAG 3 to support small sites? | **GitHub Discussion** TBD **Surveys** TBD  **Minutes** TBD |  |  |
-| How do we support evolving technologies? | **GitHub Discussion** TBD **Surveys** TBD  **Minutes** TBD | **Resolved**: Writing technology neutral provisions, technology specific methods and tests. |  |
+| How can we write WCAG 3 or supplemental documentation to better support larger / fast changing web sites and applications? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
+| How can we write WCAG 3 to support small sites? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
+| How do we support evolving technologies? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | **Resolved**: Writing technology neutral provisions, technology specific methods and tests. |  |
 
 ## Internationalization
 
 | Internationalization Topic | History | Status |  |
 | :---- | :---- | :---- | :---- |
 | How can we support internationalization of WCAG 3? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | After exploring registries and guardrail languages, the current suggestion is to republish WCAG 3 when enough research is available to add requirements for additional languages. Languages that do not have research to support the provision would pass the provision by default. | Schedule for AG discussion |
-| How do we promote research in non-English language and alphabets? | ***GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | Draft calls out need for research in provisions that are language/alphabet dependent. | Staff/chairs are working to identify partners in various languages and document research needed. |
+| How do we promote research in non-English language and alphabets? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | Draft calls out need for research in provisions that are language/alphabet dependent. | Staff/chairs are working to identify partners in various languages and document research needed. |
 | How do we write guidance that depends on certain contexts (e.g., human language, design differences)? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  |  |
 
 ## User Generated 3rd Party Content
@@ -52,7 +52,7 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 | Policy Topic | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
-| What considerations are there for uptake in a policy environment? | **GitHub Discussion** TBD **Surveys** TBD  **Minutes** TBD | Conformance subgroup has begun collecting content for policy work.  | Schedule for AG discussion |
+| What considerations are there for uptake in a policy environment? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | Conformance subgroup has begun collecting content for policy work.  | Schedule for AG discussion |
 | How do we bridge the gap between WCAG 2's conformance model on pages and legislators asking for conforming websites? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  |  |
 
 ## Assertions

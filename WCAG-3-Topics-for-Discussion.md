@@ -4,28 +4,6 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## Accessibility Supported
 
-<table summary="Accessibility supported" style="width:100%">
-<tr>
-  <th  style="width:30%">Accessibility Supported Topic</th>
-  <th>History</th>
-  <th>Status</th>
-  <th>Next Steps</th>
-</tr>
-<tr>
-  <td> How comprehensive (across language, OS, browser, etc) does support need to be before guidance is not needed or before the author can assume passing without further effort?</td>
-  <td>
-    <strong>GitHub Discussion</strong>
-      <ul><li>TBD</li></ul>   
-    <strong>Surveys</strong>
-      <ul><li>TBD</li></ul>
-    <strong>Minutes</strong>
-      <ul><li>TBD</li></ul>
-  </td>
-  <td></td>
-  <td>Schedule for AG discussion</td>
-</table>
-
-
 | Accessibility Supported Topic | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | How comprehensive (across language, OS, browser, etc) does support need to be before guidance is not needed or before the author can assume passing without further effort? | **GitHub Discussion**  **Surveys**  **Minutes**  |  | Schedule for AG discussion |

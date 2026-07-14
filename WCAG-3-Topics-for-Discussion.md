@@ -4,7 +4,7 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## Accessibility Supported
 
-| <div style="width: 120px;">Accessibility Supported Topic</div> | <div style="width: 60px;">History</div> | Status | Next Steps |
+| <div style="width: 110px;">Accessibility Supported Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | How comprehensive (across language, OS, browser, etc) does support need to be before guidance is not needed or before the author can assume passing without further effort? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 | How do we write WCAG 3 and supporting materials so that as coverage increases or when coverage is universal within a closed ecosystem, the user agent and AT support can be claimed as conforming even if the author did nothing? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>    | **Resolved**: Outcome centered requirements framed as “available” rather than “provided” Finalized in [3 March Draft](https://www.w3.org/TR/2026/WD-wcag-3.0-20260303/) | Discuss any additional or replacement solutions if they are brought to the group. |
@@ -13,7 +13,7 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## Conformance
 
-| <div style="width: 120px;">Conformance Topic</div> | <div style="width: 70px;">History</div> | Status | Next Steps |
+| <div style="width: 110px;">Conformance Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | What conformance model will we use? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | FPWD model raised concerns about the work to count instances. Current draft includes an initial proposed model but working group is currently exploring alternatives. | Reach consensus on what falls inside and outside of conformance. |
 | Can we require conformance claims be machine readable so that any organization that makes a claim also log it in a machine readable way (APA)? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |

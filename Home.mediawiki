@@ -5,6 +5,7 @@ This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work.
 == Project Management Documents ==
 * [[Publications & Deliverables]]
 * [[Schedule]]
+* [[Topics for Discussion]]
 
 ==Current Work==
 * <a href="https://www.w3.org/WAI/GL/wiki/Upcoming_agendas">Upcoming Agendas</a>

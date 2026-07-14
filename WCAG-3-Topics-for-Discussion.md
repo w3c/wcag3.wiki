@@ -15,7 +15,7 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 | Conformance Topic | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
-| What conformance model will we use? | **GitHub Discussion** TBD **Surveys** TBD  **Minutes** TBD | FPWD model raised concerns about the work to count instances. Current draft includes an initial proposed model but working group is currently exploring alternatives. | Reach consensus on what falls inside and outside of conformance. |
+| What conformance model will we use? | **GitHub Discussion** - TBD **Surveys** TBD  **Minutes** TBD | FPWD model raised concerns about the work to count instances. Current draft includes an initial proposed model but working group is currently exploring alternatives. | Reach consensus on what falls inside and outside of conformance. |
 | Can we require conformance claims be machine readable so that any organization that makes a claim also log it in a machine readable way (APA)? | **GitHub Discussion** TBD **Surveys** TBD  **Minutes** TBD |  |  |
 | Should user testing be explicitly called out as a way of testing to conform? | **GitHub Discussion** TBD **Surveys** TBD  **Minutes** TBD |  | Schedule for AG discussion |
 | Which terminology to use: “Partial conformance” vs. “Partial nonconformance” | **GitHub Discussion** TBD **Surveys** TBD  **Minutes** TBD |  | Schedule for AG discussion |

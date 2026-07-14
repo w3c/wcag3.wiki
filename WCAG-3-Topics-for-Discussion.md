@@ -4,8 +4,8 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## Accessibility Supported
 
-<table summary="Accessibility supported">
-<tr>
+<table summary="Accessibility supported" style="width:100%">
+<tr style="width:50%">
   <th>Accessibility Supported Topic</th>
   <th>History</th>
   <th>Status</th>

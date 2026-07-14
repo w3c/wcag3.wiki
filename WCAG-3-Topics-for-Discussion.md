@@ -6,7 +6,7 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 <table summary="Accessibility supported" style="width:100%">
 <tr>
-  <th  style="width:50%">Accessibility Supported Topic</th>
+  <th  style="width:30%">Accessibility Supported Topic</th>
   <th>History</th>
   <th>Status</th>
   <th>Next Steps</th>

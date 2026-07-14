@@ -4,7 +4,7 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## Accessibility Supported
 
-| Accessibility Supported Topic | History | Status | Next Steps |
+| <div style="width: 130px;">Accessibility Supported Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | How comprehensive (across language, OS, browser, etc) does support need to be before guidance is not needed or before the author can assume passing without further effort? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 | How do we write WCAG 3 and supporting materials so that as coverage increases or when coverage is universal within a closed ecosystem, the user agent and AT support can be claimed as conforming even if the author did nothing? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>    | **Resolved**: Outcome centered requirements framed as “available” rather than “provided” Finalized in [3 March Draft](https://www.w3.org/TR/2026/WD-wcag-3.0-20260303/) | Discuss any additional or replacement solutions if they are brought to the group. |

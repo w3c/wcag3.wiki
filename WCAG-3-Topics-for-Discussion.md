@@ -22,15 +22,15 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## Product Diversity
 
-| Product Diversity Topic | History | Status |  |
+| <div style="width: 110px;">Product Diversity Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
-| How can we write WCAG 3 or supplemental documentation to better support larger / fast changing web sites and applications? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
+| How can we write WCAG 3 or supplemental documentation to better support larger / fast changing web sites and applications? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  Schedule for AG discussion |
 | How can we write WCAG 3 to support small sites? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 | How do we support evolving technologies? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | **Resolved**: Writing technology neutral provisions, technology specific methods and tests. |  |
 
 ## Internationalization
 
-| Internationalization Topic | History | Status |  |
+| <div style="width: 110px;">Internationalization Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | How can we support internationalization of WCAG 3? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | After exploring registries and guardrail languages, the current suggestion is to republish WCAG 3 when enough research is available to add requirements for additional languages. Languages that do not have research to support the provision would pass the provision by default. | Schedule for AG discussion |
 | How do we promote research in non-English language and alphabets? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | Draft calls out need for research in provisions that are language/alphabet dependent. | Staff/chairs are working to identify partners in various languages and document research needed. |
@@ -38,33 +38,33 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## User Generated 3rd Party Content
 
-| Use Generated Topic | History | Status | Next Steps |
+| <div style="width: 110px;">Use Generated Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | How can we best integrate Authoring tool guidance (ATAG) into WCAG 3?  | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  | ATAG working group is being stood up.  Current suggestion is reference it within methods and state in the conformance section that if an application meets the ATAG related methods, then it conforms. |  |
 
 ## Integrated 3rd Party Content (Not User Generated)
 
-| 3rd Party Topic | History | Status | Next Steps |
+| <div style="width: 110px;">3rd Party Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | How do we clearly denote responsibility for third party content, while encouraging its continued improvement? **Note:** WCAG 2 allows for partial conformance when third party content is used and can’t be tested. | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 
 ## Policy
 
-| Policy Topic | History | Status | Next Steps |
+| <div style="width: 110px;">Policy Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | What considerations are there for uptake in a policy environment? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | Conformance subgroup has begun collecting content for policy work.  | Schedule for AG discussion |
 | How do we bridge the gap between WCAG 2's conformance model on pages and legislators asking for conforming websites? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  |  |
 
 ## Assertions
 
-| Assertions Topic | History | Status | Next Steps |
+| <div style="width: 110px;">Assertions Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | Can assertions be part of the core level (required for conformance?) | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | Group leaning towards no, they can be supplemental but not core. | Schedule for AG Discussion |
 | If metadata outside the content itself is needed to validate a test, how is that reported? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 
 ## Testing Methodology
 
-| Testing Methodology Topic | History | Status | Next Steps |
+| <div style="width: 110px;">Testing Methodology Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 |  |  |  |  |
 | How do we improve the equity of the guidance between different disability types, now and in the future, while preserving a reasonable effort bar for conformance? |**GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>    |  |  |
@@ -75,14 +75,14 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## Equity (Functional Needs)
 
-| Equity Topic | History | Status | Next Steps |
+| <div style="width: 110px;">Equity Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | How do we make it easier for people with disabilities to learn about the accessibility of web sites and web apps? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 | Can WCAG 3's conformance modal be updated regularly to continually improve equity? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 
 ## Adoption
 
-| Adoption Topic | History | Status | Next Steps |
+| <div style="width: 110px;">Adoption Topic</div> | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | How can we best provide an introduction to WCAG 3 in plain language to help policy makers and others understand what WCAG 3 is and is not? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 | How do we design WCAG to encourage continued improvement while recognizing less than perfect accessibility commonly occurs? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |

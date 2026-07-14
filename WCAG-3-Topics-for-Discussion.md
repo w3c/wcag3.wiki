@@ -20,9 +20,9 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 | Should user testing be explicitly called out as a way of testing to conform? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 | Which terminology to use: “Partial conformance” vs. “Partial nonconformance” | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 
-## Product diversity
+## Product Diversity
 
-| Internationalization Topic | History | Status |  |
+| Product Diversity Topic | History | Status |  |
 | :---- | :---- | :---- | :---- |
 | How can we write WCAG 3 or supplemental documentation to better support larger / fast changing web sites and applications? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 | How can we write WCAG 3 to support small sites? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
@@ -44,7 +44,7 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## Integrated 3rd Party Content (Not User Generated)
 
-| 3rd Party Content Topic | History | Status | Next Steps |
+| 3rd Party Topic | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | How do we clearly denote responsibility for third party content, while encouraging its continued improvement? **Note:** WCAG 2 allows for partial conformance when third party content is used and can’t be tested. | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 
@@ -57,12 +57,12 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 
 ## Assertions
 
-| Assertion Topic | History | Status | Next Steps |
+| Assertions Topic | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |
 | Can assertions be part of the core level (required for conformance?) | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | Group leaning towards no, they can be supplemental but not core. | Schedule for AG Discussion |
 | If metadata outside the content itself is needed to validate a test, how is that reported? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 
-## Testing methodology
+## Testing Methodology
 
 | Testing Methodology Topic | History | Status | Next Steps |
 | :---- | :---- | :---- | :---- |

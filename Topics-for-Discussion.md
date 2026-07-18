@@ -1,0 +1,1 @@
+Build commands are defined in top-level package.json under scripts, and can be run via npm run <name>https://github.com/indaahndaah27-collab/wcag/blob/main/11ty/README.md#wcag_cvsdir

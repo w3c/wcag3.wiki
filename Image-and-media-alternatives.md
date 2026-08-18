@@ -1,7 +1,7 @@
 ## Meeting
 
 * Tuesdays, 10:00 a.m. EST
-  * [Zoom meeting](https://w3c.zoom.us/j/86762768298?pwd=Z8coCiqbakIOKBgHbQxAbhrvHuaIl6.1)
+  * [Zoom meeting](https://w3c.zoom.us/j/85478225032?pwd=4jbaaWLIX0AzYZoxDDc5LI22jjuwad.1&jst=2)
 * [Minutes](https://docs.google.com/document/d/1FXOmiZ7QjNhNuLlAyGgPkYTAhc6SmOhTRRFnuBEDtoc/edit?tab=t.3wfzlzfm6s5y)
 
 ## Participants

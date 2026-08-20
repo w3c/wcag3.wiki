@@ -7,12 +7,14 @@
 ## Participants
 
 * Makoto Ueki (Editor/lead)
-* Frankie Wolf (co-lead)
-* Laura Carlson
-* Eloisa Guerrero
-* Sam Hobson
 * Andrew Kirkpatrick
-* Priti Rohra
+* Daniel Leighton
+* Eloisa Guerrero
+* Frankie Wolf
+* Laura Carlson
+* Sam Hobsonv (offline contributor)
+
+
 
 ## Key resources
 

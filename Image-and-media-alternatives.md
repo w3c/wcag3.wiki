@@ -12,7 +12,7 @@
 * Eloisa Guerrero
 * Frankie Wolf
 * Laura Carlson
-* Sam Hobsonv (offline contributor)
+* Sam Hobson (offline contributor)
 
 
 

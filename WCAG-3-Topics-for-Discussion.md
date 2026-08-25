@@ -20,6 +20,7 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 | Should user testing be explicitly called out as a way of testing to conform? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 | Which terminology to use: “Partial conformance” vs. “Partial nonconformance” | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 | Which terminology to use instead of "Supplemental Requirements" | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
+| Consider how Defined conformance scope and reporting overlap. | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 
 ## Product Diversity
 

@@ -91,4 +91,10 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 | How do we make WCAG 3 easier for beginners? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
 | How do we ensure a smooth and speedy transition from WCAG 2 to WCAG 3 in areas such as education,  | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul> | Partial decision: Provide a mapping between WCAG 2 and WCAG 3 |  |
 
+## Other
+
+| <div style="width: 110px;">Adoption Topic</div> | History | Status | Next Steps |
+| :---- | :---- | :---- | :---- |
+| What term(s) can we use instead of Mobile? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   |  |  |
+
 

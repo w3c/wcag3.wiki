@@ -1,13 +1,26 @@
 ## Participants
 
+### Regularly participating
+
+* Heather Bellis
+* Sazzad Mahamud
+* Laura Miller
 * Giacomo Petri (editor/lead)
-* Heather Bellis 
-* Sazzad Mahamud 
-* Laura Miller 
-* Mary Jo Mueller 
-* Glenda Sims 
-* Shawn Thompson 
-* Ben Tillyer 
+* Theo Hale
+
+### Occasionally participating
+
+* Mary Jo Mueller
+
+### Former Participants
+
+* Melanie Philipp
+
+### Non-Participants
+
+* Glenda Sims
+* Ben Tillyer
+* Shawn Thompson
 
 ## Key resources
 
@@ -18,7 +31,8 @@
 * [Latest versions of provisions](https://docs.google.com/document/d/1Szzc87DUdZNlDUrjEEhU2HnoYLSIzfpiQbmFSghL5NI/edit?tab=t.0#heading=h.ueknp41rxu5p):  single document containing all provisions; this should be replaced by the editor’s draft shortly.
 
 ## Current work
-* [January draft review](https://docs.google.com/document/d/1JiMY1pndzETXhsHlEG2vJhrbr9ko-6mWUg5VqmEXMFg/edit?usp=sharing)
+
+* [Working material](https://docs.google.com/document/d/1JiMY1pndzETXhsHlEG2vJhrbr9ko-6mWUg5VqmEXMFg/edit?usp=sharing)
 
 ## Previous scratchpads / resources:
 

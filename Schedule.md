@@ -84,7 +84,7 @@
          <li>Add User Needs</li>
          <li>Map provisions to functional needs (if needed)</li>
          <li>Retrospective</li>
-         <li><strong>Publish updated working draft (Slipped to September)</li>
+         <li><strong>Publish updated working draft (Slipped to the beginning of September to include developing conformance model)</li>
      </ul>     
   </td>
 
@@ -99,10 +99,10 @@
        </ul>
   </td>
    <td><li>Continue addressing issues</li></td>
-   <td><li>Continue work on policy document</li></td>
+   <td><li>Continue work on policy document (Stand up Guidance Documents Taskforce)</li></td>
    <td>
      <ul>         
-         <li><strong>Possible FPWD Note on color algorithm</strong></li>
+         <li><strong>Possible FPWD Note on color algorithm (Research is not sufficient to do this at this time)</strong></li>
          <li>Continue addressing issues and comments</li>
          <li>Work on core questions: To Be Determined</li>
          <li>Continue ACT review of tests</li>
@@ -112,7 +112,7 @@
 <tr>
    <td>Q4 Oct-Dec</td>
    <td>
-       <ul><li><strong>Publish updated working draft</li>
+       <ul><li><strong>Publish updated working draft in December (Updated provisions and accessibility supported section)</li>
           <li>Continue subgroup work on requirements and assertions</li>
            <ul><li>Address GitHub issues</li> 
            <li>Complete 1+ techniques 1+ ACT tests for each requirement</li>   
@@ -122,7 +122,7 @@
    </td>
    <td><li>Continue addressing issues</li></td>
    <td><li>Continue work on policy document</li>
-       <li>Begin considering scoping and reporting (After 2.2 WACG-EM)</li></td>
+       <li>Begin considering scoping and reporting (After 2.2 WCAG-EM)</li></td>
    <td><ul><li>Retrospective</li>
          <li>Continue addressing issues and comments</li>
          <li>Work on core questions: To Be Determined</li>

@@ -84,7 +84,7 @@
          <li>Add User Needs</li>
          <li>Map provisions to functional needs (if needed)</li>
          <li>Retrospective</li>
-         <li><strong>Publish updated working draft</li>
+         <li><strong>Publish updated working draft (Slipped to September)</li>
      </ul>     
   </td>
 

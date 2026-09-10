@@ -99,13 +99,14 @@
        </ul>
   </td>
    <td><li>Continue addressing issues</li></td>
-   <td><li>Continue work on policy document (Stand up Guidance Documents Taskforce)</li></td>
+   <td><li>Continue work on policy, reporting, and testing documents (Clarify audience and objectives, Stand up Guidance Documents Taskforce)</li></td>
    <td>
      <ul>         
          <li><strong>Possible FPWD Note on color algorithm (Research is not sufficient to do this at this time)</strong></li>
          <li>Continue addressing issues and comments</li>
          <li>Work on core questions: To Be Determined</li>
          <li>Continue ACT review of tests</li>
+         <li>Stand up Assertions taskforce</li>
      </ul>   
 </td>
 </tr>
@@ -121,12 +122,13 @@
        </ul>
    </td>
    <td><li>Continue addressing issues</li></td>
-   <td><li>Continue work on policy document</li>
+   <td><li>Taskforce: Continue work on testing, reporting and policy notes (goal: Outlines by end of the year)</li>
        <li>Begin considering scoping and reporting (After 2.2 WCAG-EM)</li></td>
    <td><ul><li>Retrospective</li>
          <li>Continue addressing issues and comments</li>
          <li>Work on core questions: To Be Determined</li>
          <li>Continue ACT review of tests</li>
+         <li>Taskforce: Standardize approach to assertions</li<>
    </ul></td>
 </tr>
 </table>

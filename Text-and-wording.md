@@ -5,7 +5,6 @@
 ## Participants
 * Len Beasley (co-facilitator)
 * John Toles (co-facilitator)
-* Julie Rawe (co-facilitator)
 * Ashley Firth
 * Carrie Hall
 * Kimberly McGee

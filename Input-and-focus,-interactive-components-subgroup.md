@@ -10,7 +10,7 @@ Wednesdays at 10am US Eastern / 1pm US Pacific / 5pm UK / 6pm Europe (not UK). O
 - Jen Goulden
 - Lori Oakley — [@ljoakley](https://github.com/ljoakley)
 - Adam Page — [@adampage](https://github.com/adampage)
-- Ryan Romaine
+- Matt King — [@mcking65](https://github.com/mcking65)
 
 
 ## Active Documents

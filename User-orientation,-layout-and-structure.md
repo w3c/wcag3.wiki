@@ -2,7 +2,6 @@
 
 ### Regularly participating
 
-* Heather Bellis
 * Sazzad Mahamud
 * Laura Miller
 * Giacomo Petri (editor/lead)
@@ -14,6 +13,7 @@
 
 ### Former Participants
 
+* Heather Bellis (leading now Single sense and contrast sub-group)
 * Melanie Philipp
 
 ### Non-Participants

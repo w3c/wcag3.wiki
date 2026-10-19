@@ -31,7 +31,7 @@ Other sub-groups:
 * [[Visual Appearance]]
 
 ### Additional Resources
-* [2025 Subgroup Handbook](https://docs.google.com/document/d/1ByDvegN1EpA1rSWXPUAWmX_MGgXJlIgm/edit?usp=sharing&ouid=108128412827946725597&rtpof=true&sd=true)
+* [WCAG 3.0 — Subgroup Handbook](https://docs.google.com/document/d/1WkYBc_9PowZRcxp1ld13jkA2pHd-vvmeBf9sZzUDjJQ/)
 * [Guideline Template](https://docs.google.com/document/d/1MHJwOWJhGZS4zZYiF9ufNfxTmqFf6bf07vNHAAgfylE/edit?tab=t.0#heading=h.4fu2rk4qoiti)
 * [Decision Tree examples](https://docs.google.com/document/d/1y5r2ubojyx4kHOu01HqyC1WLkIPhJibwJigAHwLNwrI/edit?tab=t.0#heading=h.p9v2su9sl3ud)
 * [Conformance Conversations 2024](https://docs.google.com/presentation/d/17VJvnm5UQW4WUzIoo9QNPVGfePgaZa8ifZWs-wtmv7E/edit?usp=sharing)

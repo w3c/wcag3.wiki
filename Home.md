@@ -1,22 +1,25 @@
-= WCAG3 Project Information =
+# WCAG3 Project Information
 
 This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work. 
 
-== Project Management Documents ==
+## Project Management Documents
+
 * [[Publications & Deliverables]]
 * [[Schedule]]
 * [[WCAG 3 Topics for Discussion]]
 
-==Current Work==
+## Current Work
+
 * <a href="https://www.w3.org/WAI/GL/wiki/Upcoming_agendas">Upcoming Agendas</a>
 * Guideline Subgroups: [[Guideline List]] 
 * <a href="https://github.com/w3c/wcag3/discussions">Asynchronous Discussions in Github</a>
 * Other Subgroups:
-** [[Defining Views]]
-*[[Evidence and Research Needed]]
+  * [[Defining Views]]
+* [[Evidence and Research Needed]]
 
 
-== Key Documents ==
+## Key Documents
+
 * <a href="https://www.w3.org/TR/wcag-3.0/"> WCAG3 Latest Working Draft</a>
 * <a href="https://w3c.github.io/wcag3/guidelines/"> WCAG3 Editors Draft</a>
 * <a href="https://www.w3.org/TR/wcag-3.0-requirements/">WCAG3 Requirements</a>
@@ -27,7 +30,8 @@ This wiki organizes the ongoing W3C Accessibility Guidelines (WCAG) 3.0 work.
 * [W3C Style Guide](https://w3c.github.io/style-guide/)
 * <a href="https://www.w3.org/WAI/GL/wiki/Onboarding_for_working_in_Github">Onboarding Process</a>
 
-== Useful Links for Participants ==
+## Useful Links for Participants
+
 * [[Effective Participation in the AGWG Meetings]]
 * <a href="https://docs.google.com/document/d/1o4oAPVHz3N8ZtpF2ZI7rzkjRBoRw0J5V1FYmGJcveVE/edit?usp=sharing">Scribing Tips and Tricks</a>
 * <a href="https://w3c.github.io/scribe2/scribedoc.html#notes">Taking Notes in IRC</a>

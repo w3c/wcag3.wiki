@@ -39,7 +39,8 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 | :---- | :---- | :---- | :---- |
 | How can we support internationalization of WCAG 3? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | After exploring registries and guardrail languages, the current suggestion is to republish WCAG 3 when enough research is available to add requirements for additional languages. Languages that do not have research to support the provision would pass the provision by default. | Schedule for AG discussion |
 | How do we promote research in non-English language and alphabets? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>   | Draft calls out need for research in provisions that are language/alphabet dependent. | Staff/chairs are working to identify partners in various languages and document research needed. |
-| How do we write guidance that depends on certain contexts (e.g., human language, design differences)? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  |  |
+| How do we write guidance that depends on certain contexts (e.g., human language, design differences)? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | 
+| Check ins with global perspective to ensure AG maintains awareness of all policy | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  |  | |
 
 ## User Generated 3rd Party Content
 

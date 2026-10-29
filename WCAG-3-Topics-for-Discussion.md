@@ -24,6 +24,7 @@ Topics that have been resolved can be reopened with sufficient technical justifi
 | Consider how defined conformance scope and reporting overlap. | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 | How do we handle infinite varieties of content that show up for users in some situations (example: weather app, shopping experience, social media)? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 | Are reporting and/or testing going to be WCAG requirements and therefore required for conformance? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
+| How do we handle conforming alternative versions? | **GitHub Discussion** <ul><li>TBD</li></ul>  **Surveys** <ul><li>TBD</li></ul>  **Minutes** <ul><li>TBD</li></ul>  |  | Schedule for AG discussion |
 
 ## Product Diversity
 

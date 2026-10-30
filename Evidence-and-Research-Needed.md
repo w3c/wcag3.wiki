@@ -33,4 +33,4 @@ We know pseudo motion can be an issue for some people, but we can't find evidenc
 
 ### Internationalization
 
-We know language and script affects accessibility requirements.
+We know language and script affects accessibility requirements. We need to understand the various features of scripts and languages that affect accessibility requirements. For example: diacritics

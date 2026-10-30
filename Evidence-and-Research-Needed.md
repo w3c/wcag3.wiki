@@ -31,5 +31,6 @@ Research Questions
 
 We know pseudo motion can be an issue for some people, but we can't find evidence of the size needed to trigger it, or whether there are other factors that also impact whether it becomes a trigger for symptoms. Current work in the [user-control sub-group document](https://docs.google.com/document/d/1ucdwQdwGCuTPzKXAfF8tTe5RRXsWVFE2bB--6zFRjiQ/edit?tab=t.jufvbvgt909y).
 
-###Internationalization
+### Internationalization
+
 We know language and script affects accessibility requirements.

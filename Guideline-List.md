@@ -1,14 +1,14 @@
 ## 2026 
 
-Guideline sub-groups:
-* [[Image and media alternatives]]
-* [[User-control]]
-* [[Text and wording]]
-* [[Input and focus, interactive components|Input and focus, interactive components subgroup]]
-* [[Errors, task completion and help]]
-* [[User orientation, layout and structure]]
-* [[Single sense and contrast]]
-* [[Sign language]]
+Guideline sub-groups (Times in US Eastern)
+* [[Image and media alternatives]] 
+* [[User-control]] Monday at 11am
+* [[Text and wording]] Wednesdays at 10am
+* [[Input and focus, interactive components|Input and focus, interactive components subgroup]] Wednesdays at 1pm
+* [[Errors, task completion and help]] Monday at 11am
+* [[User orientation, layout and structure]] Wednesdays at 9am
+* [[Single sense and contrast]] Fridays at 8am
+* [[Sign language]] Wednesdays at 9am
 
 Other sub-groups:
 * [[Conformance-Sub‐Group]]

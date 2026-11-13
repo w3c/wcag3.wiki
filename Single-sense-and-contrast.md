@@ -8,7 +8,7 @@
 * Karen Herr
 * Andrew Hick
 * Sam Waller
-* [See subgroup member details] (https://docs.google.com/document/d/1sl6Ah36ZQJ9r1pH87uAothwe8AdLpLwsnfAP2OpEhjs/edit?tab=t.g0eqq4ul51gv#heading=h.45o0r6oyl9em):
+* [[Open full member list](https://docs.google.com/document/d/1sl6Ah36ZQJ9r1pH87uAothwe8AdLpLwsnfAP2OpEhjs/edit?tab=t.g0eqq4ul51gv#heading=h.45o0r6oyl9em)]
 
 ## Single sense resources
 

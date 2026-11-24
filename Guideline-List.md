@@ -1,7 +1,7 @@
 ## 2026 
 
 Guideline sub-groups (Times in US Eastern)
-* [[Image and media alternatives]] 
+* [[Image and media alternatives]] Tuesdays at 10am
 * [[User-control]] Monday at 11am
 * [[Text and wording]] Wednesdays at 10am
 * [[Input and focus, interactive components|Input and focus, interactive components subgroup]] Wednesdays at 1pm
